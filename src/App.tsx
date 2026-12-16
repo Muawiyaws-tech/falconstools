@@ -90,12 +90,13 @@ function checkStandaloneAdminUrl(): boolean {
   if (typeof window === 'undefined') return false;
   const search = window.location.search;
   const hash = window.location.hash;
-  const pathname = window.location.pathname;
+  const normalizedPath = window.location.pathname.replace(/\/+$/, '');
   return (
     search.includes('portal=admin') ||
     search.includes('admin=1') ||
     hash === '#admin' ||
-    pathname === '/admin'
+    normalizedPath === '/admin' ||
+    normalizedPath.endsWith('/admin')
   );
 }
 

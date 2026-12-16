@@ -310,6 +310,9 @@ export const SmartAdminDashboard: React.FC<SmartAdminDashboardProps> = ({
           hintText: hint || visionHint,
         }),
       });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
       const data = await response.json();
       if (data?.product) {
         setDraftProduct({
@@ -348,6 +351,9 @@ export const SmartAdminDashboard: React.FC<SmartAdminDashboardProps> = ({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ prompt: targetPrompt }),
       });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
       const data = await response.json();
       if (data?.product) {
         setDraftProduct(data.product);
