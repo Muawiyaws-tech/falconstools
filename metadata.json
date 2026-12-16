@@ -1,0 +1,6 @@
+{
+  "name": "Dussur Store | متجر دُسُر للمعدات الهندسية والصناعية",
+  "description": "المنصة الرسمية والكتالوج الفاخر لشركة دُسُر التجارية (أبناء وليد عبود - تأسست عام 2014) لبيع المعدات الكهربائية واللاسلكية الاحترافية من علامتي Falcons Tools و OKHR Tools بالجملة والتجزئة.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

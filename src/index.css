@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+:root {
+  --bg-pearl: #FAF9F5;
+  --surface-ivory: #FFFFFF;
+  --surface-muted: #F3F1EC;
+  --text-obsidian: #18181B;
+  --text-slate: #57534E;
+  --accent-brand: #00838B;
+  --accent-brand-hover: #006B72;
+  --accent-brand-light: #22B2BC;
+  --border-hairline: #E6E1D6;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Readex Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-pearl);
+  color: var(--text-obsidian);
+}
+
+.font-display-serif {
+  font-family: 'Cinzel', 'Readex Pro', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Luxury Dark Mode Theme Architecture — Obsidian & Deep Teal #00838B */
+.dark-luxury {
+  background-color: #0B0B0D !important;
+  color: #F4F2EC !important;
+  color-scheme: dark;
+}
+
+.dark-luxury .bg-\[\#FAF9F5\],
+.dark-luxury .bg-\[\#FAF9F5\]\/95,
+.dark-luxury .bg-\[\#FAF9F5\]\/90,
+.dark-luxury .bg-\[\#FAF9F5\]\/50 {
+  background-color: #0E0E11 !important;
+}
+
+.dark-luxury .bg-white,
+.dark-luxury .bg-white\/95,
+.dark-luxury .bg-white\/90 {
+  background-color: #161619 !important;
+}
+
+.dark-luxury .bg-\[\#F3F1EC\],
+.dark-luxury .bg-\[\#F3F1EC\]\/70,
+.dark-luxury .bg-\[\#EFECE4\] {
+  background-color: #1D1D22 !important;
+}
+
+.dark-luxury .text-\[\#18181B\] {
+  color: #F5F2EB !important;
+}
+
+.dark-luxury .text-\[\#57534E\] {
+  color: #C2BCB2 !important;
+}
+
+.dark-luxury .text-\[\#78716C\] {
+  color: #9E988E !important;
+}
+
+.dark-luxury .border-\[\#E6E1D6\],
+.dark-luxury .border-\[\#EFECE6\],
+.dark-luxury .border-\[\#D6CEBF\],
+.dark-luxury .border-\[\#F3F1EC\] {
+  border-color: #2B2B31 !important;
+}
+
+.dark-luxury .divide-\[\#F3F1EC\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #26262C !important;
+}
+
+.dark-luxury input,
+.dark-luxury select,
+.dark-luxury textarea {
+  background-color: #1B1B20 !important;
+  color: #F5F2EB !important;
+  border-color: #32323A !important;
+}
+
+/* Preserve crisp white contrast on solid #00838B / #006B72 buttons & badges in dark mode */
+.dark-luxury .bg-\[\#00838B\],
+.dark-luxury .bg-\[\#006B72\] {
+  color: #FFFFFF !important;
+}
+
+.dark-luxury .bg-\[\#00838B\] .text-white,
+.dark-luxury .bg-\[\#00838B\] span,
+.dark-luxury .bg-\[\#006B72\] span {
+  color: #FFFFFF !important;
+}
+
+/* Boost legibility of teal text accents on dark backgrounds */
+.dark-luxury .text-\[\#00838B\],
+.dark-luxury .text-\[\#006B72\] {
+  color: #22B2BC !important;
+}
+
+/* Keep dark cards richly elevated in dark mode */
+.dark-luxury .bg-\[\#18181B\] {
+  background-color: #131317 !important;
+  border-color: rgba(0, 131, 139, 0.45) !important;
+}
+
+.dark-luxury .text-\[\#FAF9F5\] {
+  color: #FAF9F5 !important;
+}
+
+.dark-luxury .hover\:bg-\[\#F3F1EC\]:hover {
+  background-color: #24242A !important;
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3F1EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00838B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #006B72;
+}
+
+.dark-luxury ::-webkit-scrollbar-track {
+  background: #141417;
+}
+
+.dark-luxury ::-webkit-scrollbar-thumb {
+  background: #00838B;
+}
