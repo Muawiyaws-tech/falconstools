@@ -8,7 +8,6 @@ import {
   ChevronRight,
   Globe,
   Languages,
-  Menu,
   MapPin,
   Megaphone,
   Moon,
@@ -21,7 +20,6 @@ import {
   Sun,
   Tag,
   Wrench,
-  X,
 } from 'lucide-react';
 import {
   BranchInfo,
@@ -75,7 +73,12 @@ import { InteractiveBranchesMap } from './components/InteractiveBranchesMap';
 import { ScrollInteractiveHud } from './components/ScrollInteractiveHud';
 import { FalconEmblem } from './components/FalconEmblem';
 import { CategoryShowcase } from './components/CategoryShowcase';
-import { CursorGlow, Reveal, ScrollParallax } from './components/Motion';
+import {
+  CursorGlow,
+  Reveal,
+  ScrollParallax,
+  ScrollProgress,
+} from './components/Motion';
 import { BrandStatsStrip, BrandTicker } from './components/BrandMotionStrips';
 
 // Admin-only code (dashboard, charts, Drive picker) is split out so the public
@@ -514,7 +517,6 @@ export default function App() {
   // Modals & Drawers
   const [detailProduct, setDetailProduct] = useState<Product | null>(null);
   const [isCartOpen, setIsCartOpen] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [comparedIds, setComparedIds] = useState<string[]>([]);
   const [isCompareOpen, setIsCompareOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -1292,6 +1294,7 @@ export default function App() {
 
       {/* Pointer-following light (fine pointers only, respects reduced motion) */}
       <CursorGlow />
+      <ScrollProgress />
 
       {/* Interactive Floating Mouse Scroll & Section Navigator HUD */}
       <ScrollInteractiveHud lang={lang} activePage={activePage} />
@@ -1370,16 +1373,6 @@ export default function App() {
           <div className="ms-auto flex items-center gap-2">
             <button
               type="button"
-              onClick={() => setMobileMenuOpen((o) => !o)}
-              aria-expanded={mobileMenuOpen}
-              aria-label={isAr ? 'قائمة الصفحات' : 'Pages menu'}
-              className="lg:hidden w-9 h-9 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] flex items-center justify-center"
-            >
-              {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
-            </button>
-
-            <button
-              type="button"
               data-testid="theme-toggle"
               onClick={toggleTheme}
               aria-label={
@@ -1419,32 +1412,31 @@ export default function App() {
           </div>
         </div>
 
-        {/* Small screens: all pages in a drop-down panel attached to the same bar */}
-        {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-[#E6E1D6]/80 bg-[#FAF9F5] px-5 py-4 grid grid-cols-2 gap-2">
-            {[...navItems, ...footerPageLinks].map((item) => {
-              const isActive = activePage === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => {
-                    navigateToPage(item.id);
-                    setMobileMenuOpen(false);
-                  }}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={`px-4 py-3 rounded-xl text-sm font-semibold text-start transition-colors ${
-                    isActive
-                      ? 'bg-[#18181B] text-[#FAF9F5]'
-                      : 'bg-white text-[#18181B] border border-[#E6E1D6]'
-                  }`}
-                >
-                  {isAr ? item.labelAr : item.labelEn}
-                </button>
-              );
-            })}
-          </div>
-        )}
+        {/* Small screens: every page written out as text in one scrollable row */}
+        <nav
+          aria-label={isAr ? 'الصفحات' : 'Pages'}
+          className="lg:hidden flex items-center gap-5 overflow-x-auto px-5 pb-3 pt-1 text-[13px] font-semibold text-[#57534E] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        >
+          {[...navItems, ...footerPageLinks].map((item) => {
+            const isActive = activePage === item.id;
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => navigateToPage(item.id)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`relative shrink-0 whitespace-nowrap py-1 transition-colors ${
+                  isActive ? 'text-[#18181B]' : 'hover:text-[#18181B]'
+                }`}
+              >
+                <span>{isAr ? item.labelAr : item.labelEn}</span>
+                {isActive && (
+                  <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-[#00838B]" />
+                )}
+              </button>
+            );
+          })}
+        </nav>
       </header>
 
       {/* Main Content Area by Active Page (Strictly Separated with Smooth Animations) */}
@@ -1459,53 +1451,39 @@ export default function App() {
               transition={{ duration: 0.3, ease: 'easeOut' }}
               className="py-6"
             >
-              {/* Dedicated Products Page Header */}
-              <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 pt-8">
-                <div className="bg-white border border-[#E6E1D6] rounded-3xl p-8 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-                  <div>
-                    <span className="text-xs font-mono-tabular uppercase tracking-widest text-[#00838B] font-semibold block mb-2">
-                      {isAr
-                        ? 'صفحة المنتجات الكاملة · FULL HARDWARE CATALOG'
-                        : 'COMPLETE ENGINEERING PRODUCT DIRECTORY'}
-                    </span>
-                    <h1 className="text-2xl sm:text-3xl font-bold text-[#18181B] mb-2">
-                      {isAr
-                        ? 'الكتالوج الشامل لمعدات Falcons Tools و OKHR Tools'
-                        : 'Complete Falcons Tools & OKHR Tools Catalog'}
+              {/* Products hero: editorial headline with live catalog stats */}
+              <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 pt-12 pb-2">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+                  <div className="lg:col-span-7">
+                    <p className="text-[11px] font-mono-tabular uppercase tracking-[0.25em] text-[#00838B] font-semibold mb-4">
+                      {isAr ? 'الكتالوج الكامل' : 'Full catalog'}
+                    </p>
+                    <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-[#18181B] leading-[1.15]">
+                      {isAr ? 'الكتالوج الشامل' : 'Complete Catalog'}
                     </h1>
-                    <p className="text-xs sm:text-sm text-[#57534E] max-w-2xl leading-relaxed">
+                    <p className="mt-5 max-w-xl text-sm sm:text-base text-[#57534E] leading-relaxed">
                       {isAr
-                        ? 'تصفح جميع المعدات اللاسلكية والكهربائية وأطقم العدد اليدوية مع إمكانية المقارنة الهندسية والطلب الفوري للتجزئة أو الجملة.'
-                        : 'Browse all cordless, electric, and hand tool kits with side-by-side comparison and instant retail/B2B ordering.'}
+                        ? 'معدات Falcons Tools و OKHR Tools: لاسلكية وكهربائية وأطقم عدد يدوية. قارن بين الموديلات، واطلب بسعر التجزئة أو بأسعار التجار.'
+                        : 'Falcons Tools and OKHR Tools: cordless, corded and hand tool kits. Compare models and order at retail or dealer prices.'}
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-3 shrink-0">
-                    <button
-                      type="button"
-                      onClick={() => navigateToPage('tracking')}
-                      className="px-5 py-3 rounded-xl bg-[#FAF9F5] border border-[#D6CEBF] hover:border-[#00838B] text-xs font-bold text-[#18181B] flex items-center gap-2 transition-colors"
-                    >
-                      <PackageSearch className="w-4 h-4 text-[#00838B]" />
-                      <span>
-                        {isAr
-                          ? 'تتبع شحنة أو فحص كفالة'
-                          : 'Track Order & Warranty'}
-                      </span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => navigateToPage('offers')}
-                      className="px-5 py-3 rounded-xl bg-[#00838B] text-white hover:bg-[#006B72] text-xs font-bold flex items-center gap-1.5 transition-colors"
-                    >
-                      <Tag className="w-4 h-4" />
-                      <span>
-                        {isAr
-                          ? `أفضل العروض (${offerProducts.length})`
-                          : `Best Offers (${offerProducts.length})`}
-                      </span>
-                    </button>
-                  </div>
+                  <dl className="lg:col-span-5 grid grid-cols-3 gap-px bg-[#E6E1D6] rounded-2xl overflow-hidden border border-[#E6E1D6]">
+                    {[
+                      { value: products.length, labelAr: 'معدة', labelEn: 'tools' },
+                      { value: CATEGORIES.length, labelAr: 'فئة', labelEn: 'categories' },
+                      { value: branches.length, labelAr: 'فروع', labelEn: 'branches' },
+                    ].map((stat) => (
+                      <div key={stat.labelEn} className="bg-white p-5 sm:p-6">
+                        <dt className="text-[11px] text-[#78716C]">
+                          {isAr ? stat.labelAr : stat.labelEn}
+                        </dt>
+                        <dd className="mt-2 text-2xl sm:text-3xl font-bold font-mono-tabular text-[#18181B] tabular-nums">
+                          {stat.value}
+                        </dd>
+                      </div>
+                    ))}
+                  </dl>
                 </div>
               </div>
 

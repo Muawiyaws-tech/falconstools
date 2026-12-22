@@ -127,3 +127,59 @@ export const ScrollParallax: React.FC<{
     </div>
   );
 };
+
+
+/* -------------------------------------------------------------------------
+   Tilt: a gentle 3D lean that follows the mouse (fine pointers only).
+   ------------------------------------------------------------------------- */
+export const Tilt: React.FC<{
+  children: React.ReactNode;
+  className?: string;
+  max?: number;
+}> = ({ children, className = '', max = 5 }) => {
+  const rx = useSpring(0, { stiffness: 180, damping: 18 });
+  const ry = useSpring(0, { stiffness: 180, damping: 18 });
+
+  const onMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== 'mouse') return;
+    const r = e.currentTarget.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width - 0.5;
+    const py = (e.clientY - r.top) / r.height - 0.5;
+    ry.set(px * max * 2);
+    rx.set(-py * max * 2);
+  };
+  const onLeave = () => {
+    rx.set(0);
+    ry.set(0);
+  };
+
+  return (
+    <motion.div
+      onPointerMove={onMove}
+      onPointerLeave={onLeave}
+      style={{ rotateX: rx, rotateY: ry, transformPerspective: 900 }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+};
+
+/* -------------------------------------------------------------------------
+   ScrollProgress: a thin teal-to-gold line that fills as the page scrolls.
+   ------------------------------------------------------------------------- */
+export const ScrollProgress: React.FC = () => {
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 120,
+    damping: 30,
+    restDelta: 0.001,
+  });
+  return (
+    <motion.div
+      aria-hidden="true"
+      style={{ scaleX }}
+      className="fixed top-0 inset-x-0 h-[2px] origin-left z-50 pointer-events-none bg-gradient-to-r from-[#00838B] via-[#C9A227] to-[#00838B]"
+    />
+  );
+};

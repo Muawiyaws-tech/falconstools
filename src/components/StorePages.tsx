@@ -24,6 +24,7 @@ import {
   SiteConfig,
 } from '../types/catalog';
 import { ProductCard } from './ProductCard';
+import { Tilt } from './Motion';
 import { InteractiveBranchesMap } from './InteractiveBranchesMap';
 
 /* ============================================================================
@@ -75,7 +76,7 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
         className="bg-white border border-[#E6E1D6] rounded-2xl p-8 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
       >
         <div className="max-w-2xl">
-          <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#00838B] font-semibold mb-2">
+          <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-3">
             {isAr
               ? 'العروض الموسمية وحزم المشاريع · EXCLUSIVE OFFERS'
               : 'EXCLUSIVE SEASONAL DEALS & CONTRACTOR BUNDLES'}
@@ -111,7 +112,7 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
       {/* Contractor Combo Bundles */}
       <section aria-label={isAr ? 'حزم المقاولين' : 'Contractor Bundles'}>
         <div className="mb-6">
-          <p className="text-xs font-mono-tabular text-[#00838B] font-semibold uppercase mb-1">
+          <p className="text-[11px] tracking-[0.22em] text-[#00838B] font-semibold uppercase mb-2">
             {isAr ? '01 · حزم التوفير المتكاملة' : '01 · MASTER COMBO PACKAGES'}
           </p>
           <h2 className="text-2xl font-bold text-[#18181B]">
@@ -125,21 +126,20 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
           {bundles.map((bundle, idx) => {
             const savings = bundle.regularPrice - bundle.bundlePrice;
             return (
+              <Tilt key={bundle.id} className="h-full">
               <motion.div
-                key={bundle.id}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
-                whileHover={{ y: -5 }}
                 transition={{ duration: 0.35, delay: idx * 0.08 }}
-                className="bg-white border border-[#00838B] rounded-2xl p-6 flex flex-col justify-between shadow-xs hover:shadow-md transition-all"
+                className="h-full bg-white border border-[#00838B]/60 rounded-2xl p-6 flex flex-col justify-between shadow-xs hover:shadow-xl transition-shadow duration-500"
               >
                 <div>
-                  <div className="flex items-center justify-between text-xs font-mono-tabular mb-3 pb-3 border-b border-[#F3F1EC]">
-                    <span className="font-bold text-[#18181B]">
+                  <div className="flex items-center justify-between gap-3 text-xs mb-3 pb-3 border-b border-[#F3F1EC]">
+                    <span className="font-bold font-mono-tabular text-[#18181B]">
                       {bundle.brand} · {bundle.code}
                     </span>
-                    <span className="text-[#00838B] font-semibold">
+                    <span className="text-[#00838B] font-semibold text-end">
                       {isAr ? bundle.badgeAr : bundle.badgeEn}
                     </span>
                   </div>
@@ -200,6 +200,7 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
                   </button>
                 </div>
               </motion.div>
+              </Tilt>
             );
           })}
         </div>
@@ -208,7 +209,7 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
       {/* Individual Discounted Tools Grid */}
       <section aria-label={isAr ? 'المنتجات المخفضة' : 'Discounted Products'}>
         <div className="mb-6">
-          <p className="text-xs font-mono-tabular text-[#00838B] font-semibold uppercase mb-1">
+          <p className="text-[11px] tracking-[0.22em] text-[#00838B] font-semibold uppercase mb-2">
             {isAr ? '02 · عروض المعدات الفردية' : '02 · INDIVIDUAL TOOL OFFERS'}
           </p>
           <h2 className="text-2xl font-bold text-[#18181B]">

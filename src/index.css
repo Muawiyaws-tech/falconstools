@@ -25,7 +25,8 @@ html {
 }
 
 .font-mono-tabular {
-  font-family: 'JetBrains Mono', monospace;
+  /* Readex Pro supplies Arabic glyphs; JetBrains Mono has none */
+  font-family: 'JetBrains Mono', 'Readex Pro', ui-monospace, monospace;
   font-variant-numeric: tabular-nums;
 }
 
@@ -262,4 +263,9 @@ body::before {
 .dark-luxury::before {
   mix-blend-mode: screen;
   opacity: 0.035;
+}
+
+/* Decorative glows may extend past the edge; clip them so they never widen the page. */
+html, body {
+  overflow-x: clip;
 }
