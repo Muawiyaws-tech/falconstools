@@ -192,7 +192,7 @@ export const CompareDrawer: React.FC<CompareDrawerProps> = ({
                       key={p.id}
                       className="p-3.5 bg-white border border-[#E6E1D6] font-mono-tabular text-[#18181B]"
                     >
-                      {p.technicalSpecs?.weight || '2.5 kg'}
+                      {p.technicalSpecs?.weight || '—'}
                     </td>
                   ))}
                 </tr>

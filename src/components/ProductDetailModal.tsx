@@ -99,16 +99,6 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             <span className="font-bold text-[#18181B]">{product.brand}</span>
             <span aria-hidden="true">·</span>
             <span>{product.modelCode}</span>
-            {product.driveFolderName && (
-              <>
-                <span aria-hidden="true">·</span>
-                <span className="font-sans text-[#00838B] font-semibold">
-                  {isAr
-                    ? `ملف الصورة: ${product.driveFolderName}`
-                    : `Asset: ${product.driveFolderName}`}
-                </span>
-              </>
-            )}
             {category && (
               <>
                 <span aria-hidden="true">·</span>
@@ -142,25 +132,6 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             </div>
 
             {/* Single Dedicated Product Image Reference Link */}
-            {galleryList.length === 1 && product.driveFileId && (
-              <div className="px-4 py-2.5 bg-[#FAF9F5] border-t border-[#EFECE6] flex items-center justify-between text-[11px] text-[#78716C]">
-                <span>
-                  {isAr
-                    ? 'صورة استوديو أصلية مخصصة لهذا المنتج (1/1)'
-                    : 'Dedicated Original Studio Image (1/1)'}
-                </span>
-                <a
-                  href={`https://drive.google.com/file/d/${product.driveFileId}/view`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#00838B] hover:underline font-semibold inline-flex items-center gap-1"
-                >
-                  <FolderOpen className="w-3 h-3" />
-                  <span>{isAr ? 'عرض الصورة الأصلية' : 'View Original'}</span>
-                  <ExternalLink className="w-2.5 h-2.5" />
-                </a>
-              </div>
-            )}
 
             {/* Multi-Angle Studio Thumbnails (only if a product has >1 photos) */}
             {galleryList.length > 1 && (
@@ -371,66 +342,16 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     : 'Certified Technical Specifications'}
                 </div>
                 <dl className="divide-y divide-[#F3F1EC] text-xs">
-                  {product.technicalSpecs ? (
-                    <>
-                      <div className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? 'المواصفة الأساسية' : 'Key Specification'}
-                        </dt>
-                        <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
-                          {product.technicalSpecs.voltage}
-                        </dd>
-                      </div>
-                      <div className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? 'الميزة الفنية' : 'Technical Feature'}
-                        </dt>
-                        <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
-                          {product.technicalSpecs.powerOrTorque}
-                        </dd>
-                      </div>
-                      <div className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? 'المكوّن / الخاصية' : 'Component / Feature'}
-                        </dt>
-                        <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
-                          {product.technicalSpecs.rpm}
-                        </dd>
-                      </div>
-                      <div className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? 'الوزن الصافي' : 'Net Weight'}
-                        </dt>
-                        <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
-                          {product.technicalSpecs.weight}
-                        </dd>
-                      </div>
-                      <div className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? 'الضمان والكفالة' : 'Warranty'}
-                        </dt>
-                        <dd className="col-span-2 font-medium text-[#00838B] flex items-center gap-1">
-                          <ShieldCheck className="w-3.5 h-3.5 shrink-0" />
-                          <span>
-                            {isAr
-                              ? product.technicalSpecs.warrantyAr
-                              : product.technicalSpecs.warrantyEn}
-                          </span>
-                        </dd>
-                      </div>
-                    </>
-                  ) : (
-                    (product.specs || []).map((s, idx) => (
-                      <div key={idx} className="grid grid-cols-3 px-4 py-2.5">
-                        <dt className="text-[#78716C]">
-                          {isAr ? s.labelAr : s.labelEn}
-                        </dt>
-                        <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
-                          {s.value}
-                        </dd>
-                      </div>
-                    ))
-                  )}
+                  {(product.specs || []).map((s, idx) => (
+                    <div key={idx} className="grid grid-cols-3 px-4 py-2.5">
+                      <dt className="text-[#78716C]">
+                        {isAr ? s.labelAr : s.labelEn}
+                      </dt>
+                      <dd className="col-span-2 font-medium text-[#18181B] tabular-nums">
+                        {s.value}
+                      </dd>
+                    </div>
+                  ))}
                 </dl>
               </div>
             </div>

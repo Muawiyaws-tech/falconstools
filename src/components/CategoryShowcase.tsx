@@ -3,8 +3,12 @@ import {
   ArrowUpLeft,
   ArrowUpRight,
   Cog,
+  Gauge,
   Hammer,
   Layers,
+  Plug,
+  Scissors,
+  Settings2,
   Wrench,
   Zap,
   Disc3,
@@ -20,6 +24,10 @@ const ICONS: Partial<Record<CategoryId, LucideIcon>> = {
   'impact-wrenches': Cog,
   'hand-tools-kits': Wrench,
   'screws-fasteners': Layers,
+  accessories: Plug,
+  'hand-wrenches': Settings2,
+  'hand-pliers': Scissors,
+  'hand-service': Gauge,
 };
 
 interface CategoryShowcaseProps {

@@ -24,7 +24,7 @@ import {
   SiteConfig,
 } from '../types/catalog';
 import { ProductCard } from './ProductCard';
-import { Tilt } from './Motion';
+import { Reveal, Tilt } from './Motion';
 import { InteractiveBranchesMap } from './InteractiveBranchesMap';
 
 /* ============================================================================
@@ -78,33 +78,31 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
         <div className="max-w-2xl">
           <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-3">
             {isAr
-              ? 'العروض الموسمية وحزم المشاريع · EXCLUSIVE OFFERS'
-              : 'EXCLUSIVE SEASONAL DEALS & CONTRACTOR BUNDLES'}
+              ? 'معرض العروض الموسمي 2026'
+              : 'SEASONAL EXPO 2026'}
           </p>
           <h1 className="text-3xl sm:text-4xl font-bold text-[#18181B] mb-3">
             {isAr
-              ? 'أفضل العروض والحزم الهندسية المتكاملة'
-              : 'Flagship Offers & Master Contractor Bundles'}
+              ? 'معرض الورشة الذهبية'
+              : 'The Golden Workshop Expo'}
           </h1>
           <p className="text-sm sm:text-base text-[#57534E] leading-relaxed">
             {isAr
-              ? 'وفّر أكثر مع حزم التجهيز المتكاملة للمقاولين والورش الصناعية، واستفد من الحسومات المباشرة على نخبة معدات Falcons Tools و OKHR Tools الأصلية.'
-              : 'Maximize project value with curated multi-tool contractor packages and direct seasonal savings across Falcons Tools and OKHR Tools.'}
+              ? 'ثلاثة أجنحة مختارة بأسعار مخفضة لحزم متكاملة.'
+              : 'Three curated halls with reduced prices on complete packs.'}
           </p>
         </div>
 
         <div className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5 shrink-0 min-w-[250px]">
           <span className="text-xs text-[#78716C] block mb-1">
-            {isAr ? 'عدد العروض النشطة حالياً' : 'Active Verified Deals'}
+            {isAr ? 'عروض نشطة' : 'Active deals'}
           </span>
           <span className="text-2xl font-bold font-mono-tabular text-[#18181B] block">
             {offerProducts.length + bundles.length}{' '}
-            {isAr ? 'عرض وحزمة' : 'Deals & Bundles'}
+            {isAr ? 'عرضاً' : 'deals'}
           </span>
           <span className="text-xs text-[#00838B] font-medium mt-1 block">
-            {isAr
-              ? 'شاملة الكفالة الذهبية المعتمدة'
-              : 'Backed by Full Official Warranty'}
+            {isAr ? 'بكفالة رسمية' : 'With official warranty'}
           </span>
         </div>
       </motion.div>
@@ -113,12 +111,10 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
       <section aria-label={isAr ? 'حزم المقاولين' : 'Contractor Bundles'}>
         <div className="mb-6">
           <p className="text-[11px] tracking-[0.22em] text-[#00838B] font-semibold uppercase mb-2">
-            {isAr ? '01 · حزم التوفير المتكاملة' : '01 · MASTER COMBO PACKAGES'}
+            {isAr ? '01 · الأجنحة' : '01 · HALLS'}
           </p>
           <h2 className="text-2xl font-bold text-[#18181B]">
-            {isAr
-              ? 'حزم تجهيز المقاولين والورش الصناعية'
-              : 'Curated Contractor & Workshop Bundles'}
+            {isAr ? 'الأجنحة الثلاثة' : 'The three halls'}
           </h2>
         </div>
 
@@ -210,12 +206,10 @@ export const OffersPageView: React.FC<OffersPageViewProps> = ({
       <section aria-label={isAr ? 'المنتجات المخفضة' : 'Discounted Products'}>
         <div className="mb-6">
           <p className="text-[11px] tracking-[0.22em] text-[#00838B] font-semibold uppercase mb-2">
-            {isAr ? '02 · عروض المعدات الفردية' : '02 · INDIVIDUAL TOOL OFFERS'}
+            {isAr ? '02 · هذا الأسبوع' : '02 · THIS WEEK'}
           </p>
           <h2 className="text-2xl font-bold text-[#18181B]">
-            {isAr
-              ? 'معدات مشمولة بالحسم المباشر'
-              : 'Tools with Direct Promotional Pricing'}
+            {isAr ? 'عروض هذا الأسبوع' : 'This week\'s deals'}
           </h2>
         </div>
 
@@ -303,198 +297,216 @@ export const AboutPageView: React.FC<AboutPageViewProps> = ({
     },
   ];
 
+  const pillars = [
+    {
+      icon: Award,
+      titleAr: 'الرؤية الهندسية',
+      titleEn: 'Engineering Vision',
+      bodyAr: siteConfig.visionAr,
+      bodyEn: siteConfig.visionEn,
+    },
+    {
+      icon: ShieldCheck,
+      titleAr: 'فحص الجودة والضمان الحقيقي',
+      titleEn: 'Strict QC & Genuine Warranty',
+      bodyAr:
+        'تخضع كافة معدات Falcons و OKHR لاختبارات عزم وحرارة معملية قبل التوريد، مع توفر قطع التبديل الأصلية في كل فرع.',
+      bodyEn:
+        'Every Falcons and OKHR unit undergoes torque and thermal testing, backed by genuine spare parts in every branch.',
+    },
+    {
+      icon: Building2,
+      titleAr: 'شراكة الجملة والتجزئة',
+      titleEn: 'B2B Merchant & Contractor Network',
+      bodyAr:
+        'ندعم تجار المعدات وشركات المقاولات بأسعار جملة تنافسية وشحن سريع من فروعنا الثلاثة.',
+      bodyEn:
+        'Serving hardware dealers and contractors with tiered wholesale rates and fast dispatch from three branches.',
+    },
+  ];
+
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-16">
-      {/* Corporate Story Header */}
-      <motion.div
-        initial={{ opacity: 0, y: 18 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.4, ease: 'easeOut' }}
-        className="bg-white border border-[#E6E1D6] rounded-2xl p-8 sm:p-12"
-      >
-        <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#00838B] font-semibold mb-3">
-          {isAr
-            ? 'من نحن · إرث صناعي راسخ منذ 2014'
-            : 'ABOUT DUSSUR TRADING CO. · EST. 2014'}
-        </p>
-        <h1 className="text-3xl sm:text-4xl font-bold text-[#18181B] mb-5 max-w-3xl">
-          {isAr ? siteConfig.aboutTitleAr : siteConfig.aboutTitleEn}
-        </h1>
-        <p className="text-base text-[#57534E] leading-relaxed max-w-4xl mb-8">
-          {isAr ? siteConfig.aboutStoryAr : siteConfig.aboutStoryEn}
-        </p>
+    <div className="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-20">
+      {/* Hero: dark editorial band with the key figures */}
+      <Reveal>
+        <div className="relative overflow-hidden rounded-3xl bg-[#18181B] text-[#FAF9F5] p-8 sm:p-14">
+          <div
+            aria-hidden="true"
+            className="absolute -top-32 -end-32 w-[28rem] h-[28rem] rounded-full bg-[radial-gradient(circle,rgba(0,131,139,0.28),transparent_65%)]"
+          />
+          <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div className="lg:col-span-7">
+              <p className="text-[11px] uppercase tracking-[0.25em] text-[#22B2BC] font-semibold mb-5">
+                {isAr ? 'من نحن · منذ 2014' : 'About Dussur · Since 2014'}
+              </p>
+              <h1 className="text-3xl sm:text-5xl font-bold leading-[1.2] tracking-tight mb-6">
+                {isAr ? siteConfig.aboutTitleAr : siteConfig.aboutTitleEn}
+              </h1>
+              <p className="text-sm sm:text-base text-[#D6CEBF] leading-relaxed max-w-2xl">
+                {isAr ? siteConfig.aboutStoryAr : siteConfig.aboutStoryEn}
+              </p>
+            </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8 border-t border-[#EFECE6]">
-          <div className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5">
-            <Award className="w-6 h-6 text-[#00838B] mb-2.5" />
-            <h3 className="text-sm font-bold text-[#18181B] mb-1">
-              {isAr ? 'الرؤية الهندسية' : 'Engineering Vision'}
-            </h3>
-            <p className="text-xs text-[#57534E] leading-relaxed">
-              {isAr ? siteConfig.visionAr : siteConfig.visionEn}
-            </p>
-          </div>
-
-          <div className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5">
-            <ShieldCheck className="w-6 h-6 text-[#00838B] mb-2.5" />
-            <h3 className="text-sm font-bold text-[#18181B] mb-1">
-              {isAr
-                ? 'فحص الجودة والضمان الحقيقي'
-                : 'Strict QC & Genuine Warranty'}
-            </h3>
-            <p className="text-xs text-[#57534E] leading-relaxed">
-              {isAr
-                ? 'تخضع كافة معدات Falcons و OKHR لاختبارات عزم وحرارة معملية قبل التوريد، مع توفير قطع الغيار الأصلية وصيانة الفروع.'
-                : 'Every Falcons and OKHR unit undergoes torque and thermal stress testing, backed by genuine spare parts across our branches.'}
-            </p>
-          </div>
-
-          <div className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5">
-            <Building2 className="w-6 h-6 text-[#00838B] mb-2.5" />
-            <h3 className="text-sm font-bold text-[#18181B] mb-1">
-              {isAr
-                ? 'شراكة الجملة والتجزئة (B2B & B2C)'
-                : 'B2B Merchant & Contractor Network'}
-            </h3>
-            <p className="text-xs text-[#57534E] leading-relaxed">
-              {isAr
-                ? 'ندعم تجار المعدات وشركات المقاولات بأسعار جملة تنافسية وشحن سريع من فروعنا في سرمدا وحلب وطرطوس.'
-                : 'Empowering hardware dealers and construction firms with tiered wholesale rates and rapid dispatch.'}
-            </p>
+            <dl className="lg:col-span-5 grid grid-cols-2 gap-px bg-white/10 rounded-2xl overflow-hidden border border-white/10 self-end">
+              {[
+                { v: '2014', ar: 'سنة التأسيس', en: 'Founded' },
+                { v: '3', ar: 'فروع رسمية', en: 'Official branches' },
+                { v: '652', ar: 'معدة في الكتالوج', en: 'Tools in catalog' },
+                { v: '2', ar: 'علامتان حصريتان', en: 'Exclusive brands' },
+              ].map((f) => (
+                <div key={f.v} className="bg-[#18181B] p-6">
+                  <dt className="text-[11px] text-[#A8A29E]">{isAr ? f.ar : f.en}</dt>
+                  <dd className="mt-2 text-3xl font-bold font-mono-tabular text-[#FAF9F5] tabular-nums">
+                    {f.v}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
-      </motion.div>
+      </Reveal>
 
-      {/* Expanded Brand Deep-Dive: FALCONS TOOLS & OKHR TOOLS */}
+      {/* Three pillars, numbered */}
+      <section aria-label={isAr ? 'ركائز الشركة' : 'Company pillars'}>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {pillars.map((item, idx) => {
+            const Icon = item.icon;
+            return (
+              <Reveal key={idx} delay={idx * 0.08}>
+                <Tilt className="h-full">
+                  <div className="h-full bg-white border border-[#E6E1D6] rounded-2xl p-7 shadow-xs hover:shadow-xl transition-shadow duration-500">
+                    <div className="flex items-center justify-between mb-7">
+                      <span className="w-11 h-11 rounded-xl bg-[#FAF9F5] border border-[#E6E1D6] flex items-center justify-center">
+                        <Icon className="w-5 h-5 text-[#00838B]" />
+                      </span>
+                      <span className="text-xs font-mono-tabular text-[#A8A29E]">0{idx + 1}</span>
+                    </div>
+                    <h3 className="text-base font-bold text-[#18181B] mb-2.5">
+                      {isAr ? item.titleAr : item.titleEn}
+                    </h3>
+                    <p className="text-sm text-[#57534E] leading-relaxed">
+                      {isAr ? item.bodyAr : item.bodyEn}
+                    </p>
+                  </div>
+                </Tilt>
+              </Reveal>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Brands */}
       <section aria-label={isAr ? 'تفاصيل العلامات التجارية' : 'Brand Showcases'}>
-        <div className="mb-6">
-          <p className="text-xs font-mono-tabular text-[#00838B] font-semibold uppercase mb-1">
-            {isAr
-              ? 'العلامات التجارية الحصرية لشركة دُسُر'
-              : 'EXCLUSIVE DUSSUR ENGINEERING BRANDS'}
-          </p>
-          <h2 className="text-2xl sm:text-3xl font-bold text-[#18181B]">
-            {isAr
-              ? 'منظومة Falcons Tools و OKHR Tools الموسعة'
-              : 'The Falcons Tools & OKHR Tools Engineering Ecosystem'}
-          </h2>
-        </div>
+        <Reveal>
+          <div className="mb-10 max-w-2xl">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-3">
+              {isAr ? 'العلامات الحصرية' : 'Exclusive brands'}
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#18181B] leading-snug">
+              {isAr
+                ? 'Falcons Tools و OKHR Tools'
+                : 'Falcons Tools & OKHR Tools'}
+            </h2>
+          </div>
+        </Reveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {brandConfigs.map((brand, idx) => (
-            <motion.div
-              key={brand.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
-              whileHover={{ y: -4 }}
-              transition={{ duration: 0.35, delay: idx * 0.1 }}
-              className="bg-white border border-[#E6E1D6] rounded-2xl p-8 flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#EFECE6]">
+            <Reveal key={brand.id} delay={idx * 0.1}>
+              <Tilt className="h-full">
+                <div className="h-full bg-white border border-[#E6E1D6] rounded-2xl p-8 sm:p-9 flex flex-col justify-between shadow-xs hover:shadow-xl transition-shadow duration-500">
                   <div>
-                    <span className="text-2xl font-bold font-mono-tabular text-[#18181B] block">
-                      {brand.name}
-                    </span>
-                    <span className="text-xs text-[#00838B] font-medium">
-                      {isAr ? brand.taglineAr : brand.taglineEn}
-                    </span>
+                    <div className="flex items-start justify-between pb-6 mb-6 border-b border-[#EFECE6]">
+                      <div>
+                        <span className="text-3xl font-bold font-mono-tabular text-[#18181B] block tracking-tight">
+                          {brand.name}
+                        </span>
+                        <span className="mt-1.5 block text-xs text-[#00838B] font-semibold">
+                          {isAr ? brand.taglineAr : brand.taglineEn}
+                        </span>
+                      </div>
+                      <Wrench className="w-6 h-6 text-[#C9A227]" />
+                    </div>
+
+                    <p className="text-sm text-[#57534E] leading-relaxed mb-7">
+                      {isAr ? brand.descriptionAr : brand.descriptionEn}
+                    </p>
+
+                    <ol className="space-y-3 text-sm text-[#57534E] mb-7">
+                      {(isAr ? brand.seriesListAr : brand.seriesListEn).map(
+                        (line, lineIdx) => (
+                          <li key={lineIdx} className="flex items-start gap-3">
+                            <span className="mt-0.5 text-[11px] font-mono-tabular font-bold text-[#00838B]">
+                              0{lineIdx + 1}
+                            </span>
+                            <span>{line}</span>
+                          </li>
+                        )
+                      )}
+                    </ol>
+
+                    <dl className="grid grid-cols-2 gap-px bg-[#EFECE6] rounded-xl overflow-hidden text-xs mb-7">
+                      <div className="bg-[#FAF9F5] p-4">
+                        <dt className="text-[#78716C] mb-1">{isAr ? 'نظام الكفالة' : 'Warranty'}</dt>
+                        <dd className="font-semibold text-[#18181B]">
+                          {isAr ? brand.warrantyHighlightAr : brand.warrantyHighlightEn}
+                        </dd>
+                      </div>
+                      <div className="bg-[#FAF9F5] p-4">
+                        <dt className="text-[#78716C] mb-1">{isAr ? 'المعيار الهندسي' : 'Standard'}</dt>
+                        <dd className="font-semibold text-[#00838B]">
+                          {isAr ? brand.countrySpecAr : brand.countrySpecEn}
+                        </dd>
+                      </div>
+                    </dl>
                   </div>
-                  <Wrench className="w-7 h-7 text-[#00838B]" />
-                </div>
 
-                <p className="text-sm text-[#57534E] leading-relaxed mb-6">
-                  {isAr ? brand.descriptionAr : brand.descriptionEn}
-                </p>
-
-                <div className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5 mb-6">
-                  <h4 className="text-xs font-bold text-[#18181B] mb-3">
+                  <button
+                    type="button"
+                    onClick={() => onExploreBrandCatalog(brand.id)}
+                    className="w-full py-3.5 px-5 rounded-xl bg-[#18181B] text-[#FAF9F5] hover:bg-[#00838B] text-xs font-bold transition-colors"
+                  >
                     {isAr
-                      ? 'السلاسل والخطوط الإنتاجية المعتمدة:'
-                      : 'Certified Production Series & Lines:'}
-                  </h4>
-                  <ul className="space-y-2 text-xs text-[#57534E]">
-                    {(isAr ? brand.seriesListAr : brand.seriesListEn).map(
-                      (line, lineIdx) => (
-                        <li key={lineIdx} className="flex items-start gap-2">
-                          <span className="font-mono-tabular font-bold text-[#00838B]">
-                            0{lineIdx + 1}.
-                          </span>
-                          <span>{line}</span>
-                        </li>
-                      )
-                    )}
-                  </ul>
+                      ? `تصفح منتجات ${brand.name}`
+                      : `Browse ${brand.name} products`}
+                  </button>
                 </div>
-
-                <div className="space-y-2 text-xs mb-6">
-                  <div className="flex items-center justify-between py-2 border-b border-[#F3F1EC]">
-                    <span className="text-[#78716C]">
-                      {isAr ? 'نظام الكفالة:' : 'Warranty Policy:'}
-                    </span>
-                    <span className="font-semibold text-[#18181B]">
-                      {isAr
-                        ? brand.warrantyHighlightAr
-                        : brand.warrantyHighlightEn}
-                    </span>
-                  </div>
-                  <div className="flex items-center justify-between py-2 border-b border-[#F3F1EC]">
-                    <span className="text-[#78716C]">
-                      {isAr ? 'المعيار الهندسي:' : 'Engineering Standard:'}
-                    </span>
-                    <span className="font-semibold text-[#00838B]">
-                      {isAr ? brand.countrySpecAr : brand.countrySpecEn}
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => onExploreBrandCatalog(brand.id)}
-                className="w-full py-3.5 px-5 rounded-xl bg-[#18181B] text-[#FAF9F5] hover:bg-[#27272A] text-xs font-bold transition-colors"
-              >
-                {isAr
-                  ? `تصفح جميع منتجات ${brand.name}`
-                  : `Explore All ${brand.name} Products`}
-              </button>
-            </motion.div>
+              </Tilt>
+            </Reveal>
           ))}
         </div>
       </section>
 
-      {/* Heritage Timeline (2014 - 2026) */}
-      <section className="bg-white border border-[#E6E1D6] rounded-2xl p-8">
-        <h3 className="text-xl font-bold text-[#18181B] mb-6">
-          {isAr
-            ? 'محطات رئيسية في مسيرة شركة دُسُر التجارية'
-            : 'Key Milestones in Dussur Trading History'}
-        </h3>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      {/* Timeline: vertical, gold markers */}
+      <section aria-label={isAr ? 'محطات الشركة' : 'Company milestones'} className="max-w-4xl mx-auto w-full">
+        <Reveal>
+          <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-3">
+            {isAr ? 'المسيرة' : 'Our path'}
+          </p>
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#18181B] mb-12">
+            {isAr ? 'محطات رئيسية في مسيرة دُسُر' : 'Key milestones in the Dussur story'}
+          </h2>
+        </Reveal>
+
+        <ol className="relative border-s border-[#D6CEBF] ps-8 space-y-12">
           {milestones.map((m, idx) => (
-            <motion.div
-              key={m.year}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              whileHover={{ y: -4 }}
-              transition={{ duration: 0.35, delay: idx * 0.08 }}
-              className="bg-[#FAF9F5] border border-[#E6E1D6] rounded-xl p-5"
-            >
-              <span className="text-2xl font-bold font-mono-tabular text-[#00838B] block mb-2">
-                {m.year}
-              </span>
-              <h4 className="text-sm font-bold text-[#18181B] mb-1.5">
-                {isAr ? m.titleAr : m.titleEn}
-              </h4>
-              <p className="text-xs text-[#57534E] leading-relaxed">
-                {isAr ? m.descAr : m.descEn}
-              </p>
-            </motion.div>
+            <Reveal key={m.year} delay={idx * 0.06}>
+              <li className="relative">
+                <span
+                  aria-hidden="true"
+                  className="absolute -start-[37px] top-1.5 w-3 h-3 rounded-full bg-[#C9A227] ring-4 ring-[#FAF9F5]"
+                />
+                <span className="text-sm font-mono-tabular font-bold text-[#00838B]">{m.year}</span>
+                <h3 className="mt-1.5 text-lg font-bold text-[#18181B]">
+                  {isAr ? m.titleAr : m.titleEn}
+                </h3>
+                <p className="mt-2 text-sm text-[#57534E] leading-relaxed max-w-2xl">
+                  {isAr ? m.descAr : m.descEn}
+                </p>
+              </li>
+            </Reveal>
           ))}
-        </div>
+        </ol>
       </section>
     </div>
   );
@@ -575,6 +587,15 @@ export const BranchesPageView: React.FC<BranchesPageViewProps> = ({
         />
       </motion.div>
 
+      <div>
+        <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-2">
+          {isAr ? 'الفروع الثلاثة' : 'The three branches'}
+        </p>
+        <h2 className="text-2xl font-bold text-[#18181B]">
+          {isAr ? 'اختر الفرع الأقرب إليك' : 'Choose the branch nearest you'}
+        </h2>
+      </div>
+
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {branches.map((branch, idx) => {
           const isSelected = selectedBranch.id === branch.id;
@@ -586,14 +607,14 @@ export const BranchesPageView: React.FC<BranchesPageViewProps> = ({
               viewport={{ once: true }}
               whileHover={{ y: -4 }}
               transition={{ duration: 0.35, delay: idx * 0.08 }}
-              className={`rounded-2xl p-7 border transition-all flex flex-col justify-between ${
+              className={`rounded-2xl p-7 border transition-all duration-500 shadow-sm hover:shadow-xl flex flex-col justify-between ${
                 isSelected
                   ? 'bg-[#18181B] text-[#FAF9F5] border-[#00838B] shadow-xl'
                   : 'bg-white text-[#18181B] border-[#E6E1D6] hover:border-[#00838B]'
               }`}
             >
               <div>
-                <div className="flex items-center justify-between text-xs font-mono-tabular mb-4">
+                <div className="flex items-center justify-between text-xs mb-4">
                   <span className="text-[#00838B] font-bold">
                     {isAr ? branch.badgeAr : branch.badgeEn}
                   </span>
@@ -644,7 +665,7 @@ export const BranchesPageView: React.FC<BranchesPageViewProps> = ({
                     >
                       {isAr ? 'الدوام:' : 'Hours:'}
                     </span>
-                    <span>9:00 AM – 9:00 PM</span>
+                    <span>{isAr ? '٩ ص – ٩ م' : '9:00 AM – 9:00 PM'}</span>
                   </div>
                 </div>
               </div>
@@ -749,12 +770,13 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
     <div className="max-w-7xl mx-auto px-4 sm:px-8 py-12">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Left/Right Info Column */}
-        <div className="lg:col-span-5 bg-white border border-[#E6E1D6] rounded-2xl p-8 space-y-6">
+        <div className="relative overflow-hidden lg:col-span-5 bg-white border border-[#E6E1D6] rounded-2xl p-8 sm:p-9 space-y-6 shadow-xs">
+          <span aria-hidden="true" className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#C9A227] to-transparent" />
           <div>
-            <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#00838B] font-semibold mb-2">
+            <p className="text-[11px] uppercase tracking-[0.22em] text-[#00838B] font-semibold mb-3">
               {isAr ? 'تواصل مباشر · CONTACT US' : 'DIRECT B2B & RETAIL DESK'}
             </p>
-            <h1 className="text-2xl sm:text-3xl font-bold text-[#18181B] mb-3">
+            <h1 className="text-3xl sm:text-4xl font-bold text-[#18181B] leading-tight mb-4">
               {isAr
                 ? 'اتصل بشركة دُسُر التجارية'
                 : 'Contact Dussur Trading Company'}
@@ -816,7 +838,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
         </div>
 
         {/* Contact & Wholesale Quote Form */}
-        <div className="lg:col-span-7 bg-white border border-[#E6E1D6] rounded-2xl p-8">
+        <div className="lg:col-span-7 bg-white border border-[#E6E1D6] rounded-2xl p-8 sm:p-9 shadow-xs">
           <h2 className="text-xl font-bold text-[#18181B] mb-2">
             {isAr
               ? 'نموذج المراسلة وطلب تسعيرة الجملة أو الوكالة'
@@ -870,7 +892,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder={isAr ? 'مثال: م. أحمد المحمد' : 'e.g. Eng. Ahmad'}
-                  className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl px-3.5 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                  className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 px-3.5 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
                 />
               </div>
 
@@ -889,7 +911,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                   placeholder={
                     isAr ? 'مثال: مؤسسة البناء الحديث' : 'e.g. Modern Build Co.'
                   }
-                  className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl px-3.5 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                  className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 px-3.5 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
                 />
               </div>
             </div>
@@ -908,7 +930,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
                   placeholder="+963 ..."
-                  className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl px-3.5 py-2.5 text-xs font-mono-tabular text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                  className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 px-3.5 py-2.5 text-xs font-mono-tabular text-[#18181B] focus:outline-none focus:border-[#00838B]"
                 />
               </div>
 
@@ -923,7 +945,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                   id="contact-type"
                   value={inquiryType}
                   onChange={(e) => setInquiryType(e.target.value as any)}
-                  className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl px-3 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                  className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 px-3 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
                 >
                   <option value="wholesale">
                     {isAr ? 'طلب تسعيرة جملة للتجار' : 'B2B Wholesale Quote'}
@@ -951,7 +973,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                   id="contact-branch"
                   value={branchId}
                   onChange={(e) => setBranchId(e.target.value)}
-                  className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl px-3 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                  className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 px-3 py-2.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
                 >
                   {branches.map((b) => (
                     <option key={b.id} value={b.id}>
@@ -981,7 +1003,7 @@ export const ContactPageView: React.FC<ContactPageViewProps> = ({
                     ? 'اكتب تفاصيل المعدات المطلوبة أو استفسارك التجاري...'
                     : 'Describe the tools, quantities, or inquiry details...'
                 }
-                className="w-full bg-[#FAF9F5] border border-[#D6CEBF] rounded-xl p-3.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
+                className="w-full bg-white border border-[#D6CEBF] rounded-xl focus:ring-4 focus:ring-[#00838B]/10 p-3.5 text-xs text-[#18181B] focus:outline-none focus:border-[#00838B]"
               />
             </div>
 

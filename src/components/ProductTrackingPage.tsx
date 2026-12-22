@@ -22,6 +22,7 @@ import {
   TrackingStageIndex,
 } from '../types/catalog';
 import { ProductIllustration } from './ProductIllustration';
+import { InteractiveBranchesMap } from './InteractiveBranchesMap';
 
 interface ProductTrackingPageProps {
   trackedOrders: TrackedOrder[];
@@ -272,6 +273,32 @@ export const ProductTrackingPage: React.FC<ProductTrackingPageProps> = ({
                 </div>
               </div>
             </div>
+
+            {/* Shipment route on the logistics map */}
+            {matchedOrder && (() => {
+              const dest = /aleppo/i.test(matchedOrder.destinationEn)
+                ? 'aleppo'
+                : /tartus/i.test(matchedOrder.destinationEn)
+                ? 'tartus'
+                : 'sarmada';
+              const fromBranch = branches.find((b) => b.id === 'sarmada') || branches[0];
+              return (
+                <div className="mb-8">
+                  <InteractiveBranchesMap
+                    mapOnly
+                    branches={branches}
+                    selectedBranch={fromBranch}
+                    lang={lang}
+                    onSelectBranch={() => undefined}
+                    route={{
+                      fromId: 'sarmada', // every shipment dispatches from the Sarmada HQ
+                      toId: dest,
+                      progress: matchedOrder.currentStage / 5,
+                    }}
+                  />
+                </div>
+              );
+            })()}
 
             {/* Matched Order Timeline & Details */}
             {!matchedOrder ? (

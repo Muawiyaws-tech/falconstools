@@ -24,6 +24,10 @@ interface InteractiveBranchesMapProps {
   onSelectBranch: (branch: BranchInfo) => void;
   lang: Language;
   compact?: boolean;
+  /** Optional shipment route drawn over the map: from one branch to another. */
+  route?: { fromId: 'sarmada' | 'aleppo' | 'tartus'; toId: 'sarmada' | 'aleppo' | 'tartus'; progress: number };
+  /** Map only: hides the header and the dispatch panel (used on tracking). */
+  mapOnly?: boolean;
 }
 
 const BRANCH_COORDS: Record<
@@ -58,6 +62,8 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
   onSelectBranch,
   lang,
   compact = false,
+  route,
+  mapOnly = false,
 }) => {
   const isAr = lang === 'ar';
   const [selectedGovId, setSelectedGovId] = useState<string>('idlib-sarmada');
@@ -107,6 +113,7 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
       data-testid="interactive-branches-map"
     >
       {/* Top Interactive Header Strip */}
+      {!mapOnly && (
       <div className="px-6 sm:px-8 py-5 bg-[#18181B] text-[#FAF9F5] border-b border-[#00838B]/40 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
           <span className="text-[11px] font-mono-tabular uppercase tracking-widest text-[#22B2BC] font-bold flex items-center gap-1.5 mb-1">
@@ -160,10 +167,11 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
         </div>
       </div>
 
+      )}
       {/* Main Interactive Map + Inspector Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12">
         {/* Interactive Full Syria Vector Map (7 cols) */}
-        <div className="lg:col-span-7 relative bg-[#0F1316] p-5 sm:p-7 flex flex-col justify-between min-h-[460px] overflow-hidden">
+        <div className={`${mapOnly ? 'lg:col-span-12' : 'lg:col-span-7'} relative bg-[#0F1316] p-5 sm:p-7 flex flex-col justify-between min-h-[460px] overflow-hidden`}>
           {/* Topographic Grid Backdrop */}
           <div
             className="absolute inset-0 opacity-20 pointer-events-none"
@@ -624,6 +632,30 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
                   </g>
                 );
               })}
+              {route && BRANCH_COORDS[route.fromId] && BRANCH_COORDS[route.toId] && route.fromId === route.toId && (
+                <g data-testid="shipment-route">
+                  <circle cx={BRANCH_COORDS[route.toId].x} cy={BRANCH_COORDS[route.toId].y} r="16" fill="#C9A227" opacity="0.25" />
+                  <circle cx={BRANCH_COORDS[route.toId].x} cy={BRANCH_COORDS[route.toId].y} r="5" fill="#C9A227" />
+                </g>
+              )}
+              {route && BRANCH_COORDS[route.fromId] && BRANCH_COORDS[route.toId] && route.fromId !== route.toId && (() => {
+                const a = BRANCH_COORDS[route.fromId];
+                const b = BRANCH_COORDS[route.toId];
+                const cx = (a.x + b.x) / 2;
+                const cy = Math.min(a.y, b.y) - 70;
+                const t = Math.max(0, Math.min(1, route.progress));
+                const px = (1 - t) * (1 - t) * a.x + 2 * (1 - t) * t * cx + t * t * b.x;
+                const py = (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * cy + t * t * b.y;
+                const d = `M ${a.x} ${a.y} Q ${cx} ${cy} ${b.x} ${b.y}`;
+                return (
+                  <g data-testid="shipment-route">
+                    <path d={d} fill="none" stroke="#22B2BC" strokeOpacity="0.35" strokeWidth="2" strokeDasharray="4 6" />
+                    <path d={d} fill="none" stroke="#C9A227" strokeWidth="3" strokeLinecap="round" pathLength={1} strokeDasharray={`${t} 1`} />
+                    <circle cx={px} cy={py} r="9" fill="#C9A227" opacity="0.25" />
+                    <circle cx={px} cy={py} r="4" fill="#C9A227" />
+                  </g>
+                );
+              })()}
             </svg>
           </div>
 
@@ -665,6 +697,7 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
         </div>
 
         {/* Interactive Branch & Dispatch Details Inspector (5 cols) */}
+        {!mapOnly && (
         <div className="lg:col-span-5 p-6 sm:p-8 bg-[#FAF9F5] flex flex-col justify-between gap-6">
           <AnimatePresence mode="wait">
             <motion.div
@@ -800,6 +833,7 @@ export const InteractiveBranchesMap: React.FC<InteractiveBranchesMapProps> = ({
             </a>
           </div>
         </div>
+        )}
       </div>
     </div>
   );

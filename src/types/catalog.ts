@@ -18,6 +18,10 @@ export type CategoryId =
   | 'impact-wrenches'
   | 'compressors-pumps'
   | 'hand-tools-kits'
+  | 'hand-wrenches'
+  | 'hand-pliers'
+  | 'hand-service'
+  | 'accessories'
   | 'screws-fasteners';
 
 export type OrderMode = 'retail' | 'wholesale';

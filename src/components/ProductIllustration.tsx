@@ -24,14 +24,12 @@ export const ProductIllustration: React.FC<ProductIllustrationProps> = ({
   const primaryAccent = brand === 'FALCONS' ? '#00838B' : '#991B1B';
   const secondaryAccent = '#00838B';
 
-  const [rotationDeg, setRotationDeg] = useState<number>(0);
   const [imgLoaded, setImgLoaded] = useState(false);
 
   if (customImageUrl && !imgError) {
-    const isRotatedVertical = rotationDeg === 90 || rotationDeg === 270;
     return (
       <div
-        className={`relative w-full h-full flex items-center justify-center bg-gradient-to-b from-[#F8F6F1] to-[#EFECE4] overflow-hidden ${className}`}
+        className={`relative w-full h-full flex items-center justify-center bg-white overflow-hidden ${className}`}
       >
         <img
           src={customImageUrl}
@@ -41,12 +39,7 @@ export const ProductIllustration: React.FC<ProductIllustrationProps> = ({
           referrerPolicy="no-referrer"
           onLoad={() => setImgLoaded(true)}
           onError={() => setImgError(true)}
-          style={{
-            transform: rotationDeg
-              ? `rotate(${rotationDeg}deg) scale(${isRotatedVertical ? 0.82 : 1})`
-              : undefined,
-          }}
-          className={`w-full h-full object-contain p-5 transition-[transform,opacity] duration-500 ease-out group-hover:scale-[1.06] ${
+          className={`w-full h-full object-contain p-6 transition-[transform,opacity] duration-700 ease-out group-hover:scale-[1.04] ${
             imgLoaded ? 'opacity-100' : 'opacity-0'
           }`}
         />
@@ -56,27 +49,6 @@ export const ProductIllustration: React.FC<ProductIllustrationProps> = ({
             className="absolute inset-0 product-shimmer"
           />
         )}
-        <span
-          role="button"
-          tabIndex={0}
-          onClick={(e) => {
-            e.stopPropagation();
-            e.preventDefault();
-            setRotationDeg((prev) => (prev + 90) % 360);
-          }}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.stopPropagation();
-              e.preventDefault();
-              setRotationDeg((prev) => (prev + 90) % 360);
-            }
-          }}
-          title="تدوير زاوية الصورة 90°"
-          aria-label="Rotate product photo 90 degrees"
-          className="absolute bottom-2 end-2 z-10 w-6 h-6 rounded-md bg-white/80 hover:bg-white border border-[#E6E1D6] text-[11px] font-mono-tabular text-[#57534E] hover:text-[#18181B] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer"
-        >
-          ↻
-        </span>
       </div>
     );
   }

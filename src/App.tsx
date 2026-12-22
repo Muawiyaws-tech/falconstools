@@ -77,7 +77,6 @@ import {
   CursorGlow,
   Reveal,
   ScrollParallax,
-  ScrollProgress,
 } from './components/Motion';
 import { BrandStatsStrip, BrandTicker } from './components/BrandMotionStrips';
 
@@ -94,11 +93,11 @@ const GoogleDrivePickerModal = React.lazy(() =>
   }))
 );
 
-const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v4';
+const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v5';
 const STORAGE_KEY_CART = 'dussur_luxury_cart_v3';
 const STORAGE_KEY_BRANCHES = 'dussur_luxury_branches_v3';
 const STORAGE_KEY_BRANDS = 'dussur_luxury_brands_v3';
-const STORAGE_KEY_BUNDLES = 'dussur_luxury_bundles_v3';
+const STORAGE_KEY_BUNDLES = 'dussur_luxury_bundles_v4';
 const STORAGE_KEY_CATALOG_DOCS = 'dussur_luxury_catalog_docs_v4';
 const STORAGE_KEY_PROMO_BANNERS = 'dussur_luxury_promo_banners_v3';
 const STORAGE_KEY_MARKETING_POSTS = 'dussur_luxury_marketing_posts_v4';
@@ -1281,10 +1280,12 @@ export default function App() {
 
   return (
     <div
-      className={`min-h-screen flex flex-col bg-[#FAF9F5] text-[#18181B] transition-colors duration-300 ${
+      className={`relative isolate min-h-screen flex flex-col bg-[#FAF9F5] text-[#18181B] transition-colors duration-300 ${
         theme === 'dark' ? 'dark-luxury' : ''
       }`}
     >
+      {/* Abstract backdrop: concentric arcs and a fine dot grid behind every page */}
+      <div aria-hidden="true" className="storefront-backdrop" />
       {/* Top Fixed Matte-Gold Scroll Progress Indicator */}
       <motion.div
         data-testid="scroll-progress-bar"
@@ -1294,14 +1295,14 @@ export default function App() {
 
       {/* Pointer-following light (fine pointers only, respects reduced motion) */}
       <CursorGlow />
-      <ScrollProgress />
 
       {/* Interactive Floating Mouse Scroll & Section Navigator HUD */}
       <ScrollInteractiveHud lang={lang} activePage={activePage} />
 
       {/* Single top bar: brand · primary pages · secondary pages (small) · icon utilities */}
       <header className="sticky top-0 z-40 bg-[#FAF9F5]/85 backdrop-blur-xl border-b border-[#E6E1D6]/80">
-        <div className="max-w-7xl mx-auto h-16 px-5 sm:px-10 lg:px-14 flex items-center gap-5 xl:gap-7">
+        <div className="max-w-7xl mx-auto h-16 px-4 sm:px-8 lg:px-12 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 lg:gap-6">
+          {/* Brand */}
           <button
             type="button"
             onClick={() => navigateToPage('home')}
@@ -1319,58 +1320,64 @@ export default function App() {
             </span>
           </button>
 
-          {/* Primary pages */}
-          <nav
-            aria-label={isAr ? 'التنقل الرئيسي' : 'Primary navigation'}
-            className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-semibold"
-          >
-            {navItems.map((item) => {
-              const isActive = activePage === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => navigateToPage(item.id)}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-1 transition-colors ${
-                    isActive ? 'text-[#18181B]' : 'text-[#57534E] hover:text-[#18181B]'
-                  }`}
-                >
-                  <span>{isAr ? item.labelAr : item.labelEn}</span>
-                  {isActive && (
-                    <motion.span
-                      layoutId="active-nav-underline"
-                      className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#00838B]"
-                      transition={{ type: 'spring', stiffness: 500, damping: 40 }}
-                    />
-                  )}
-                </button>
-              );
-            })}
-          </nav>
+          {/* Centre: every page, in the middle of the bar (scrolls sideways on phones) */}
+          <div className="min-w-0 flex items-center justify-start lg:justify-center overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <nav
+              aria-label={isAr ? 'التنقل الرئيسي' : 'Primary navigation'}
+              className="flex items-center gap-4 lg:gap-7 text-[13px] lg:text-sm font-semibold shrink-0"
+            >
+              {navItems.map((item) => {
+                const isActive = activePage === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => navigateToPage(item.id)}
+                    aria-current={isActive ? 'page' : undefined}
+                    className={`relative whitespace-nowrap py-1 transition-colors ${
+                      isActive ? 'text-[#18181B]' : 'text-[#57534E] hover:text-[#18181B]'
+                    }`}
+                  >
+                    <span>{isAr ? item.labelAr : item.labelEn}</span>
+                    {isActive && (
+                      <motion.span
+                        layoutId="active-nav-underline"
+                        className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#00838B]"
+                        transition={{ type: 'spring', stiffness: 500, damping: 40 }}
+                      />
+                    )}
+                  </button>
+                );
+              })}
+            </nav>
 
-          {/* Secondary pages: small, beside the primary group */}
-          <div className="hidden lg:flex items-center gap-4 xl:gap-5 ps-5 xl:ps-6 border-s border-[#E6E1D6] text-xs text-[#78716C]">
-            {footerPageLinks.map((item) => {
-              const isActive = activePage === item.id;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => navigateToPage(item.id)}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={`transition-colors whitespace-nowrap ${
-                    isActive ? 'text-[#18181B] font-semibold' : 'hover:text-[#18181B]'
-                  }`}
-                >
-                  {isAr ? item.labelAr : item.labelEn}
-                </button>
-              );
-            })}
+            <span aria-hidden="true" className="mx-3 lg:mx-5 h-4 w-px bg-[#D6CEBF] shrink-0" />
+
+            <nav
+              aria-label={isAr ? 'صفحات إضافية' : 'More pages'}
+              className="flex items-center gap-3.5 lg:gap-4 text-xs text-[#78716C] shrink-0"
+            >
+              {footerPageLinks.map((item) => {
+                const isActive = activePage === item.id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => navigateToPage(item.id)}
+                    aria-current={isActive ? 'page' : undefined}
+                    className={`whitespace-nowrap transition-colors ${
+                      isActive ? 'text-[#18181B] font-semibold' : 'hover:text-[#18181B]'
+                    }`}
+                  >
+                    {isAr ? item.labelAr : item.labelEn}
+                  </button>
+                );
+              })}
+            </nav>
           </div>
 
-          {/* Utilities: menu (small screens), theme, language, bag (icons only) */}
-          <div className="ms-auto flex items-center gap-2">
+          {/* Utilities: theme, language, bag (icons only) */}
+          <div className="flex items-center gap-2">
             <button
               type="button"
               data-testid="theme-toggle"
@@ -1411,32 +1418,6 @@ export default function App() {
             </button>
           </div>
         </div>
-
-        {/* Small screens: every page written out as text in one scrollable row */}
-        <nav
-          aria-label={isAr ? 'الصفحات' : 'Pages'}
-          className="lg:hidden flex items-center gap-5 overflow-x-auto px-5 pb-3 pt-1 text-[13px] font-semibold text-[#57534E] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-        >
-          {[...navItems, ...footerPageLinks].map((item) => {
-            const isActive = activePage === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => navigateToPage(item.id)}
-                aria-current={isActive ? 'page' : undefined}
-                className={`relative shrink-0 whitespace-nowrap py-1 transition-colors ${
-                  isActive ? 'text-[#18181B]' : 'hover:text-[#18181B]'
-                }`}
-              >
-                <span>{isAr ? item.labelAr : item.labelEn}</span>
-                {isActive && (
-                  <span className="absolute inset-x-0 -bottom-0.5 h-0.5 rounded-full bg-[#00838B]" />
-                )}
-              </button>
-            );
-          })}
-        </nav>
       </header>
 
       {/* Main Content Area by Active Page (Strictly Separated with Smooth Animations) */}
