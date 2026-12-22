@@ -28,9 +28,9 @@ export const ScrollInteractiveHud: React.FC<ScrollInteractiveHudProps> = ({
       icon: Sparkles,
     },
     {
-      id: 'interactive-scroll-anatomy',
-      labelAr: 'التشريح التفاعلي بالسكرول',
-      labelEn: 'Scroll Anatomy',
+      id: 'categories',
+      labelAr: 'الفئات',
+      labelEn: 'Categories',
       icon: Layers,
     },
     {

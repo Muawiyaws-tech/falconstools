@@ -7,6 +7,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Globe,
+  Languages,
   MapPin,
   Megaphone,
   Moon,
@@ -69,9 +70,10 @@ import {
 import { ProductTrackingPage } from './components/ProductTrackingPage';
 import { HeroEngineeringDesign } from './components/HeroEngineeringDesign';
 import { InteractiveBranchesMap } from './components/InteractiveBranchesMap';
-import { InteractiveScrollShowcase } from './components/InteractiveScrollShowcase';
 import { ScrollInteractiveHud } from './components/ScrollInteractiveHud';
 import { FalconEmblem } from './components/FalconEmblem';
+import { CategoryShowcase } from './components/CategoryShowcase';
+import { CursorGlow, Reveal, ScrollParallax } from './components/Motion';
 import { BrandStatsStrip, BrandTicker } from './components/BrandMotionStrips';
 
 // Admin-only code (dashboard, charts, Drive picker) is split out so the public
@@ -830,7 +832,11 @@ export default function App() {
     { id: 'home', labelAr: 'الرئيسية', labelEn: 'Home' },
     { id: 'products', labelAr: 'المنتجات', labelEn: 'Products' },
     { id: 'offers', labelAr: 'أفضل العروض', labelEn: 'Best Offers' },
-    { id: 'tracking', labelAr: 'تتبع المنتجات', labelEn: 'Track Order' },
+  ];
+
+  // Secondary pages live in the footer so the header stays focused.
+  const footerPageLinks: { id: PageId; labelAr: string; labelEn: string }[] = [
+    { id: 'tracking', labelAr: 'تتبع الطلب', labelEn: 'Track Order' },
     { id: 'about', labelAr: 'من نحن', labelEn: 'About Us' },
     { id: 'branches', labelAr: 'الفروع', labelEn: 'Branches' },
     { id: 'contact', labelAr: 'اتصل بنا', labelEn: 'Contact Us' },
@@ -1281,47 +1287,35 @@ export default function App() {
         className="fixed top-0 inset-x-0 h-1 bg-gradient-to-r from-[#00575D] via-[#00838B] to-[#22B2BC] origin-left z-50 pointer-events-none"
       />
 
+      {/* Pointer-following light (fine pointers only, respects reduced motion) */}
+      <CursorGlow />
+
       {/* Interactive Floating Mouse Scroll & Section Navigator HUD */}
       <ScrollInteractiveHud lang={lang} activePage={activePage} />
 
-      {/* Optional Top Promotional Announcement Bar */}
-      {siteConfig.topBannerEnabled && (
-        <div className="bg-[#18181B] text-[#FAF9F5] border-b border-[#00838B]/30 px-6 sm:px-12 lg:px-16 py-2.5 text-xs">
-          <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <Sparkles className="w-3.5 h-3.5 text-[#00838B] shrink-0" />
-              <span className="font-medium">
-                {isAr ? siteConfig.topBannerAr : siteConfig.topBannerEn}
-              </span>
-            </div>
-            <button
-              type="button"
-              onClick={() => navigateToPage('offers')}
-              className="text-[#00838B] hover:underline font-semibold whitespace-nowrap shrink-0"
-            >
-              {isAr ? 'تصفح العروض والحزم ←' : 'Explore Offers & Bundles →'}
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* Strictly Compliant 3-Zone Luxury Top Navigation Header (Zero Admin Buttons) */}
-      <header className="sticky top-0 z-30 bg-[#FAF9F5]/95 backdrop-blur-md border-b border-[#E6E1D6] px-6 sm:px-12 lg:px-16 py-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-6">
-          {/* Zone 1: Single Text Element Brand Wordmark */}
+      {/* Header: brand · primary navigation · icon utilities (theme, language, bag) */}
+      <header className="sticky top-0 z-40 bg-[#FAF9F5]/85 backdrop-blur-xl border-b border-[#E6E1D6]/80">
+        <div className="max-w-7xl mx-auto h-20 px-6 sm:px-12 lg:px-16 flex items-center justify-between gap-6">
           <button
             type="button"
             onClick={() => navigateToPage('home')}
-            className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#18181B] whitespace-nowrap shrink-0 text-start"
+            aria-label={isAr ? 'الصفحة الرئيسية' : 'Home'}
+            className="group flex items-center gap-3 shrink-0"
           >
             <FalconEmblem size={34} animated={false} />
-            <span>{isAr ? 'متجر دُسُر · DUSSUR' : 'DUSSUR STORE'}</span>
+            <span className="flex flex-col items-start leading-none">
+              <span className="text-base font-bold tracking-tight text-[#18181B]">
+                {isAr ? 'دُسُر' : 'DUSSUR'}
+              </span>
+              <span className="mt-1 text-[10px] font-mono-tabular tracking-[0.28em] text-[#78716C]">
+                FALCONS · OKHR
+              </span>
+            </span>
           </button>
 
-          {/* Zone 2: Dedicated Storefront Pages (Strictly Public — No Admin Button) */}
           <nav
-            aria-label={isAr ? 'التنقل الرئيسي' : 'Primary Navigation'}
-            className="hidden lg:flex items-center gap-7 text-xs sm:text-sm font-medium text-[#57534E]"
+            aria-label={isAr ? 'التنقل الرئيسي' : 'Primary navigation'}
+            className="hidden lg:flex items-center gap-10 text-sm font-medium text-[#57534E]"
           >
             {navItems.map((item) => {
               const isActive = activePage === item.id;
@@ -1330,18 +1324,16 @@ export default function App() {
                   key={item.id}
                   type="button"
                   onClick={() => navigateToPage(item.id)}
-                  className={`relative transition-colors whitespace-nowrap shrink-0 py-1.5 ${
-                    isActive
-                      ? 'text-[#18181B] font-bold'
-                      : 'hover:text-[#18181B]'
+                  className={`relative py-2 transition-colors ${
+                    isActive ? 'text-[#18181B]' : 'hover:text-[#18181B]'
                   }`}
                 >
                   <span>{isAr ? item.labelAr : item.labelEn}</span>
                   {isActive && (
                     <motion.span
                       layoutId="active-nav-underline"
-                      className="absolute inset-x-0 bottom-0 h-0.5 bg-[#00838B]"
-                      transition={{ duration: 0.25 }}
+                      className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#00838B]"
+                      transition={{ type: 'spring', stiffness: 500, damping: 40 }}
                     />
                   )}
                 </button>
@@ -1349,26 +1341,50 @@ export default function App() {
             })}
           </nav>
 
-          {/* Zone 3: 1 Primary Action Button (Order Bag) */}
-          <div className="flex items-center shrink-0">
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              data-testid="theme-toggle"
+              onClick={toggleTheme}
+              aria-label={
+                theme === 'dark'
+                  ? isAr ? 'التبديل إلى الوضع النهاري' : 'Switch to light mode'
+                  : isAr ? 'التبديل إلى الوضع الليلي' : 'Switch to dark mode'
+              }
+              title={theme === 'dark' ? (isAr ? 'وضع نهاري' : 'Light mode') : (isAr ? 'وضع ليلي' : 'Dark mode')}
+              className="w-10 h-10 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
+            >
+              {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setLang((l) => (l === 'ar' ? 'en' : 'ar'))}
+              aria-label={isAr ? 'Switch to English' : 'التبديل إلى العربية'}
+              title={isAr ? 'English' : 'العربية'}
+              className="w-10 h-10 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
+            >
+              <Languages className="w-4 h-4" />
+            </button>
+
             <button
               type="button"
               onClick={() => setIsCartOpen(true)}
               aria-label={isAr ? 'فتح سلة المشتريات' : 'Open shopping bag'}
-              className="px-4 py-2.5 text-xs font-semibold bg-[#18181B] text-[#FAF9F5] hover:bg-[#27272A] rounded-xl transition-colors flex items-center gap-2 whitespace-nowrap shrink-0"
+              className="relative w-10 h-10 rounded-full bg-[#18181B] text-[#FAF9F5] hover:bg-[#00838B] flex items-center justify-center transition-colors"
             >
-              <ShoppingBag className="w-3.5 h-3.5 text-[#00838B]" />
-              <span>
-                {isAr
-                  ? `حافظة الطلب (${cartTotals.totalItems})`
-                  : `Order Bag (${cartTotals.totalItems})`}
-              </span>
+              <ShoppingBag className="w-4 h-4" />
+              {cartTotals.totalItems > 0 && (
+                <span className="absolute -top-1 -end-1 min-w-5 h-5 px-1 rounded-full bg-[#00838B] text-white text-[10px] font-bold font-mono-tabular flex items-center justify-center">
+                  {cartTotals.totalItems}
+                </span>
+              )}
             </button>
           </div>
         </div>
 
-        {/* Mobile / Tablet Scrollable Navigation Strip */}
-        <div className="flex lg:hidden items-center gap-2 overflow-x-auto pt-3 mt-3 border-t border-[#EFECE6]">
+        {/* Mobile navigation */}
+        <div className="lg:hidden flex items-center gap-2 overflow-x-auto px-6 pb-3">
           {navItems.map((item) => {
             const isActive = activePage === item.id;
             return (
@@ -1376,7 +1392,7 @@ export default function App() {
                 key={item.id}
                 type="button"
                 onClick={() => navigateToPage(item.id)}
-                className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
+                className={`px-4 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
                   isActive
                     ? 'bg-[#18181B] text-[#FAF9F5]'
                     : 'bg-white text-[#57534E] border border-[#E6E1D6]'
@@ -1388,100 +1404,6 @@ export default function App() {
           })}
         </div>
       </header>
-
-      {/* Sub-Header Utility Bar (Heritage Identity, Retail/Wholesale Toggle, Dark Theme Toggle, Language Switcher — Zero Admin Buttons) */}
-      <div className="bg-white border-b border-[#EFECE6] px-6 sm:px-12 lg:px-16 py-3">
-        <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 text-xs text-[#57534E]">
-            <span>
-              {isAr
-                ? 'شركة دُسُر التجارية · تحت مظلة شركة أبناء وليد عبود'
-                : 'Dussur Trading Co. · Under Walid Abboud & Sons'}
-            </span>
-            <span aria-hidden="true">·</span>
-            <span className="font-mono-tabular font-semibold text-[#00838B]">
-              {isAr ? 'تأسست عام 2014' : 'Est. 2014'}
-            </span>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2.5">
-            {/* Retail / Wholesale Mode Segmented Control */}
-            <div
-              className="flex items-center gap-1 p-0.5 bg-[#EFECE4] rounded-lg"
-              role="group"
-              aria-label={isAr ? 'نمط التسعير' : 'Pricing Mode'}
-            >
-              <button
-                type="button"
-                onClick={() => setOrderMode('retail')}
-                className={`px-3 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
-                  orderMode === 'retail'
-                    ? 'bg-white text-[#18181B] shadow-xs'
-                    : 'text-[#57534E] hover:text-[#18181B]'
-                }`}
-              >
-                {isAr ? 'أسعار التجزئة' : 'Retail Pricing'}
-              </button>
-              <button
-                type="button"
-                data-testid="order-mode-wholesale"
-                onClick={() => setOrderMode('wholesale')}
-                className={`px-3 py-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 ${
-                  orderMode === 'wholesale'
-                    ? 'bg-[#00838B] text-white shadow-xs'
-                    : 'text-[#57534E] hover:text-[#18181B]'
-                }`}
-              >
-                {isAr
-                  ? 'جملة للتجار (-15% / -20%)'
-                  : 'B2B Dealer (-15% / -20%)'}
-              </button>
-            </div>
-
-            {/* Luxury Dark / Light Theme Switcher */}
-            <button
-              type="button"
-              data-testid="theme-toggle"
-              onClick={toggleTheme}
-              aria-label={
-                theme === 'dark'
-                  ? isAr
-                    ? 'التبديل إلى الثيم النهاري اللؤلؤي'
-                    : 'Switch to Pearl Light Theme'
-                  : isAr
-                    ? 'التبديل إلى الثيم الليلي الفاخر (Dark)'
-                    : 'Switch to Obsidian Dark Theme'
-              }
-              className="px-3 py-1 rounded-lg bg-white border border-[#D6CEBF] hover:border-[#00838B] text-xs font-semibold text-[#18181B] flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
-            >
-              {theme === 'dark' ? (
-                <>
-                  <Sun className="w-3.5 h-3.5 text-[#00838B]" />
-                  <span>{isAr ? 'الثيم اللؤلؤي' : 'Light Mode'}</span>
-                </>
-              ) : (
-                <>
-                  <Moon className="w-3.5 h-3.5 text-[#00838B]" />
-                  <span>{isAr ? 'ثيم Dark الفاخر' : 'Dark Mode'}</span>
-                </>
-              )}
-            </button>
-
-            {/* 1-Click Language Switcher */}
-            <button
-              type="button"
-              onClick={() => setLang((l) => (l === 'ar' ? 'en' : 'ar'))}
-              aria-label={
-                isAr ? 'Switch to English' : 'التبديل إلى العربية'
-              }
-              className="px-3 py-1 rounded-lg bg-white border border-[#D6CEBF] hover:border-[#18181B] text-xs font-semibold text-[#18181B] flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0"
-            >
-              <Globe className="w-3.5 h-3.5 text-[#00838B]" />
-              <span>{isAr ? 'English' : 'العربية'}</span>
-            </button>
-          </div>
-        </div>
-      </div>
 
       {/* Main Content Area by Active Page (Strictly Separated with Smooth Animations) */}
       <main id="top" className="flex-1">
@@ -1894,72 +1816,20 @@ export default function App() {
                       transition={{ duration: 0.55, delay: 0.1, ease: 'easeOut' }}
                       className="lg:col-span-5"
                     >
-                      <HeroEngineeringDesign
-                        lang={lang}
-                        branchesCount={branches.length}
-                        onNavigate={navigateToPage}
-                        onSelectBrandCatalog={(bId) => {
-                          setSelectedBrand(bId);
-                          navigateToPage('products');
-                        }}
-                      />
+                      <ScrollParallax distance={36}>
+                        <HeroEngineeringDesign
+                          lang={lang}
+                          branchesCount={branches.length}
+                          onNavigate={navigateToPage}
+                          onSelectBrandCatalog={(bId) => {
+                            setSelectedBrand(bId);
+                            navigateToPage('products');
+                          }}
+                        />
+                      </ScrollParallax>
                     </motion.div>
                   </div>
 
-                  {/* Full-Width 4-Column Quantitative Proof Strip Below Hero Split (Scroll-Animated) */}
-                  <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16 pt-12 border-t border-[#E6E1D6]">
-                    {[
-                      {
-                        stat: '2014 — 2026',
-                        descAr:
-                          'أكثر من 12 عاماً من الريادة الهندسية تحت مظلة شركة أبناء وليد عبود',
-                        descEn:
-                          '12+ years of industrial hardware leadership by Walid Abboud & Sons',
-                      },
-                      {
-                        stat: `${branches.length} ${isAr ? 'فروع رئيسية' : 'Regional Hubs'}`,
-                        descAr:
-                          'تغطية لوجستية مباشرة في سرمدا (إدلب)، جادة الخندق (حلب)، والخريبات (طرطوس)',
-                        descEn:
-                          'Direct showrooms & distribution in Sarmada, Aleppo, and Tartus',
-                      },
-                      {
-                        stat: '100% Brushless',
-                        descAr:
-                          'اعتمادية صناعية عالية مع كفالة ذهبية لمدة 12 شهراً على المعدات الكهربائية',
-                        descEn:
-                          'High-efficiency brushless engineering backed by 12-month warranty',
-                      },
-                      {
-                        stat: 'B2B & Retail',
-                        descAr:
-                          'تسعير مرن يخدم المهندس الفرد وتاجر الجملة وشركات المقاولات الكبرى',
-                        descEn:
-                          'Dual retail and wholesale inquiry workflows with instant WhatsApp dispatch',
-                      },
-                    ].map((item, idx) => (
-                      <motion.div
-                        key={idx}
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true, margin: '-30px' }}
-                        whileHover={{ y: -4 }}
-                        transition={{
-                          duration: 0.4,
-                          delay: idx * 0.08,
-                          ease: 'easeOut',
-                        }}
-                        className="bg-white border border-[#E6E1D6] hover:border-[#00838B] rounded-2xl p-6 transition-colors"
-                      >
-                        <span className="text-xl font-bold font-mono-tabular text-[#18181B] block mb-1">
-                          {item.stat}
-                        </span>
-                        <span className="text-xs text-[#57534E] leading-relaxed block">
-                          {isAr ? item.descAr : item.descEn}
-                        </span>
-                      </motion.div>
-                    ))}
-                  </div>
                 </div>
               </section>
 
@@ -1967,12 +1837,17 @@ export default function App() {
               <BrandTicker isAr={isAr} />
               <BrandStatsStrip isAr={isAr} />
 
-              {/* SECTION 1.5: Interactive Mouse-Scroll Engineering Anatomy Showcase */}
-              <InteractiveScrollShowcase
+              {/* CATEGORY TILES: icon cards with live counts */}
+              <CategoryShowcase
                 lang={lang}
-                onNavigate={navigateToPage}
-                onSelectBrandCatalog={(bId) => {
-                  setSelectedBrand(bId);
+                categories={CATEGORIES}
+                products={products}
+                onOpenCategory={(id) => {
+                  setSelectedCategory(id);
+                  navigateToPage('products');
+                }}
+                onViewAll={() => {
+                  setSelectedCategory('ALL');
                   navigateToPage('products');
                 }}
               />
@@ -2344,7 +2219,7 @@ export default function App() {
             </div>
 
             <div className="flex flex-wrap items-center gap-5">
-              {navItems.map((item) => (
+              {[...navItems, ...footerPageLinks].map((item) => (
                 <button
                   key={item.id}
                   type="button"

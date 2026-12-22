@@ -185,101 +185,39 @@ export const ProductCard: React.FC<ProductCardProps> = ({
         </div>
       </div>
 
-      {/* Pricing & Dual Actions Footer */}
-      <div className="px-6 pb-6 pt-4 border-t border-[#F3F1EC] bg-[#FAF9F5]/50">
-        {orderMode === 'retail' ? (
-          <div className="mb-4 space-y-2.5">
-            <div className="flex items-baseline justify-between gap-2">
-              <div>
-                <span className="block text-[11px] text-[#78716C]">
-                  {isAr ? 'سعر التجزئة المعتمد' : 'Official Retail Price'}
-                </span>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-xl font-bold font-mono-tabular text-[#18181B]">
-                    ${product.retailPrice}
-                  </span>
-                  {product.originalPrice &&
-                    product.originalPrice > product.retailPrice && (
-                      <span className="text-xs font-mono-tabular text-[#78716C] line-through">
-                        ${product.originalPrice}
-                      </span>
-                    )}
-                  <span className="text-xs text-[#78716C]">USD</span>
-                </div>
-              </div>
-
-              <button
-                type="button"
-                onClick={() => onOpenDetail(product)}
-                className="text-xs font-medium text-[#78716C] hover:text-[#18181B] flex items-center gap-0.5 whitespace-nowrap shrink-0"
-              >
-                <span>{isAr ? 'المواصفات' : 'Specs'}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </button>
-            </div>
-
-            {/* Dealer Wholesale 15% & 20% Compact Tier Bar */}
-            <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 px-2.5 py-1.5 rounded-lg bg-[#00838B]/8 border border-[#00838B]/25 text-[11px]">
-              <span className="font-semibold text-[#006B72] whitespace-nowrap shrink-0">
-                {isAr ? 'جملة للتجار:' : 'B2B Dealer:'}
+      {/* Price & actions footer: one clear price, dealer pricing as a quiet link */}
+      <div className="px-6 pb-6 pt-5 border-t border-[#F3F1EC]">
+        <div className="flex items-end justify-between gap-3 mb-4">
+          <div className="min-w-0">
+            <span className="block text-[11px] tracking-wide text-[#78716C]">
+              {isAr ? 'السعر' : 'Price'}
+            </span>
+            <div className="flex items-baseline gap-2 mt-0.5">
+              <span className="text-2xl font-bold font-mono-tabular text-[#18181B]">
+                ${product.retailPrice}
               </span>
-              <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-mono-tabular whitespace-nowrap">
-                <span className="text-[#18181B] font-semibold">
-                  -15%: <strong className="text-[#00838B]">${tier15Price}</strong>
-                </span>
-                <span className="text-[#00838B]/50">|</span>
-                <span className="text-[#18181B] font-semibold">
-                  -20%: <strong className="text-[#006B72]">${tier20Price}</strong>
-                </span>
-              </div>
+              {product.originalPrice &&
+                product.originalPrice > product.retailPrice && (
+                  <span className="text-xs font-mono-tabular text-[#78716C] line-through">
+                    ${product.originalPrice}
+                  </span>
+                )}
             </div>
           </div>
-        ) : (
-          <div className="mb-4 space-y-2.5">
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-1.5 text-[11px] text-[#00838B] font-semibold">
-                <span>
-                  {isAr
-                    ? `أسعار الجملة للتجار (الحد الأدنى ${product.wholesaleMinQty} قطع)`
-                    : `B2B Dealer Tiers (MOQ ${product.wholesaleMinQty}+)`}
-                </span>
-              </div>
-              <span className="text-[11px] font-mono-tabular text-[#78716C] line-through">
-                {isAr ? `تجزئة $${product.retailPrice}` : `Retail $${product.retailPrice}`}
-              </span>
-            </div>
 
-            <div className="grid grid-cols-2 gap-2">
-              <div className="rounded-lg bg-white border border-[#00838B]/30 px-2.5 py-2">
-                <span className="block text-[10px] font-semibold text-[#00838B]">
-                  {isAr ? 'خصم تجار 15%' : 'Dealer -15%'}
-                </span>
-                <div className="flex items-baseline gap-1 mt-0.5">
-                  <span className="text-base font-bold font-mono-tabular text-[#18181B]">
-                    ${tier15Price}
-                  </span>
-                  <span className="text-[10px] text-[#78716C]">
-                    {isAr ? `(${product.wholesaleMinQty}+)` : `(${product.wholesaleMinQty}+)`}
-                  </span>
-                </div>
-              </div>
-
-              <div className="rounded-lg bg-[#00838B]/10 border border-[#00838B] px-2.5 py-2">
-                <span className="block text-[10px] font-bold text-[#006B72]">
-                  {isAr ? 'جملة كبرى 20%' : 'Bulk -20%'}
-                </span>
-                <div className="flex items-baseline gap-1 mt-0.5">
-                  <span className="text-base font-bold font-mono-tabular text-[#006B72]">
-                    ${tier20Price}
-                  </span>
-                  <span className="text-[10px] text-[#57534E]">
-                    {isAr ? '(10+ قطع)' : '(10+ pcs)'}
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        )}
+          <button
+            type="button"
+            onClick={() => onOpenDetail(product)}
+            className="group inline-flex items-center gap-1 text-xs font-semibold text-[#00838B] hover:text-[#006B72] whitespace-nowrap transition-colors"
+          >
+            <span>
+              {isAr
+                ? `سعر التاجر من $${tier20Price}`
+                : `Dealer price from $${tier20Price}`}
+            </span>
+            <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </button>
+        </div>
 
         {/* Dual Action Buttons */}
         <div className="grid grid-cols-2 gap-3">
