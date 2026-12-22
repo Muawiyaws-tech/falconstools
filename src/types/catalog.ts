@@ -158,6 +158,8 @@ export interface PromoBannerSlide {
   ctaTextEn: string;
   targetPage: PageId;
   highlightCode?: string;
+  /** Optional background photo for the banner card (shown softly behind the text). */
+  imageUrl?: string;
   active: boolean;
 }
 

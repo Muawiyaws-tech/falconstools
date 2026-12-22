@@ -8,6 +8,7 @@ import {
   ChevronRight,
   Globe,
   Languages,
+  Menu,
   MapPin,
   Megaphone,
   Moon,
@@ -20,6 +21,7 @@ import {
   Sun,
   Tag,
   Wrench,
+  X,
 } from 'lucide-react';
 import {
   BranchInfo,
@@ -512,6 +514,7 @@ export default function App() {
   // Modals & Drawers
   const [detailProduct, setDetailProduct] = useState<Product | null>(null);
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [comparedIds, setComparedIds] = useState<string[]>([]);
   const [isCompareOpen, setIsCompareOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -1293,29 +1296,30 @@ export default function App() {
       {/* Interactive Floating Mouse Scroll & Section Navigator HUD */}
       <ScrollInteractiveHud lang={lang} activePage={activePage} />
 
-      {/* Header: brand · primary navigation · icon utilities (theme, language, bag) */}
+      {/* Single top bar: brand · primary pages · secondary pages (small) · icon utilities */}
       <header className="sticky top-0 z-40 bg-[#FAF9F5]/85 backdrop-blur-xl border-b border-[#E6E1D6]/80">
-        <div className="max-w-7xl mx-auto h-20 px-6 sm:px-12 lg:px-16 flex items-center justify-between gap-6">
+        <div className="max-w-7xl mx-auto h-16 px-5 sm:px-10 lg:px-14 flex items-center gap-5 xl:gap-7">
           <button
             type="button"
             onClick={() => navigateToPage('home')}
             aria-label={isAr ? 'الصفحة الرئيسية' : 'Home'}
-            className="group flex items-center gap-3 shrink-0"
+            className="flex items-center gap-2.5 shrink-0"
           >
-            <FalconEmblem size={34} animated={false} />
+            <FalconEmblem size={28} animated={false} />
             <span className="flex flex-col items-start leading-none">
-              <span className="text-base font-bold tracking-tight text-[#18181B]">
+              <span className="text-sm font-bold tracking-tight text-[#18181B]">
                 {isAr ? 'دُسُر' : 'DUSSUR'}
               </span>
-              <span className="mt-1 text-[10px] font-mono-tabular tracking-[0.28em] text-[#78716C]">
+              <span className="mt-0.5 text-[9px] font-mono-tabular tracking-[0.24em] text-[#78716C]">
                 FALCONS · OKHR
               </span>
             </span>
           </button>
 
+          {/* Primary pages */}
           <nav
             aria-label={isAr ? 'التنقل الرئيسي' : 'Primary navigation'}
-            className="hidden lg:flex items-center gap-10 text-sm font-medium text-[#57534E]"
+            className="hidden lg:flex items-center gap-5 xl:gap-7 text-sm font-semibold"
           >
             {navItems.map((item) => {
               const isActive = activePage === item.id;
@@ -1324,15 +1328,16 @@ export default function App() {
                   key={item.id}
                   type="button"
                   onClick={() => navigateToPage(item.id)}
-                  className={`relative py-2 transition-colors ${
-                    isActive ? 'text-[#18181B]' : 'hover:text-[#18181B]'
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`relative py-1 transition-colors ${
+                    isActive ? 'text-[#18181B]' : 'text-[#57534E] hover:text-[#18181B]'
                   }`}
                 >
                   <span>{isAr ? item.labelAr : item.labelEn}</span>
                   {isActive && (
                     <motion.span
                       layoutId="active-nav-underline"
-                      className="absolute inset-x-0 -bottom-0.5 h-0.5 bg-[#00838B]"
+                      className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#00838B]"
                       transition={{ type: 'spring', stiffness: 500, damping: 40 }}
                     />
                   )}
@@ -1341,7 +1346,38 @@ export default function App() {
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          {/* Secondary pages: small, beside the primary group */}
+          <div className="hidden lg:flex items-center gap-4 xl:gap-5 ps-5 xl:ps-6 border-s border-[#E6E1D6] text-xs text-[#78716C]">
+            {footerPageLinks.map((item) => {
+              const isActive = activePage === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => navigateToPage(item.id)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`transition-colors whitespace-nowrap ${
+                    isActive ? 'text-[#18181B] font-semibold' : 'hover:text-[#18181B]'
+                  }`}
+                >
+                  {isAr ? item.labelAr : item.labelEn}
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Utilities: menu (small screens), theme, language, bag (icons only) */}
+          <div className="ms-auto flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((o) => !o)}
+              aria-expanded={mobileMenuOpen}
+              aria-label={isAr ? 'قائمة الصفحات' : 'Pages menu'}
+              className="lg:hidden w-9 h-9 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] flex items-center justify-center"
+            >
+              {mobileMenuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+            </button>
+
             <button
               type="button"
               data-testid="theme-toggle"
@@ -1352,7 +1388,7 @@ export default function App() {
                   : isAr ? 'التبديل إلى الوضع الليلي' : 'Switch to dark mode'
               }
               title={theme === 'dark' ? (isAr ? 'وضع نهاري' : 'Light mode') : (isAr ? 'وضع ليلي' : 'Dark mode')}
-              className="w-10 h-10 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
+              className="w-9 h-9 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
             >
               {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
@@ -1362,7 +1398,7 @@ export default function App() {
               onClick={() => setLang((l) => (l === 'ar' ? 'en' : 'ar'))}
               aria-label={isAr ? 'Switch to English' : 'التبديل إلى العربية'}
               title={isAr ? 'English' : 'العربية'}
-              className="w-10 h-10 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
+              className="w-9 h-9 rounded-full border border-[#E6E1D6] bg-white/70 text-[#18181B] hover:border-[#00838B] hover:text-[#00838B] flex items-center justify-center transition-colors"
             >
               <Languages className="w-4 h-4" />
             </button>
@@ -1371,7 +1407,7 @@ export default function App() {
               type="button"
               onClick={() => setIsCartOpen(true)}
               aria-label={isAr ? 'فتح سلة المشتريات' : 'Open shopping bag'}
-              className="relative w-10 h-10 rounded-full bg-[#18181B] text-[#FAF9F5] hover:bg-[#00838B] flex items-center justify-center transition-colors"
+              className="relative w-9 h-9 rounded-full bg-[#18181B] text-[#FAF9F5] hover:bg-[#00838B] flex items-center justify-center transition-colors"
             >
               <ShoppingBag className="w-4 h-4" />
               {cartTotals.totalItems > 0 && (
@@ -1383,26 +1419,32 @@ export default function App() {
           </div>
         </div>
 
-        {/* Mobile navigation */}
-        <div className="lg:hidden flex items-center gap-2 overflow-x-auto px-6 pb-3">
-          {navItems.map((item) => {
-            const isActive = activePage === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => navigateToPage(item.id)}
-                className={`px-4 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors ${
-                  isActive
-                    ? 'bg-[#18181B] text-[#FAF9F5]'
-                    : 'bg-white text-[#57534E] border border-[#E6E1D6]'
-                }`}
-              >
-                {isAr ? item.labelAr : item.labelEn}
-              </button>
-            );
-          })}
-        </div>
+        {/* Small screens: all pages in a drop-down panel attached to the same bar */}
+        {mobileMenuOpen && (
+          <div className="lg:hidden border-t border-[#E6E1D6]/80 bg-[#FAF9F5] px-5 py-4 grid grid-cols-2 gap-2">
+            {[...navItems, ...footerPageLinks].map((item) => {
+              const isActive = activePage === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => {
+                    navigateToPage(item.id);
+                    setMobileMenuOpen(false);
+                  }}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`px-4 py-3 rounded-xl text-sm font-semibold text-start transition-colors ${
+                    isActive
+                      ? 'bg-[#18181B] text-[#FAF9F5]'
+                      : 'bg-white text-[#18181B] border border-[#E6E1D6]'
+                  }`}
+                >
+                  {isAr ? item.labelAr : item.labelEn}
+                </button>
+              );
+            })}
+          </div>
+        )}
       </header>
 
       {/* Main Content Area by Active Page (Strictly Separated with Smooth Animations) */}
@@ -1606,7 +1648,20 @@ export default function App() {
                         transition={{ duration: 0.4, ease: 'easeOut' }}
                         className="bg-[#18181B] text-[#FAF9F5] border border-[#00838B] rounded-3xl p-8 sm:p-10 shadow-md relative overflow-hidden"
                       >
-                        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        {currentSlide.imageUrl && (
+                          <>
+                            <img
+                              src={currentSlide.imageUrl}
+                              alt=""
+                              aria-hidden="true"
+                              loading="lazy"
+                              decoding="async"
+                              className="absolute inset-0 w-full h-full object-cover opacity-40"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-l from-[#18181B]/30 via-[#18181B]/75 to-[#18181B]" />
+                          </>
+                        )}
+                        <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                           <div className="lg:col-span-8 space-y-3">
                             <div className="flex flex-wrap items-center gap-3">
                               <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-lg bg-[#00838B] text-white text-xs font-bold">

@@ -204,6 +204,7 @@ export const SmartAdminDashboard: React.FC<SmartAdminDashboardProps> = ({
   const [newBannerCtaAr, setNewBannerCtaAr] = useState('استكشف العرض الآن');
   const [newBannerTargetPage, setNewBannerTargetPage] = useState<PageId>('offers');
   const [newBannerHighlightCode, setNewBannerHighlightCode] = useState('FALCONS & OKHR');
+  const [newBannerImageUrl, setNewBannerImageUrl] = useState('');
 
   // New Marketing Post form state
   const [newPostTagAr, setNewPostTagAr] = useState('بوست تسويقي · معدات احترافية');
@@ -612,11 +613,13 @@ export const SmartAdminDashboard: React.FC<SmartAdminDashboardProps> = ({
       ctaTextEn: newBannerCtaAr.trim() || 'Explore Now',
       targetPage: newBannerTargetPage,
       highlightCode: newBannerHighlightCode.trim() || 'DUSSUR PRO',
+      imageUrl: newBannerImageUrl.trim() || undefined,
       active: true,
     };
     onUpdatePromoBanners([slide, ...promoBanners]);
     setNewBannerTitleAr('');
     setNewBannerSubtitleAr('');
+    setNewBannerImageUrl('');
     showBanner(
       isAr
         ? 'تمت إضافة الشريحة الإعلانية إلى الشريط الترويجي في الصفحة الرئيسية!'
@@ -1093,6 +1096,19 @@ export const SmartAdminDashboard: React.FC<SmartAdminDashboardProps> = ({
                       className="w-full bg-white border border-[#D6CEBF] rounded-lg px-3 py-1.5 text-xs font-mono-tabular font-bold text-[#18181B]"
                     />
                   </div>
+                </div>
+
+                <div>
+                  <label className="block text-[11px] text-[#78716C] mb-1">
+                    {isAr ? 'رابط صورة الخلفية (اختياري)' : 'Background image URL (optional)'}
+                  </label>
+                  <input
+                    type="url"
+                    value={newBannerImageUrl}
+                    onChange={(e) => setNewBannerImageUrl(e.target.value)}
+                    placeholder="https://…"
+                    className="w-full bg-white border border-[#D6CEBF] rounded-lg px-3 py-1.5 text-xs text-[#18181B]"
+                  />
                 </div>
 
                 <div>
