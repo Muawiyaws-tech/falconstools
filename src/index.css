@@ -143,3 +143,103 @@ html {
 .dark-luxury ::-webkit-scrollbar-thumb {
   background: #00838B;
 }
+
+/* ===================================================================
+   FALCONS identity motion system
+   =================================================================== */
+
+/* Shimmer placeholder while product photos stream in */
+.product-shimmer {
+  background: linear-gradient(
+    110deg,
+    rgba(239, 236, 228, 0.6) 20%,
+    rgba(255, 255, 255, 0.95) 45%,
+    rgba(0, 131, 139, 0.12) 50%,
+    rgba(255, 255, 255, 0.95) 55%,
+    rgba(239, 236, 228, 0.6) 80%
+  );
+  background-size: 220% 100%;
+  animation: product-shimmer-sweep 1.6s ease-in-out infinite;
+}
+
+@keyframes product-shimmer-sweep {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+/* Infinite brand ticker (works in RTL too: content slides right-to-left) */
+.brand-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: brand-ticker 38s linear infinite;
+}
+
+.brand-ticker:hover .brand-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes brand-ticker {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Gentle idle float for the falcon emblem */
+.falcon-float {
+  animation: falcon-float 6s ease-in-out infinite;
+}
+
+@keyframes falcon-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(-2deg);
+  }
+}
+
+/* Slow conic light sweep for premium surfaces */
+.light-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.light-sweep::after {
+  content: '';
+  position: absolute;
+  inset: -40% -60%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    rgba(34, 178, 188, 0.18) 40deg,
+    transparent 90deg
+  );
+  animation: light-sweep-spin 14s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes light-sweep-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

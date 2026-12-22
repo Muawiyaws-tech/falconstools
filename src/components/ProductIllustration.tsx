@@ -25,6 +25,7 @@ export const ProductIllustration: React.FC<ProductIllustrationProps> = ({
   const secondaryAccent = '#00838B';
 
   const [rotationDeg, setRotationDeg] = useState<number>(0);
+  const [imgLoaded, setImgLoaded] = useState(false);
 
   if (customImageUrl && !imgError) {
     const isRotatedVertical = rotationDeg === 90 || rotationDeg === 270;
@@ -38,14 +39,23 @@ export const ProductIllustration: React.FC<ProductIllustrationProps> = ({
           loading="lazy"
           decoding="async"
           referrerPolicy="no-referrer"
+          onLoad={() => setImgLoaded(true)}
           onError={() => setImgError(true)}
           style={{
             transform: rotationDeg
               ? `rotate(${rotationDeg}deg) scale(${isRotatedVertical ? 0.82 : 1})`
               : undefined,
           }}
-          className="w-full h-full object-contain p-5 transition-transform duration-200"
+          className={`w-full h-full object-contain p-5 transition-[transform,opacity] duration-500 ease-out group-hover:scale-[1.06] ${
+            imgLoaded ? 'opacity-100' : 'opacity-0'
+          }`}
         />
+        {!imgLoaded && (
+          <span
+            aria-hidden="true"
+            className="absolute inset-0 product-shimmer"
+          />
+        )}
         <span
           role="button"
           tabIndex={0}

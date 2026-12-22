@@ -375,7 +375,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     <>
                       <div className="grid grid-cols-3 px-4 py-2.5">
                         <dt className="text-[#78716C]">
-                          {isAr ? 'الفولتية / التغذية' : 'Voltage / Power'}
+                          {isAr ? 'المواصفة الأساسية' : 'Key Specification'}
                         </dt>
                         <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
                           {product.technicalSpecs.voltage}
@@ -383,7 +383,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                       </div>
                       <div className="grid grid-cols-3 px-4 py-2.5">
                         <dt className="text-[#78716C]">
-                          {isAr ? 'القدرة / العزم' : 'Capacity / Torque'}
+                          {isAr ? 'الميزة الفنية' : 'Technical Feature'}
                         </dt>
                         <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
                           {product.technicalSpecs.powerOrTorque}
@@ -391,7 +391,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                       </div>
                       <div className="grid grid-cols-3 px-4 py-2.5">
                         <dt className="text-[#78716C]">
-                          {isAr ? 'السرعة / الأداء' : 'Speed / Duty'}
+                          {isAr ? 'المكوّن / الخاصية' : 'Component / Feature'}
                         </dt>
                         <dd className="col-span-2 font-mono-tabular font-medium text-[#18181B]">
                           {product.technicalSpecs.rpm}

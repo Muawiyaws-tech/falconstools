@@ -58,7 +58,7 @@ import { ProductCard } from './components/ProductCard';
 import { ProductDetailModal } from './components/ProductDetailModal';
 import { CompareDrawer } from './components/CompareDrawer';
 import { CartDrawer } from './components/CartDrawer';
-import { AdminTab, SmartAdminDashboard } from './components/SmartAdminDashboard';
+import type { AdminTab } from './components/SmartAdminDashboard';
 import { ProductIllustration } from './components/ProductIllustration';
 import {
   AboutPageView,
@@ -67,11 +67,25 @@ import {
   OffersPageView,
 } from './components/StorePages';
 import { ProductTrackingPage } from './components/ProductTrackingPage';
-import { GoogleDrivePickerModal } from './components/GoogleDrivePickerModal';
 import { HeroEngineeringDesign } from './components/HeroEngineeringDesign';
 import { InteractiveBranchesMap } from './components/InteractiveBranchesMap';
 import { InteractiveScrollShowcase } from './components/InteractiveScrollShowcase';
 import { ScrollInteractiveHud } from './components/ScrollInteractiveHud';
+import { FalconEmblem } from './components/FalconEmblem';
+import { BrandStatsStrip, BrandTicker } from './components/BrandMotionStrips';
+
+// Admin-only code (dashboard, charts, Drive picker) is split out so the public
+// storefront does not download recharts and the 3,000-line dashboard.
+const SmartAdminDashboard = React.lazy(() =>
+  import('./components/SmartAdminDashboard').then((m) => ({
+    default: m.SmartAdminDashboard,
+  }))
+);
+const GoogleDrivePickerModal = React.lazy(() =>
+  import('./components/GoogleDrivePickerModal').then((m) => ({
+    default: m.GoogleDrivePickerModal,
+  }))
+);
 
 const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v4';
 const STORAGE_KEY_CART = 'dussur_luxury_cart_v3';
@@ -85,6 +99,17 @@ const STORAGE_KEY_TRACKED_ORDERS = 'dussur_luxury_tracked_orders_v3';
 const STORAGE_KEY_SITE = 'dussur_luxury_site_v3';
 const STORAGE_KEY_INQUIRIES = 'dussur_luxury_inquiries_v3';
 const STORAGE_KEY_THEME = 'dussur_luxury_theme_v1';
+
+function AdminLoadingFallback({ isAr }: { isAr: boolean }) {
+  return (
+    <div className="min-h-[60vh] flex items-center justify-center text-sm text-[#57534E]">
+      <span className="flex items-center gap-3">
+        <span className="w-2.5 h-2.5 rounded-full bg-[#00838B] animate-pulse" />
+        {isAr ? 'جارِ تحميل لوحة الإدارة…' : 'Loading admin portal…'}
+      </span>
+    </div>
+  );
+}
 
 function checkStandaloneAdminUrl(): boolean {
   if (typeof window === 'undefined') return false;
@@ -1185,6 +1210,7 @@ export default function App() {
         </header>
 
         <main className="flex-1">
+          <React.Suspense fallback={<AdminLoadingFallback isAr={isAr} />}>
           <SmartAdminDashboard
             products={products}
             categories={CATEGORIES}
@@ -1222,17 +1248,22 @@ export default function App() {
               setActivePage('home');
             }}
           />
+          </React.Suspense>
         </main>
 
-        <GoogleDrivePickerModal
-          isOpen={isDriveModalOpen}
-          lang={lang}
-          products={products}
-          targetProductId={driveTargetProductId}
-          onAssignImageToProduct={handleAssignDriveImageToProduct}
-          onCreateProductWithDriveImage={handleCreateProductWithDriveImage}
-          onClose={() => setIsDriveModalOpen(false)}
-        />
+        {isDriveModalOpen && (
+          <React.Suspense fallback={null}>
+            <GoogleDrivePickerModal
+              isOpen={isDriveModalOpen}
+              lang={lang}
+              products={products}
+              targetProductId={driveTargetProductId}
+              onAssignImageToProduct={handleAssignDriveImageToProduct}
+              onCreateProductWithDriveImage={handleCreateProductWithDriveImage}
+              onClose={() => setIsDriveModalOpen(false)}
+            />
+          </React.Suspense>
+        )}
       </div>
     );
   }
@@ -1281,9 +1312,10 @@ export default function App() {
           <button
             type="button"
             onClick={() => navigateToPage('home')}
-            className="text-lg font-bold tracking-tight text-[#18181B] whitespace-nowrap shrink-0 text-start"
+            className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-[#18181B] whitespace-nowrap shrink-0 text-start"
           >
-            {isAr ? 'متجر دُسُر · DUSSUR' : 'DUSSUR STORE'}
+            <FalconEmblem size={34} animated={false} />
+            <span>{isAr ? 'متجر دُسُر · DUSSUR' : 'DUSSUR STORE'}</span>
           </button>
 
           {/* Zone 2: Dedicated Storefront Pages (Strictly Public — No Admin Button) */}
@@ -1931,6 +1963,10 @@ export default function App() {
                 </div>
               </section>
 
+              {/* FALCONS identity ticker + animated stats (count-up on scroll) */}
+              <BrandTicker isAr={isAr} />
+              <BrandStatsStrip isAr={isAr} />
+
               {/* SECTION 1.5: Interactive Mouse-Scroll Engineering Anatomy Showcase */}
               <InteractiveScrollShowcase
                 lang={lang}
@@ -2291,6 +2327,8 @@ export default function App() {
       <footer className="bg-white border-t border-[#E6E1D6] py-14 px-6 sm:px-12 lg:px-16 text-xs text-[#57534E]">
         <div className="max-w-7xl mx-auto space-y-8">
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-[#EFECE6]">
+            <div className="flex items-start gap-4">
+              <FalconEmblem size={56} tone="light" animated={false} className="shrink-0" />
             <div>
               <span className="text-base font-bold text-[#18181B] block mb-1.5">
                 {isAr
@@ -2302,6 +2340,7 @@ export default function App() {
                   ? 'تأسست عام 2014 · الوكيل والموزع المعتمد لمعدات Falcons Tools و OKHR Tools في سوريا'
                   : 'Founded in 2014 · Official Distributor of Falcons Tools & OKHR Tools'}
               </span>
+            </div>
             </div>
 
             <div className="flex flex-wrap items-center gap-5">

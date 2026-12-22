@@ -219,11 +219,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             </div>
 
             {/* Dealer Wholesale 15% & 20% Compact Tier Bar */}
-            <div className="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg bg-[#00838B]/8 border border-[#00838B]/25 text-[11px]">
-              <span className="font-semibold text-[#006B72] shrink-0">
+            <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-1 px-2.5 py-1.5 rounded-lg bg-[#00838B]/8 border border-[#00838B]/25 text-[11px]">
+              <span className="font-semibold text-[#006B72] whitespace-nowrap shrink-0">
                 {isAr ? 'جملة للتجار:' : 'B2B Dealer:'}
               </span>
-              <div className="flex items-center gap-2 font-mono-tabular">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 font-mono-tabular whitespace-nowrap">
                 <span className="text-[#18181B] font-semibold">
                   -15%: <strong className="text-[#00838B]">${tier15Price}</strong>
                 </span>

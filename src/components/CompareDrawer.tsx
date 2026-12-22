@@ -146,40 +146,40 @@ export const CompareDrawer: React.FC<CompareDrawerProps> = ({
                 </tr>
                 <tr>
                   <td className="p-3.5 bg-[#F3F1EC] border border-[#E6E1D6] font-semibold text-[#18181B]">
-                    {isAr ? 'الفولتية والتغذية' : 'Voltage / Power Supply'}
+                    {isAr ? 'المواصفة الأساسية' : 'Key Specification'}
                   </td>
                   {comparedProducts.map((p) => (
                     <td
                       key={p.id}
                       className="p-3.5 bg-white border border-[#E6E1D6] font-mono-tabular text-[#18181B]"
                     >
-                      {p.technicalSpecs?.voltage || '220V / 21V'}
+                      {p.technicalSpecs?.voltage || '—'}
                     </td>
                   ))}
                 </tr>
                 <tr>
                   <td className="p-3.5 bg-[#F3F1EC] border border-[#E6E1D6] font-semibold text-[#18181B]">
-                    {isAr ? 'العزم / الاستطاعة' : 'Torque / Output'}
+                    {isAr ? 'الميزة الفنية' : 'Technical Feature'}
                   </td>
                   {comparedProducts.map((p) => (
                     <td
                       key={p.id}
                       className="p-3.5 bg-white border border-[#E6E1D6] font-mono-tabular font-medium text-[#18181B]"
                     >
-                      {p.technicalSpecs?.powerOrTorque || 'Heavy Duty'}
+                      {p.technicalSpecs?.powerOrTorque || '—'}
                     </td>
                   ))}
                 </tr>
                 <tr>
                   <td className="p-3.5 bg-[#F3F1EC] border border-[#E6E1D6] font-semibold text-[#18181B]">
-                    {isAr ? 'سرعة الدوران (RPM)' : 'Rotational Speed (RPM)'}
+                    {isAr ? 'المكوّن / الخاصية' : 'Component / Feature'}
                   </td>
                   {comparedProducts.map((p) => (
                     <td
                       key={p.id}
                       className="p-3.5 bg-white border border-[#E6E1D6] font-mono-tabular text-[#18181B]"
                     >
-                      {p.technicalSpecs?.rpm || 'Industrial Grade'}
+                      {p.technicalSpecs?.rpm || '—'}
                     </td>
                   ))}
                 </tr>
