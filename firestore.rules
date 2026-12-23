@@ -1,0 +1,61 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // An admin is a signed-in user whose admins/{uid} document has active == true.
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+        && get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.active == true;
+    }
+
+    function isStr(v, min, max) {
+      return v is string && v.size() >= min && v.size() <= max;
+    }
+
+    // Public contact form: only known fields, sane lengths, always stored as "new".
+    function isValidInquiry() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['id', 'fullName', 'companyName', 'phone', 'branchId',
+                               'inquiryType', 'message', 'createdAt', 'status', '_order'])
+        && isStr(d.id, 1, 80)
+        && isStr(d.fullName, 2, 120)
+        && isStr(d.companyName, 0, 160)
+        && isStr(d.phone, 6, 40)
+        && isStr(d.branchId, 1, 40)
+        && isStr(d.inquiryType, 1, 40)
+        && isStr(d.message, 5, 3000)
+        && isStr(d.createdAt, 10, 10)
+        && d.status == 'new';
+    }
+
+    // Admin list. Users can read their own entry (so the app can check it); nobody writes it from the app.
+    match /admins/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // Storefront settings: public read, admin write.
+    match /site/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /products/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /bundles/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Customer messages: anyone may create a valid one; only admins read or change them.
+    match /inquiries/{id} {
+      allow create: if isValidInquiry() || isAdmin();
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}

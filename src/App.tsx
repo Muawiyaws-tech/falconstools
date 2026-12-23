@@ -60,6 +60,18 @@ import { ProductDetailModal } from './components/ProductDetailModal';
 import { CompareDrawer } from './components/CompareDrawer';
 import { CartDrawer } from './components/CartDrawer';
 import type { AdminTab } from './components/SmartAdminDashboard';
+import { AdminAccessGate } from './components/AdminAccessGate';
+import {
+  createInquiry,
+  CloudStatus,
+  getCloudStatus,
+  startCloudSync,
+  subscribeCloudStatus,
+  syncBundles,
+  syncInquiries,
+  syncProducts,
+  syncSite,
+} from './services/cloudStore';
 import { ProductIllustration } from './components/ProductIllustration';
 import {
   AboutPageView,
@@ -349,20 +361,7 @@ export default function App() {
     } catch {
       // ignore
     }
-    return [
-      {
-        id: 'inq-sample-1',
-        fullName: 'م. سامر الحسن',
-        companyName: 'شركة العمران للمقاولات الهندسية',
-        phone: '+963 944 000 111',
-        branchId: 'aleppo',
-        inquiryType: 'wholesale',
-        message:
-          'نرغب بالحصول على عرض سعر جملة لـ 15 طقم Falcons 21V Brushless مع 10 صناديق عدة OKHR 108 قطع لمشروع إنشائي في حلب.',
-        createdAt: '2026-03-20',
-        status: 'new',
-      },
-    ];
+    return [];
   });
 
   // Cart state
@@ -378,6 +377,61 @@ export default function App() {
     }
     return [];
   });
+
+  // Cloud sync (Firestore). Remote data replaces local cache; admin edits are written back.
+  const [cloudStatus, setCloudStatus] = useState<CloudStatus>(getCloudStatus);
+  useEffect(() => subscribeCloudStatus(setCloudStatus), []);
+  useEffect(
+    () =>
+      startCloudSync({
+        onProducts: setProducts,
+        onBundles: setBundles,
+        onInquiries: setInquiries,
+        onSite: (remote) => {
+          if (remote.siteConfig) setSiteConfig(remote.siteConfig);
+          if (remote.branches) setBranches(remote.branches);
+          if (remote.brandConfigs) setBrandConfigs(remote.brandConfigs);
+          if (remote.catalogDocs) setCatalogDocs(remote.catalogDocs);
+          if (remote.promoBanners) setPromoBanners(remote.promoBanners);
+          if (remote.marketingPosts) setMarketingPosts(remote.marketingPosts);
+          if (remote.trackedOrders) setTrackedOrders(remote.trackedOrders);
+        },
+      }),
+    []
+  );
+
+  useEffect(() => {
+    syncProducts(products);
+  }, [products, cloudStatus]);
+
+  useEffect(() => {
+    syncBundles(bundles);
+  }, [bundles, cloudStatus]);
+
+  useEffect(() => {
+    syncSite({
+      siteConfig,
+      branches,
+      brandConfigs,
+      catalogDocs,
+      promoBanners,
+      marketingPosts,
+      trackedOrders,
+    });
+  }, [
+    siteConfig,
+    branches,
+    brandConfigs,
+    catalogDocs,
+    promoBanners,
+    marketingPosts,
+    trackedOrders,
+    cloudStatus,
+  ]);
+
+  useEffect(() => {
+    syncInquiries(inquiries);
+  }, [inquiries, cloudStatus]);
 
   // Persist states
   useEffect(() => {
@@ -796,11 +850,21 @@ export default function App() {
       status: 'new',
     };
     setInquiries((prev) => [entry, ...prev]);
-    triggerToast(
-      isAr
-        ? 'تم إرسال رسالتك إلى فريق المبيعات وحفظها في صندوق الوارد'
-        : 'Your inquiry has been sent and logged in the sales inbox'
-    );
+    createInquiry(entry)
+      .then(() =>
+        triggerToast(
+          isAr
+            ? 'تم إرسال رسالتك إلى فريق المبيعات'
+            : 'Your inquiry has been sent to the sales team'
+        )
+      )
+      .catch(() =>
+        triggerToast(
+          isAr
+            ? 'تعذّر إرسال الرسالة الآن. يرجى التواصل عبر واتساب'
+            : 'Could not send your inquiry. Please contact us on WhatsApp'
+        )
+      );
   };
 
   const handleResetAllData = () => {
@@ -1177,6 +1241,7 @@ export default function App() {
         </header>
 
         <main className="flex-1">
+          <AdminAccessGate isAr={isAr}>
           <React.Suspense fallback={<AdminLoadingFallback isAr={isAr} />}>
           <SmartAdminDashboard
             products={products}
@@ -1216,6 +1281,7 @@ export default function App() {
             }}
           />
           </React.Suspense>
+          </AdminAccessGate>
         </main>
 
         {isDriveModalOpen && (
