@@ -996,49 +996,6 @@ export default function App() {
         })}
       </div>
 
-      {/* Official User-Managed Engineering Catalogs Bar */}
-      {catalogDocs.filter((doc) => doc.active).length > 0 && (
-        <div className="bg-white border border-[#E6E1D6] rounded-2xl p-5 sm:p-6 mb-8 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div className="flex items-start sm:items-center gap-3.5">
-            <BookOpen className="w-5 h-5 text-[#00838B] shrink-0 mt-0.5 sm:mt-0" />
-            <div>
-              <span className="text-xs font-bold text-[#18181B] block">
-                {isAr
-                  ? 'الكتالوجات الهندسية المعتمدة · FALCONS & OKHR OFFICIAL CATALOGS'
-                  : 'Official Engineering Catalogs · FALCONS & OKHR'}
-              </span>
-              <span className="text-[11px] text-[#78716C]">
-                {isAr
-                  ? 'استعرض وحمّل الكتالوجات الهندسية المعتمدة لمعدات Falcons Tools و OKHR Tools'
-                  : 'Browse and download official engineering catalogs for Falcons Tools & OKHR Tools'}
-              </span>
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2.5">
-            {catalogDocs
-              .filter((doc) => doc.active)
-              .map((doc) => (
-                <a
-                  key={doc.id}
-                  href={doc.fileUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-4 py-2.5 rounded-xl bg-[#FAF9F5] border border-[#D6CEBF] hover:border-[#00838B] text-xs font-semibold text-[#18181B] flex items-center gap-2 transition-colors whitespace-nowrap"
-                >
-                  <BookOpen className="w-3.5 h-3.5 text-[#00838B]" />
-                  <span>{isAr ? doc.titleAr : doc.titleEn}</span>
-                  {doc.pagesCount && (
-                    <span className="text-[10px] font-mono-tabular text-[#00838B]">
-                      ({doc.pagesCount})
-                    </span>
-                  )}
-                </a>
-              ))}
-          </div>
-        </div>
-      )}
-
       {/* Active Filters Summary & Compare Trigger */}
       <div className="flex flex-wrap items-center justify-between gap-4 mb-8 text-xs text-[#57534E]">
         <div className="flex flex-wrap items-center gap-5">
