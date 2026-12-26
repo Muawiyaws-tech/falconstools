@@ -1335,7 +1335,7 @@ export default function App() {
             <FalconEmblem size={28} animated={false} />
             <span className="flex flex-col items-start leading-none">
               <span className="text-sm font-bold tracking-tight text-[#18181B]">
-                {isAr ? 'دُسُر' : 'DUSSUR'}
+                {isAr ? 'دُسُر' : 'falconstools'}
               </span>
               <span className="mt-0.5 text-[9px] font-mono-tabular tracking-[0.24em] text-[#78716C]">
                 FALCONS · OKHR

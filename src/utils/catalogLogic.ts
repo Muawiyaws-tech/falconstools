@@ -73,7 +73,16 @@ export function filterProducts(
         calculateDiscountPercent(a.retailPrice, a.originalPrice)
     );
   }
-  return filtered;
+  // Default order: Falcons first, then OKHR, then other companies grouped by name.
+  return [...filtered].sort(
+    (a, b) => brandRank(a.brand) - brandRank(b.brand) || a.brand.localeCompare(b.brand)
+  );
+}
+
+export function brandRank(brand: string): number {
+  if (brand === 'FALCONS') return 0;
+  if (brand === 'OKHR') return 1;
+  return 2;
 }
 
 export function calculateDiscountPercent(
