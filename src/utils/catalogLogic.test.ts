@@ -26,8 +26,8 @@ import { BRANCHES, CATEGORIES, INITIAL_PRODUCTS, INITIAL_TRACKED_ORDERS } from '
 import { PDF_PRODUCTS } from '../data/pdfCatalog';
 import { UNAVAILABLE_PRODUCTS } from '../data/unavailableCatalog';
 
-test('INITIAL_PRODUCTS = 508 PDF cards in 22 sections plus unavailable Drive items, unique ids', () => {
-  assert.equal(PDF_PRODUCTS.length, 508);
+test('INITIAL_PRODUCTS = 507 PDF products in 22 sections plus unavailable Drive items, unique ids', () => {
+  assert.equal(PDF_PRODUCTS.length, 507);
   assert.equal(INITIAL_PRODUCTS.length, PDF_PRODUCTS.length + UNAVAILABLE_PRODUCTS.length);
   assert.equal(CATEGORIES.length, 22);
   const ids = new Set(INITIAL_PRODUCTS.map((p) => p.id));
