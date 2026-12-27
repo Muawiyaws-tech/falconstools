@@ -1,4 +1,5 @@
-export type BrandId = 'FALCONS' | 'OKHR';
+/** 'FALCONS', 'OKHR', another company's name from the PDF, or 'UNIDENTIFIED'. */
+export type BrandId = string;
 
 export type PageId =
   | 'home'
@@ -10,19 +11,8 @@ export type PageId =
   | 'contact'
   | 'admin';
 
-export type CategoryId =
-  | 'welding-inverters'
-  | 'cordless-power'
-  | 'angle-grinders'
-  | 'drills-hammers'
-  | 'impact-wrenches'
-  | 'compressors-pumps'
-  | 'hand-tools-kits'
-  | 'hand-wrenches'
-  | 'hand-pliers'
-  | 'hand-service'
-  | 'accessories'
-  | 'screws-fasteners';
+/** One of the 22 PDF index sections (see src/data/pdfCatalog.ts). */
+export type CategoryId = string;
 
 export type OrderMode = 'retail' | 'wholesale';
 

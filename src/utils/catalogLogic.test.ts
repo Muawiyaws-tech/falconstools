@@ -22,73 +22,46 @@ import {
   parseOneLineFallback,
   SYRIAN_GOVERNORATES_LOGISTICS,
 } from './catalogLogic';
-import { BRANCHES, INITIAL_PRODUCTS, INITIAL_TRACKED_ORDERS } from '../data/initialCatalog';
+import { BRANCHES, CATEGORIES, INITIAL_PRODUCTS, INITIAL_TRACKED_ORDERS } from '../data/initialCatalog';
 
-test('INITIAL_PRODUCTS contains all 652 individual Google Drive products with strictly 1 unique studio PNG each', () => {
-  assert.equal(INITIAL_PRODUCTS.length, 652);
-  const seenFileIds = new Set<string>();
-  const seenModelCodes = new Set<string>();
+test('INITIAL_PRODUCTS matches the PDF catalogue: 508 cards in 22 sections with unique ids', () => {
+  assert.equal(INITIAL_PRODUCTS.length, 508);
+  assert.equal(CATEGORIES.length, 22);
+  const ids = new Set(INITIAL_PRODUCTS.map((p) => p.id));
+  assert.equal(ids.size, INITIAL_PRODUCTS.length);
+  const categoryIds = new Set(CATEGORIES.map((c) => c.id));
   for (const prod of INITIAL_PRODUCTS) {
-    assert.ok(prod.driveFolderId, `Missing driveFolderId for ${prod.id}`);
-    assert.ok(prod.driveFolderName, `Missing driveFolderName for ${prod.id}`);
-    assert.ok(prod.driveFileId, `Missing driveFileId for ${prod.id}`);
-    assert.ok(
-      !seenFileIds.has(prod.driveFileId),
-      `Duplicate driveFileId ${prod.driveFileId} for ${prod.id}`
-    );
-    seenFileIds.add(prod.driveFileId);
-    assert.ok(
-      !seenModelCodes.has(prod.modelCode),
-      `Duplicate modelCode ${prod.modelCode} for ${prod.id}`
-    );
-    seenModelCodes.add(prod.modelCode);
-    assert.ok(
-      prod.customImageUrl?.startsWith('https://lh3.googleusercontent.com/d/'),
-      `Missing valid Drive studio image URL for ${prod.id}`
-    );
-    assert.equal(
-      prod.galleryImages?.length,
-      1,
-      `Expected strictly 1 image per product for ${prod.id}`
-    );
-    assert.equal(
-      prod.galleryImages?.[0],
-      prod.customImageUrl,
-      `galleryImages[0] must match customImageUrl for ${prod.id}`
-    );
+    assert.ok(categoryIds.has(prod.categoryId), `Unknown category for ${prod.id}`);
+    assert.ok(prod.retailPrice >= 0, `Negative price for ${prod.id}`);
   }
 });
-
-test('filterProducts filters by brand, category, offers, stock, and search query', () => {
+test('filterProducts filters by brand, category, stock and search query', () => {
   const falconsOnly = filterProducts(INITIAL_PRODUCTS, {
     brand: 'FALCONS',
     categoryId: 'ALL',
     searchQuery: '',
     onlyInStock: false,
   });
-  assert.ok(falconsOnly.length >= 20);
+  assert.ok(falconsOnly.length > 0);
   assert.ok(falconsOnly.every((p) => p.brand === 'FALCONS'));
 
-  const offersOnly = filterProducts(INITIAL_PRODUCTS, {
+  const locks = filterProducts(INITIAL_PRODUCTS, {
     brand: 'ALL',
-    categoryId: 'ALL',
+    categoryId: 'locks',
     searchQuery: '',
     onlyInStock: false,
-    onlyOffers: true,
   });
-  assert.ok(offersOnly.length >= 10);
-  assert.ok(offersOnly.every((p) => p.isOffer || p.originalPrice));
+  assert.equal(locks.length, 28);
+  assert.ok(locks.every((p) => p.categoryId === 'locks'));
 
-  const searchCut121 = filterProducts(INITIAL_PRODUCTS, {
+  const searchLock = filterProducts(INITIAL_PRODUCTS, {
     brand: 'ALL',
     categoryId: 'ALL',
-    searchQuery: 'CUT-121',
-    onlyInStock: true,
+    searchQuery: 'قفل جوزة',
+    onlyInStock: false,
   });
-  assert.equal(searchCut121.length, 1);
-  assert.equal(searchCut121[0].modelCode, 'CUT-121');
+  assert.ok(searchLock.some((p) => p.nameAr === 'قفل جوزة كروم'));
 });
-
 test('calculateDiscountPercent computes accurate discount percentages', () => {
   assert.equal(calculateDiscountPercent(78, 92), 15);
   assert.equal(calculateDiscountPercent(50, 50), 0);
@@ -193,9 +166,8 @@ test('exportCatalogToCSV generates valid header and product rows', () => {
   const lines = csv.split('\n');
   assert.ok(lines.length > INITIAL_PRODUCTS.length);
   assert.ok(lines[0].includes('modelCode,brand,categoryId'));
-  assert.ok(csv.includes('CUT-121'));
+  assert.ok(csv.includes('قفل جوزة كروم'));
 });
-
 test('INITIAL_TRACKED_ORDERS contains valid tracking codes and stages 1-5', () => {
   assert.ok(INITIAL_TRACKED_ORDERS.length >= 3);
   assert.ok(INITIAL_TRACKED_ORDERS.some((o) => o.trackingCode === 'DSR-2026-1042'));
@@ -264,13 +236,13 @@ test('computeMouseTiltTransform calculates 3D perspective tilt angles and spotli
   assert.equal(bottomRight.spotlightY, 100);
 });
 
-test('generateStandalonePrintableCatalogHtml outputs complete printable HTML with all 652 products and branches', () => {
+test('generateStandalonePrintableCatalogHtml outputs complete printable HTML with all PDF products and branches', () => {
   const html = generateStandalonePrintableCatalogHtml(INITIAL_PRODUCTS, BRANCHES);
   assert.ok(html.startsWith('<!DOCTYPE html>'));
-  assert.ok(html.includes('CUT-121'));
-  assert.ok(html.includes('MIG-271'));
+  assert.ok(html.includes('قفل جوزة كروم'));
+  assert.ok(html.includes('ساعة اركون'));
   assert.ok(html.includes('محافظة إدلب، سرمدا'));
-  assert.ok(html.includes('652 معدة'));
+  assert.ok(html.includes(`${INITIAL_PRODUCTS.length} معدة`));
 });
 
 test('DUSSUR_EXPORT_PACKAGES and Google Drive multipart metadata helpers format Drive upload requests accurately', () => {

@@ -15,6 +15,7 @@ import {
 import {
   BranchInfo,
   BrandConfig,
+  BrandId,
   BundleOffer,
   CategoryInfo,
   ContactInquiry,
@@ -247,7 +248,7 @@ interface AboutPageViewProps {
   siteConfig: SiteConfig;
   brandConfigs: BrandConfig[];
   lang: Language;
-  onExploreBrandCatalog: (brand: 'FALCONS' | 'OKHR') => void;
+  onExploreBrandCatalog: (brand: BrandId) => void;
 }
 
 export const AboutPageView: React.FC<AboutPageViewProps> = ({

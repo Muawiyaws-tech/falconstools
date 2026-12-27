@@ -1,4 +1,4 @@
-import { normalizeProduct } from './normalizeCatalog';
+import { PDF_CATEGORIES, PDF_PRODUCTS } from './pdfCatalog';
 import {
   BranchInfo,
   BrandConfig,
@@ -12,7 +12,6 @@ import {
   TrackedOrder,
 } from '../types/catalog';
 import {
-  DRIVE_FOLDER_PRODUCTS,
   OFFICIAL_DRIVE_MAIN_FOLDER_ID,
   OFFICIAL_DRIVE_MAIN_FOLDER_URL,
 } from './driveFolderCatalog';
@@ -323,85 +322,7 @@ export const INITIAL_BUNDLES: BundleOffer[] = [
   },
 ];
 
-export const CATEGORIES: CategoryInfo[] = [
-  {
-    id: 'welding-inverters',
-    nameAr: 'ماكينات اللحام والقطع',
-    nameEn: 'Welding & Cutting',
-    subtitleAr: 'إنفرتر ميج وتيغ وmma وبلازما وماكينات لحام البواري',
-    subtitleEn: 'MIG, TIG, MMA inverters, plasma cutters and PPR fusion welders',
-  },
-  {
-    id: 'drills-hammers',
-    nameAr: 'المثاقب والمطارق',
-    nameEn: 'Drills & Hammers',
-    subtitleAr: 'مثاقب بطارية وكهربائية ومطارق SDS للتخريم والتكسير',
-    subtitleEn: 'Cordless and corded drills, SDS rotary hammers and chasers',
-  },
-  {
-    id: 'angle-grinders',
-    nameAr: 'صواريخ الجلخ',
-    nameEn: 'Angle Grinders',
-    subtitleAr: 'صواريخ جلخ وقص كهربائية وبطارية بمقاسات 115 إلى 230 مم',
-    subtitleEn: 'Corded and cordless angle grinders from 115 to 230 mm',
-  },
-  {
-    id: 'impact-wrenches',
-    nameAr: 'فرد الشد والمفكات الصدمية',
-    nameEn: 'Impact Wrenches & Drivers',
-    subtitleAr: 'فرد شد عذق لاسلكي وبرشلس عالي العزم ومفكات صدمية',
-    subtitleEn: 'Brushless high-torque impact wrenches and impact drivers',
-  },
-  {
-    id: 'cordless-power',
-    nameAr: 'المناشير والأجهزة الكهربائية',
-    nameEn: 'Saws & Power Equipment',
-    subtitleAr: 'مناشير سحب وجنزير، خلاطات، فرايز، ومولدات وأجهزة ورش',
-    subtitleEn: 'Miter and chain saws, routers, mixers, generators and workshop machines',
-  },
-  {
-    id: 'compressors-pumps',
-    nameAr: 'الكمبريسورات والمضخات والمغاسل',
-    nameEn: 'Compressors, Pumps & Washers',
-    subtitleAr: 'ضواغط هواء، مغاسل ضغط عالي، مضخات مياه، وماكينات تسليك',
-    subtitleEn: 'Air compressors, pressure washers, water pumps and drain machines',
-  },
-  {
-    id: 'accessories',
-    nameAr: 'الملحقات وأجهزة الطوارئ',
-    nameEn: 'Accessories & Auto Safety',
-    subtitleAr: 'أجهزة إقلاع السيارات، كابلات الاشتراك، خراطيم، وبراغي ومسامير',
-    subtitleEn: 'Jump starters, booster cables, hoses, fasteners and safety gear',
-  },
-  {
-    id: 'hand-wrenches',
-    nameAr: 'المفاتيح والسوكيت',
-    nameEn: 'Wrenches & Sockets',
-    subtitleAr: 'مفاتيح شق ورينغ وطقطاق وأطقم سوكيت كروم فاناديوم',
-    subtitleEn: 'Combination, ring and ratchet wrenches, Cr-V socket sets',
-  },
-  {
-    id: 'hand-pliers',
-    nameAr: 'الكماشات والمفاتيح الأنبوبية والقياس',
-    nameEn: 'Pliers, Pipe Tools & Measuring',
-    subtitleAr: 'كماشات وزرادية وقطاعات، مفاتيح مواسير، موازين ومتر قياس',
-    subtitleEn: 'Pliers, cutters, pipe wrenches, levels and tape measures',
-  },
-  {
-    id: 'hand-service',
-    nameAr: 'أدوات الصيانة والتشحيم',
-    nameEn: 'Service & Lubrication',
-    subtitleAr: 'مشحمات، مفاتيح فلاتر، رافعات، ساعات نفخ، وفاحصات',
-    subtitleEn: 'Grease guns, filter wrenches, jacks, tire tools and testers',
-  },
-  {
-    id: 'hand-tools-kits',
-    nameAr: 'الأطقم وصناديق العدة',
-    nameEn: 'Tool Kits & Chests',
-    subtitleAr: 'صناديق عدة ميكانيك، أطقم صيانة إلكترونيات، وأزاميل',
-    subtitleEn: 'Mechanics chests, electronics repair kits and chisel sets',
-  },
-];
+export const CATEGORIES: CategoryInfo[] = PDF_CATEGORIES;
 
 export const BRANCHES: BranchInfo[] = [
   {
@@ -590,5 +511,5 @@ export const INITIAL_TRACKED_ORDERS: TrackedOrder[] = [
 ];
 
 // All 652 individual products imported 1-to-1 from the user's Google Drive folder (1 image per product)
-export const INITIAL_PRODUCTS: Product[] = DRIVE_FOLDER_PRODUCTS.map(normalizeProduct);
+export const INITIAL_PRODUCTS: Product[] = PDF_PRODUCTS;
 

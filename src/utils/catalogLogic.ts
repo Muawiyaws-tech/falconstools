@@ -82,6 +82,7 @@ export function filterProducts(
 export function brandRank(brand: string): number {
   if (brand === 'FALCONS') return 0;
   if (brand === 'OKHR') return 1;
+  if (brand === 'UNIDENTIFIED') return 3;
   return 2;
 }
 
