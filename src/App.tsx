@@ -105,7 +105,7 @@ const GoogleDrivePickerModal = React.lazy(() =>
   }))
 );
 
-const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v6';
+const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v7';
 const STORAGE_KEY_CART = 'dussur_luxury_cart_v3';
 const STORAGE_KEY_BRANCHES = 'dussur_luxury_branches_v3';
 const STORAGE_KEY_BRANDS = 'dussur_luxury_brands_v3';

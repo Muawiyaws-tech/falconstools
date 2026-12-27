@@ -23,9 +23,12 @@ import {
   SYRIAN_GOVERNORATES_LOGISTICS,
 } from './catalogLogic';
 import { BRANCHES, CATEGORIES, INITIAL_PRODUCTS, INITIAL_TRACKED_ORDERS } from '../data/initialCatalog';
+import { PDF_PRODUCTS } from '../data/pdfCatalog';
+import { UNAVAILABLE_PRODUCTS } from '../data/unavailableCatalog';
 
-test('INITIAL_PRODUCTS matches the PDF catalogue: 508 cards in 22 sections with unique ids', () => {
-  assert.equal(INITIAL_PRODUCTS.length, 508);
+test('INITIAL_PRODUCTS = 508 PDF cards in 22 sections plus unavailable Drive items, unique ids', () => {
+  assert.equal(PDF_PRODUCTS.length, 508);
+  assert.equal(INITIAL_PRODUCTS.length, PDF_PRODUCTS.length + UNAVAILABLE_PRODUCTS.length);
   assert.equal(CATEGORIES.length, 22);
   const ids = new Set(INITIAL_PRODUCTS.map((p) => p.id));
   assert.equal(ids.size, INITIAL_PRODUCTS.length);

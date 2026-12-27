@@ -1,4 +1,5 @@
 import { PDF_CATEGORIES, PDF_PRODUCTS } from './pdfCatalog';
+import { UNAVAILABLE_PRODUCTS } from './unavailableCatalog';
 import {
   BranchInfo,
   BrandConfig,
@@ -511,5 +512,5 @@ export const INITIAL_TRACKED_ORDERS: TrackedOrder[] = [
 ];
 
 // All 652 individual products imported 1-to-1 from the user's Google Drive folder (1 image per product)
-export const INITIAL_PRODUCTS: Product[] = PDF_PRODUCTS;
+export const INITIAL_PRODUCTS: Product[] = [...PDF_PRODUCTS, ...UNAVAILABLE_PRODUCTS];
 

@@ -147,8 +147,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             >
               {!product.inStock
                 ? isAr
-                  ? 'نفد من المخزون'
-                  : 'Out of Stock'
+                  ? 'غير متوفر'
+                  : 'Unavailable'
                 : discountPct > 0
                   ? isAr
                     ? product.offerBadgeAr || `عرض خاص · خصم ${discountPct}%`
