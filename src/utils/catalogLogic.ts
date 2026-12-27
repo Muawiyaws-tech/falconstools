@@ -73,17 +73,20 @@ export function filterProducts(
         calculateDiscountPercent(a.retailPrice, a.originalPrice)
     );
   }
-  // Default order: Falcons first, then OKHR, then other companies grouped by name.
-  return [...filtered].sort(
-    (a, b) => brandRank(a.brand) - brandRank(b.brand) || a.brand.localeCompare(b.brand)
-  );
+  // Default order: the PDF index order (section, then card), then the
+  // unavailable Drive items, which have no PDF position, in their own order.
+  return [...filtered].sort((a, b) => pdfOrderKey(a.id) - pdfOrderKey(b.id));
 }
 
-export function brandRank(brand: string): number {
-  if (brand === 'FALCONS') return 0;
-  if (brand === 'OKHR') return 1;
-  if (brand === 'UNIDENTIFIED') return 3;
-  return 2;
+/**
+ * PDF products have ids like `pdf-SS-NNN` (section, card). Their numeric key
+ * follows the PDF index. Any other product sorts after all PDF products;
+ * the sort is stable, so those keep their original order.
+ */
+export function pdfOrderKey(id: string): number {
+  const m = /^pdf-(\d{2})-(\d{3})$/.exec(id);
+  if (!m) return Number.MAX_SAFE_INTEGER;
+  return Number(m[1]) * 1000 + Number(m[2]);
 }
 
 export function calculateDiscountPercent(

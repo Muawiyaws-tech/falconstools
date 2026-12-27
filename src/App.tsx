@@ -105,7 +105,7 @@ const GoogleDrivePickerModal = React.lazy(() =>
   }))
 );
 
-const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v8';
+const STORAGE_KEY_PRODUCTS = 'dussur_luxury_catalog_v9';
 const STORAGE_KEY_CART = 'dussur_luxury_cart_v3';
 const STORAGE_KEY_BRANCHES = 'dussur_luxury_branches_v3';
 const STORAGE_KEY_BRANDS = 'dussur_luxury_brands_v3';
@@ -967,7 +967,7 @@ export default function App() {
             className="bg-white border border-[#D6CEBF] rounded-xl px-3.5 py-2.5 text-xs font-semibold text-[#18181B] focus:outline-none focus:border-[#00838B]"
           >
             <option value="featured">
-              {isAr ? 'الترتيب: المختارة أولاً' : 'Sort: Featured'}
+              {isAr ? 'الترتيب: حسب فهرس الكتالوج' : 'Sort: Catalogue index'}
             </option>
             <option value="discount">
               {isAr ? 'الترتيب: الأقوى خصماً' : 'Sort: Biggest Discount'}

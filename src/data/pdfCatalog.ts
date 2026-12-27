@@ -183,7 +183,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-001.jpg"
+    "customImageUrl": "product-photos/pdf-01-001.webp"
   },
   {
     "id": "pdf-01-002",
@@ -209,7 +209,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-002.jpg"
+    "customImageUrl": "product-photos/pdf-01-002.webp"
   },
   {
     "id": "pdf-01-003",
@@ -235,7 +235,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-003.jpg"
+    "customImageUrl": "product-photos/pdf-01-003.webp"
   },
   {
     "id": "pdf-01-004",
@@ -261,7 +261,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-004.jpg"
+    "customImageUrl": "product-photos/pdf-01-004.webp"
   },
   {
     "id": "pdf-01-005",
@@ -287,7 +287,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-005.jpg"
+    "customImageUrl": "product-photos/pdf-01-005.webp"
   },
   {
     "id": "pdf-01-006",
@@ -313,7 +313,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-006.jpg"
+    "customImageUrl": "product-photos/pdf-01-006.webp"
   },
   {
     "id": "pdf-01-007",
@@ -339,7 +339,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-007.jpg"
+    "customImageUrl": "product-photos/pdf-01-007.webp"
   },
   {
     "id": "pdf-01-008",
@@ -365,7 +365,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-008.jpg"
+    "customImageUrl": "product-photos/pdf-01-008.webp"
   },
   {
     "id": "pdf-01-009",
@@ -391,7 +391,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-009.jpg"
+    "customImageUrl": "product-photos/pdf-01-009.webp"
   },
   {
     "id": "pdf-01-010",
@@ -417,7 +417,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-010.jpg"
+    "customImageUrl": "product-photos/pdf-01-010.webp"
   },
   {
     "id": "pdf-01-011",
@@ -443,7 +443,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-011.jpg"
+    "customImageUrl": "product-photos/pdf-01-011.webp"
   },
   {
     "id": "pdf-01-012",
@@ -469,7 +469,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-012.jpg"
+    "customImageUrl": "product-photos/pdf-01-012.webp"
   },
   {
     "id": "pdf-01-013",
@@ -495,7 +495,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-013.jpg"
+    "customImageUrl": "product-photos/pdf-01-013.webp"
   },
   {
     "id": "pdf-01-014",
@@ -521,7 +521,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-014.jpg"
+    "customImageUrl": "product-photos/pdf-01-014.webp"
   },
   {
     "id": "pdf-01-015",
@@ -547,7 +547,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-015.jpg"
+    "customImageUrl": "product-photos/pdf-01-015.webp"
   },
   {
     "id": "pdf-01-016",
@@ -573,7 +573,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-016.jpg"
+    "customImageUrl": "product-photos/pdf-01-016.webp"
   },
   {
     "id": "pdf-01-017",
@@ -599,7 +599,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-017.jpg"
+    "customImageUrl": "product-photos/pdf-01-017.webp"
   },
   {
     "id": "pdf-01-018",
@@ -625,7 +625,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-018.jpg"
+    "customImageUrl": "product-photos/pdf-01-018.webp"
   },
   {
     "id": "pdf-01-019",
@@ -651,7 +651,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-019.jpg"
+    "customImageUrl": "product-photos/pdf-01-019.webp"
   },
   {
     "id": "pdf-01-020",
@@ -677,7 +677,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-020.jpg"
+    "customImageUrl": "product-photos/pdf-01-020.webp"
   },
   {
     "id": "pdf-01-021",
@@ -703,7 +703,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-021.jpg"
+    "customImageUrl": "product-photos/pdf-01-021.webp"
   },
   {
     "id": "pdf-01-022",
@@ -729,7 +729,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-022.jpg"
+    "customImageUrl": "product-photos/pdf-01-022.webp"
   },
   {
     "id": "pdf-01-023",
@@ -755,7 +755,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-023.jpg"
+    "customImageUrl": "product-photos/pdf-01-023.webp"
   },
   {
     "id": "pdf-01-024",
@@ -781,7 +781,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-024.jpg"
+    "customImageUrl": "product-photos/pdf-01-024.webp"
   },
   {
     "id": "pdf-01-025",
@@ -807,7 +807,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-025.jpg"
+    "customImageUrl": "product-photos/pdf-01-025.webp"
   },
   {
     "id": "pdf-01-026",
@@ -833,7 +833,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-026.jpg"
+    "customImageUrl": "product-photos/pdf-01-026.webp"
   },
   {
     "id": "pdf-01-027",
@@ -859,7 +859,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-027.jpg"
+    "customImageUrl": "product-photos/pdf-01-027.webp"
   },
   {
     "id": "pdf-01-028",
@@ -885,7 +885,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-028.jpg"
+    "customImageUrl": "product-photos/pdf-01-028.webp"
   },
   {
     "id": "pdf-01-029",
@@ -911,7 +911,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-029.jpg"
+    "customImageUrl": "product-photos/pdf-01-029.webp"
   },
   {
     "id": "pdf-01-030",
@@ -937,7 +937,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-030.jpg"
+    "customImageUrl": "product-photos/pdf-01-030.webp"
   },
   {
     "id": "pdf-01-031",
@@ -963,7 +963,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-031.jpg"
+    "customImageUrl": "product-photos/pdf-01-031.webp"
   },
   {
     "id": "pdf-01-032",
@@ -989,7 +989,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-032.jpg"
+    "customImageUrl": "product-photos/pdf-01-032.webp"
   },
   {
     "id": "pdf-01-033",
@@ -1015,7 +1015,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-033.jpg"
+    "customImageUrl": "product-photos/pdf-01-033.webp"
   },
   {
     "id": "pdf-01-034",
@@ -1041,7 +1041,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-034.jpg"
+    "customImageUrl": "product-photos/pdf-01-034.webp"
   },
   {
     "id": "pdf-01-035",
@@ -1067,7 +1067,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-035.jpg"
+    "customImageUrl": "product-photos/pdf-01-035.webp"
   },
   {
     "id": "pdf-01-036",
@@ -1093,7 +1093,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-036.jpg"
+    "customImageUrl": "product-photos/pdf-01-036.webp"
   },
   {
     "id": "pdf-01-037",
@@ -1119,7 +1119,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-037.jpg"
+    "customImageUrl": "product-photos/pdf-01-037.webp"
   },
   {
     "id": "pdf-01-038",
@@ -1145,7 +1145,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-038.jpg"
+    "customImageUrl": "product-photos/pdf-01-038.webp"
   },
   {
     "id": "pdf-01-039",
@@ -1171,7 +1171,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-039.jpg"
+    "customImageUrl": "product-photos/pdf-01-039.webp"
   },
   {
     "id": "pdf-01-040",
@@ -1197,7 +1197,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-040.jpg"
+    "customImageUrl": "product-photos/pdf-01-040.webp"
   },
   {
     "id": "pdf-01-041",
@@ -1223,7 +1223,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-041.jpg"
+    "customImageUrl": "product-photos/pdf-01-041.webp"
   },
   {
     "id": "pdf-01-042",
@@ -1249,7 +1249,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-042.jpg"
+    "customImageUrl": "product-photos/pdf-01-042.webp"
   },
   {
     "id": "pdf-01-043",
@@ -1275,7 +1275,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-043.jpg"
+    "customImageUrl": "product-photos/pdf-01-043.webp"
   },
   {
     "id": "pdf-01-044",
@@ -1301,7 +1301,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-044.jpg"
+    "customImageUrl": "product-photos/pdf-01-044.webp"
   },
   {
     "id": "pdf-01-045",
@@ -1327,7 +1327,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-045.jpg"
+    "customImageUrl": "product-photos/pdf-01-045.webp"
   },
   {
     "id": "pdf-01-046",
@@ -1353,7 +1353,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-046.jpg"
+    "customImageUrl": "product-photos/pdf-01-046.webp"
   },
   {
     "id": "pdf-01-047",
@@ -1379,7 +1379,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-047.jpg"
+    "customImageUrl": "product-photos/pdf-01-047.webp"
   },
   {
     "id": "pdf-01-048",
@@ -1405,7 +1405,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-048.jpg"
+    "customImageUrl": "product-photos/pdf-01-048.webp"
   },
   {
     "id": "pdf-01-049",
@@ -1431,7 +1431,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-049.jpg"
+    "customImageUrl": "product-photos/pdf-01-049.webp"
   },
   {
     "id": "pdf-01-050",
@@ -1457,7 +1457,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-050.jpg"
+    "customImageUrl": "product-photos/pdf-01-050.webp"
   },
   {
     "id": "pdf-01-051",
@@ -1483,7 +1483,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-051.jpg"
+    "customImageUrl": "product-photos/pdf-01-051.webp"
   },
   {
     "id": "pdf-01-052",
@@ -1509,7 +1509,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-052.jpg"
+    "customImageUrl": "product-photos/pdf-01-052.webp"
   },
   {
     "id": "pdf-01-053",
@@ -1535,7 +1535,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-053.jpg"
+    "customImageUrl": "product-photos/pdf-01-053.webp"
   },
   {
     "id": "pdf-01-054",
@@ -1561,7 +1561,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-054.jpg"
+    "customImageUrl": "product-photos/pdf-01-054.webp"
   },
   {
     "id": "pdf-01-055",
@@ -1587,7 +1587,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-055.jpg"
+    "customImageUrl": "product-photos/pdf-01-055.webp"
   },
   {
     "id": "pdf-01-056",
@@ -1613,7 +1613,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-056.jpg"
+    "customImageUrl": "product-photos/pdf-01-056.webp"
   },
   {
     "id": "pdf-01-057",
@@ -1639,7 +1639,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-057.jpg"
+    "customImageUrl": "product-photos/pdf-01-057.webp"
   },
   {
     "id": "pdf-01-058",
@@ -1665,7 +1665,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-058.jpg"
+    "customImageUrl": "product-photos/pdf-01-058.webp"
   },
   {
     "id": "pdf-01-059",
@@ -1691,7 +1691,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-059.jpg"
+    "customImageUrl": "product-photos/pdf-01-059.webp"
   },
   {
     "id": "pdf-01-060",
@@ -1717,7 +1717,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-060.jpg"
+    "customImageUrl": "product-photos/pdf-01-060.webp"
   },
   {
     "id": "pdf-01-061",
@@ -1743,7 +1743,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-061.jpg"
+    "customImageUrl": "product-photos/pdf-01-061.webp"
   },
   {
     "id": "pdf-01-062",
@@ -1769,7 +1769,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-062.jpg"
+    "customImageUrl": "product-photos/pdf-01-062.webp"
   },
   {
     "id": "pdf-01-063",
@@ -1795,7 +1795,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-063.jpg"
+    "customImageUrl": "product-photos/pdf-01-063.webp"
   },
   {
     "id": "pdf-01-064",
@@ -1821,7 +1821,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-064.jpg"
+    "customImageUrl": "product-photos/pdf-01-064.webp"
   },
   {
     "id": "pdf-01-065",
@@ -1839,7 +1839,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-065.jpg"
+    "customImageUrl": "product-photos/pdf-01-065.webp"
   },
   {
     "id": "pdf-01-066",
@@ -1865,7 +1865,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-066.jpg"
+    "customImageUrl": "product-photos/pdf-01-066.webp"
   },
   {
     "id": "pdf-01-067",
@@ -1891,7 +1891,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-067.jpg"
+    "customImageUrl": "product-photos/pdf-01-067.webp"
   },
   {
     "id": "pdf-01-068",
@@ -1917,7 +1917,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-068.jpg"
+    "customImageUrl": "product-photos/pdf-01-068.webp"
   },
   {
     "id": "pdf-01-069",
@@ -1949,7 +1949,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-069.jpg"
+    "customImageUrl": "product-photos/pdf-01-069.webp"
   },
   {
     "id": "pdf-01-070",
@@ -1975,7 +1975,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-070.jpg"
+    "customImageUrl": "product-photos/pdf-01-070.webp"
   },
   {
     "id": "pdf-01-072",
@@ -2001,7 +2001,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-072.jpg"
+    "customImageUrl": "product-photos/pdf-01-072.webp"
   },
   {
     "id": "pdf-01-073",
@@ -2027,7 +2027,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-073.jpg"
+    "customImageUrl": "product-photos/pdf-01-073.webp"
   },
   {
     "id": "pdf-01-074",
@@ -2053,7 +2053,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-074.jpg"
+    "customImageUrl": "product-photos/pdf-01-074.webp"
   },
   {
     "id": "pdf-01-075",
@@ -2079,7 +2079,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-075.jpg"
+    "customImageUrl": "product-photos/pdf-01-075.webp"
   },
   {
     "id": "pdf-01-076",
@@ -2105,7 +2105,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-076.jpg"
+    "customImageUrl": "product-photos/pdf-01-076.webp"
   },
   {
     "id": "pdf-01-077",
@@ -2131,7 +2131,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-077.jpg"
+    "customImageUrl": "product-photos/pdf-01-077.webp"
   },
   {
     "id": "pdf-01-078",
@@ -2157,7 +2157,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-078.jpg"
+    "customImageUrl": "product-photos/pdf-01-078.webp"
   },
   {
     "id": "pdf-01-079",
@@ -2183,7 +2183,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-079.jpg"
+    "customImageUrl": "product-photos/pdf-01-079.webp"
   },
   {
     "id": "pdf-01-080",
@@ -2209,7 +2209,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-080.jpg"
+    "customImageUrl": "product-photos/pdf-01-080.webp"
   },
   {
     "id": "pdf-01-081",
@@ -2235,7 +2235,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-081.jpg"
+    "customImageUrl": "product-photos/pdf-01-081.webp"
   },
   {
     "id": "pdf-01-082",
@@ -2261,7 +2261,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-082.jpg"
+    "customImageUrl": "product-photos/pdf-01-082.webp"
   },
   {
     "id": "pdf-01-083",
@@ -2287,7 +2287,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-083.jpg"
+    "customImageUrl": "product-photos/pdf-01-083.webp"
   },
   {
     "id": "pdf-01-084",
@@ -2313,7 +2313,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-084.jpg"
+    "customImageUrl": "product-photos/pdf-01-084.webp"
   },
   {
     "id": "pdf-01-085",
@@ -2339,7 +2339,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-085.jpg"
+    "customImageUrl": "product-photos/pdf-01-085.webp"
   },
   {
     "id": "pdf-01-086",
@@ -2365,7 +2365,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-086.jpg"
+    "customImageUrl": "product-photos/pdf-01-086.webp"
   },
   {
     "id": "pdf-01-087",
@@ -2391,7 +2391,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-087.jpg"
+    "customImageUrl": "product-photos/pdf-01-087.webp"
   },
   {
     "id": "pdf-01-088",
@@ -2423,7 +2423,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-088.jpg"
+    "customImageUrl": "product-photos/pdf-01-088.webp"
   },
   {
     "id": "pdf-01-089",
@@ -2455,7 +2455,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-089.jpg"
+    "customImageUrl": "product-photos/pdf-01-089.webp"
   },
   {
     "id": "pdf-01-090",
@@ -2481,7 +2481,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-090.jpg"
+    "customImageUrl": "product-photos/pdf-01-090.webp"
   },
   {
     "id": "pdf-01-091",
@@ -2507,7 +2507,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-091.jpg"
+    "customImageUrl": "product-photos/pdf-01-091.webp"
   },
   {
     "id": "pdf-01-092",
@@ -2539,7 +2539,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-092.jpg"
+    "customImageUrl": "product-photos/pdf-01-092.webp"
   },
   {
     "id": "pdf-01-093",
@@ -2557,7 +2557,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-093.jpg"
+    "customImageUrl": "product-photos/pdf-01-093.webp"
   },
   {
     "id": "pdf-01-094",
@@ -2575,7 +2575,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-094.jpg"
+    "customImageUrl": "product-photos/pdf-01-094.webp"
   },
   {
     "id": "pdf-01-095",
@@ -2601,7 +2601,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-095.jpg"
+    "customImageUrl": "product-photos/pdf-01-095.webp"
   },
   {
     "id": "pdf-01-096",
@@ -2627,7 +2627,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-096.jpg"
+    "customImageUrl": "product-photos/pdf-01-096.webp"
   },
   {
     "id": "pdf-01-097",
@@ -2653,7 +2653,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-097.jpg"
+    "customImageUrl": "product-photos/pdf-01-097.webp"
   },
   {
     "id": "pdf-01-098",
@@ -2679,7 +2679,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-098.jpg"
+    "customImageUrl": "product-photos/pdf-01-098.webp"
   },
   {
     "id": "pdf-01-099",
@@ -2705,7 +2705,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-099.jpg"
+    "customImageUrl": "product-photos/pdf-01-099.webp"
   },
   {
     "id": "pdf-01-100",
@@ -2731,7 +2731,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-100.jpg"
+    "customImageUrl": "product-photos/pdf-01-100.webp"
   },
   {
     "id": "pdf-01-101",
@@ -2757,7 +2757,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-101.jpg"
+    "customImageUrl": "product-photos/pdf-01-101.webp"
   },
   {
     "id": "pdf-01-102",
@@ -2783,7 +2783,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-102.jpg"
+    "customImageUrl": "product-photos/pdf-01-102.webp"
   },
   {
     "id": "pdf-01-103",
@@ -2809,7 +2809,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-103.jpg"
+    "customImageUrl": "product-photos/pdf-01-103.webp"
   },
   {
     "id": "pdf-01-104",
@@ -2835,7 +2835,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-104.jpg"
+    "customImageUrl": "product-photos/pdf-01-104.webp"
   },
   {
     "id": "pdf-01-105",
@@ -2861,7 +2861,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-105.jpg"
+    "customImageUrl": "product-photos/pdf-01-105.webp"
   },
   {
     "id": "pdf-01-106",
@@ -2887,7 +2887,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-106.jpg"
+    "customImageUrl": "product-photos/pdf-01-106.webp"
   },
   {
     "id": "pdf-01-107",
@@ -2913,7 +2913,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-107.jpg"
+    "customImageUrl": "product-photos/pdf-01-107.webp"
   },
   {
     "id": "pdf-01-108",
@@ -2931,7 +2931,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-108.jpg"
+    "customImageUrl": "product-photos/pdf-01-108.webp"
   },
   {
     "id": "pdf-01-109",
@@ -2957,7 +2957,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-109.jpg"
+    "customImageUrl": "product-photos/pdf-01-109.webp"
   },
   {
     "id": "pdf-01-110",
@@ -2983,7 +2983,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-110.jpg"
+    "customImageUrl": "product-photos/pdf-01-110.webp"
   },
   {
     "id": "pdf-01-111",
@@ -3009,7 +3009,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-111.jpg"
+    "customImageUrl": "product-photos/pdf-01-111.webp"
   },
   {
     "id": "pdf-01-112",
@@ -3041,7 +3041,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-112.jpg"
+    "customImageUrl": "product-photos/pdf-01-112.webp"
   },
   {
     "id": "pdf-01-113",
@@ -3073,7 +3073,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-113.jpg"
+    "customImageUrl": "product-photos/pdf-01-113.webp"
   },
   {
     "id": "pdf-01-114",
@@ -3099,7 +3099,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-114.jpg"
+    "customImageUrl": "product-photos/pdf-01-114.webp"
   },
   {
     "id": "pdf-01-115",
@@ -3125,7 +3125,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-115.jpg"
+    "customImageUrl": "product-photos/pdf-01-115.webp"
   },
   {
     "id": "pdf-01-116",
@@ -3151,7 +3151,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-116.jpg"
+    "customImageUrl": "product-photos/pdf-01-116.webp"
   },
   {
     "id": "pdf-01-117",
@@ -3177,7 +3177,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-117.jpg"
+    "customImageUrl": "product-photos/pdf-01-117.webp"
   },
   {
     "id": "pdf-01-118",
@@ -3203,7 +3203,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-118.jpg"
+    "customImageUrl": "product-photos/pdf-01-118.webp"
   },
   {
     "id": "pdf-01-119",
@@ -3229,7 +3229,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-119.jpg"
+    "customImageUrl": "product-photos/pdf-01-119.webp"
   },
   {
     "id": "pdf-01-120",
@@ -3255,7 +3255,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-120.jpg"
+    "customImageUrl": "product-photos/pdf-01-120.webp"
   },
   {
     "id": "pdf-01-121",
@@ -3281,7 +3281,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-121.jpg"
+    "customImageUrl": "product-photos/pdf-01-121.webp"
   },
   {
     "id": "pdf-01-122",
@@ -3307,7 +3307,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-122.jpg"
+    "customImageUrl": "product-photos/pdf-01-122.webp"
   },
   {
     "id": "pdf-01-123",
@@ -3333,7 +3333,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-123.jpg"
+    "customImageUrl": "product-photos/pdf-01-123.webp"
   },
   {
     "id": "pdf-01-124",
@@ -3359,7 +3359,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-124.jpg"
+    "customImageUrl": "product-photos/pdf-01-124.webp"
   },
   {
     "id": "pdf-01-125",
@@ -3385,7 +3385,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-125.jpg"
+    "customImageUrl": "product-photos/pdf-01-125.webp"
   },
   {
     "id": "pdf-01-126",
@@ -3411,7 +3411,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-126.jpg"
+    "customImageUrl": "product-photos/pdf-01-126.webp"
   },
   {
     "id": "pdf-01-127",
@@ -3437,7 +3437,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-127.jpg"
+    "customImageUrl": "product-photos/pdf-01-127.webp"
   },
   {
     "id": "pdf-01-128",
@@ -3463,7 +3463,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-128.jpg"
+    "customImageUrl": "product-photos/pdf-01-128.webp"
   },
   {
     "id": "pdf-01-129",
@@ -3489,7 +3489,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-129.jpg"
+    "customImageUrl": "product-photos/pdf-01-129.webp"
   },
   {
     "id": "pdf-01-130",
@@ -3515,7 +3515,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-130.jpg"
+    "customImageUrl": "product-photos/pdf-01-130.webp"
   },
   {
     "id": "pdf-01-131",
@@ -3541,7 +3541,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-131.jpg"
+    "customImageUrl": "product-photos/pdf-01-131.webp"
   },
   {
     "id": "pdf-01-132",
@@ -3567,7 +3567,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-132.jpg"
+    "customImageUrl": "product-photos/pdf-01-132.webp"
   },
   {
     "id": "pdf-01-133",
@@ -3593,7 +3593,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-133.jpg"
+    "customImageUrl": "product-photos/pdf-01-133.webp"
   },
   {
     "id": "pdf-01-134",
@@ -3619,7 +3619,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-134.jpg"
+    "customImageUrl": "product-photos/pdf-01-134.webp"
   },
   {
     "id": "pdf-01-135",
@@ -3645,7 +3645,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-135.jpg"
+    "customImageUrl": "product-photos/pdf-01-135.webp"
   },
   {
     "id": "pdf-01-136",
@@ -3671,7 +3671,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-136.jpg"
+    "customImageUrl": "product-photos/pdf-01-136.webp"
   },
   {
     "id": "pdf-01-137",
@@ -3697,7 +3697,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-137.jpg"
+    "customImageUrl": "product-photos/pdf-01-137.webp"
   },
   {
     "id": "pdf-01-138",
@@ -3723,7 +3723,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-01-138.jpg"
+    "customImageUrl": "product-photos/pdf-01-138.webp"
   },
   {
     "id": "pdf-02-001",
@@ -3815,7 +3815,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-001.jpg"
+    "customImageUrl": "product-photos/pdf-02-001.webp"
   },
   {
     "id": "pdf-02-002",
@@ -3907,7 +3907,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-002.jpg"
+    "customImageUrl": "product-photos/pdf-02-002.webp"
   },
   {
     "id": "pdf-02-003",
@@ -3933,7 +3933,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-003.jpg"
+    "customImageUrl": "product-photos/pdf-02-003.webp"
   },
   {
     "id": "pdf-02-004",
@@ -3983,7 +3983,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-004.jpg"
+    "customImageUrl": "product-photos/pdf-02-004.webp"
   },
   {
     "id": "pdf-02-005",
@@ -4063,7 +4063,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-005.jpg"
+    "customImageUrl": "product-photos/pdf-02-005.webp"
   },
   {
     "id": "pdf-02-006",
@@ -4155,7 +4155,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-006.jpg"
+    "customImageUrl": "product-photos/pdf-02-006.webp"
   },
   {
     "id": "pdf-02-007",
@@ -4199,7 +4199,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-007.jpg"
+    "customImageUrl": "product-photos/pdf-02-007.webp"
   },
   {
     "id": "pdf-02-008",
@@ -4243,7 +4243,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-008.jpg"
+    "customImageUrl": "product-photos/pdf-02-008.webp"
   },
   {
     "id": "pdf-02-009",
@@ -4419,7 +4419,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-009.jpg"
+    "customImageUrl": "product-photos/pdf-02-009.webp"
   },
   {
     "id": "pdf-02-010",
@@ -4457,7 +4457,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-010.jpg"
+    "customImageUrl": "product-photos/pdf-02-010.webp"
   },
   {
     "id": "pdf-02-011",
@@ -4495,7 +4495,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-011.jpg"
+    "customImageUrl": "product-photos/pdf-02-011.webp"
   },
   {
     "id": "pdf-02-012",
@@ -4521,7 +4521,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-012.jpg"
+    "customImageUrl": "product-photos/pdf-02-012.webp"
   },
   {
     "id": "pdf-02-013",
@@ -4553,7 +4553,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-013.jpg"
+    "customImageUrl": "product-photos/pdf-02-013.webp"
   },
   {
     "id": "pdf-02-014",
@@ -4585,7 +4585,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-014.jpg"
+    "customImageUrl": "product-photos/pdf-02-014.webp"
   },
   {
     "id": "pdf-02-015",
@@ -4617,7 +4617,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-015.jpg"
+    "customImageUrl": "product-photos/pdf-02-015.webp"
   },
   {
     "id": "pdf-02-016",
@@ -4667,7 +4667,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-016.jpg"
+    "customImageUrl": "product-photos/pdf-02-016.webp"
   },
   {
     "id": "pdf-02-017",
@@ -4723,7 +4723,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-017.jpg"
+    "customImageUrl": "product-photos/pdf-02-017.webp"
   },
   {
     "id": "pdf-02-018",
@@ -4773,7 +4773,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-018.jpg"
+    "customImageUrl": "product-photos/pdf-02-018.webp"
   },
   {
     "id": "pdf-02-019",
@@ -4829,7 +4829,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-019.jpg"
+    "customImageUrl": "product-photos/pdf-02-019.webp"
   },
   {
     "id": "pdf-02-020",
@@ -4855,7 +4855,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-020.jpg"
+    "customImageUrl": "product-photos/pdf-02-020.webp"
   },
   {
     "id": "pdf-02-021",
@@ -4881,7 +4881,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-021.jpg"
+    "customImageUrl": "product-photos/pdf-02-021.webp"
   },
   {
     "id": "pdf-02-022",
@@ -4907,7 +4907,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-022.jpg"
+    "customImageUrl": "product-photos/pdf-02-022.webp"
   },
   {
     "id": "pdf-02-023",
@@ -4933,7 +4933,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-023.jpg"
+    "customImageUrl": "product-photos/pdf-02-023.webp"
   },
   {
     "id": "pdf-02-024",
@@ -4959,7 +4959,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-024.jpg"
+    "customImageUrl": "product-photos/pdf-02-024.webp"
   },
   {
     "id": "pdf-02-025",
@@ -4997,7 +4997,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-025.jpg"
+    "customImageUrl": "product-photos/pdf-02-025.webp"
   },
   {
     "id": "pdf-02-026",
@@ -5023,7 +5023,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-026.jpg"
+    "customImageUrl": "product-photos/pdf-02-026.webp"
   },
   {
     "id": "pdf-02-027",
@@ -5049,7 +5049,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-027.jpg"
+    "customImageUrl": "product-photos/pdf-02-027.webp"
   },
   {
     "id": "pdf-02-028",
@@ -5075,7 +5075,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-028.jpg"
+    "customImageUrl": "product-photos/pdf-02-028.webp"
   },
   {
     "id": "pdf-02-029",
@@ -5101,7 +5101,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-029.jpg"
+    "customImageUrl": "product-photos/pdf-02-029.webp"
   },
   {
     "id": "pdf-02-030",
@@ -5127,7 +5127,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-030.jpg"
+    "customImageUrl": "product-photos/pdf-02-030.webp"
   },
   {
     "id": "pdf-02-031",
@@ -5153,7 +5153,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-031.jpg"
+    "customImageUrl": "product-photos/pdf-02-031.webp"
   },
   {
     "id": "pdf-02-032",
@@ -5191,7 +5191,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-032.jpg"
+    "customImageUrl": "product-photos/pdf-02-032.webp"
   },
   {
     "id": "pdf-02-033",
@@ -5223,7 +5223,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-033.jpg"
+    "customImageUrl": "product-photos/pdf-02-033.webp"
   },
   {
     "id": "pdf-02-034",
@@ -5249,7 +5249,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-034.jpg"
+    "customImageUrl": "product-photos/pdf-02-034.webp"
   },
   {
     "id": "pdf-02-035",
@@ -5275,7 +5275,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-035.jpg"
+    "customImageUrl": "product-photos/pdf-02-035.webp"
   },
   {
     "id": "pdf-02-036",
@@ -5301,7 +5301,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-036.jpg"
+    "customImageUrl": "product-photos/pdf-02-036.webp"
   },
   {
     "id": "pdf-02-037",
@@ -5327,7 +5327,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-037.jpg"
+    "customImageUrl": "product-photos/pdf-02-037.webp"
   },
   {
     "id": "pdf-02-038",
@@ -5353,7 +5353,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-038.jpg"
+    "customImageUrl": "product-photos/pdf-02-038.webp"
   },
   {
     "id": "pdf-02-039",
@@ -5379,7 +5379,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-039.jpg"
+    "customImageUrl": "product-photos/pdf-02-039.webp"
   },
   {
     "id": "pdf-02-040",
@@ -5405,7 +5405,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-040.jpg"
+    "customImageUrl": "product-photos/pdf-02-040.webp"
   },
   {
     "id": "pdf-02-041",
@@ -5431,7 +5431,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-041.jpg"
+    "customImageUrl": "product-photos/pdf-02-041.webp"
   },
   {
     "id": "pdf-02-042",
@@ -5475,7 +5475,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-042.jpg"
+    "customImageUrl": "product-photos/pdf-02-042.webp"
   },
   {
     "id": "pdf-02-043",
@@ -5501,7 +5501,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-043.jpg"
+    "customImageUrl": "product-photos/pdf-02-043.webp"
   },
   {
     "id": "pdf-02-044",
@@ -5527,7 +5527,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-044.jpg"
+    "customImageUrl": "product-photos/pdf-02-044.webp"
   },
   {
     "id": "pdf-02-045",
@@ -5559,7 +5559,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-02-045.jpg"
+    "customImageUrl": "product-photos/pdf-02-045.webp"
   },
   {
     "id": "pdf-03-001",
@@ -5699,7 +5699,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-001.jpg"
+    "customImageUrl": "product-photos/pdf-03-001.webp"
   },
   {
     "id": "pdf-03-002",
@@ -5815,7 +5815,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-002.jpg"
+    "customImageUrl": "product-photos/pdf-03-002.webp"
   },
   {
     "id": "pdf-03-003",
@@ -5859,7 +5859,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-003.jpg"
+    "customImageUrl": "product-photos/pdf-03-003.webp"
   },
   {
     "id": "pdf-03-004",
@@ -5885,7 +5885,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-004.jpg"
+    "customImageUrl": "product-photos/pdf-03-004.webp"
   },
   {
     "id": "pdf-03-005",
@@ -5941,7 +5941,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-005.jpg"
+    "customImageUrl": "product-photos/pdf-03-005.webp"
   },
   {
     "id": "pdf-03-006",
@@ -6003,7 +6003,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-006.jpg"
+    "customImageUrl": "product-photos/pdf-03-006.webp"
   },
   {
     "id": "pdf-03-007",
@@ -6053,7 +6053,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-03-007.jpg"
+    "customImageUrl": "product-photos/pdf-03-007.webp"
   },
   {
     "id": "pdf-04-001",
@@ -6079,7 +6079,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-001.jpg"
+    "customImageUrl": "product-photos/pdf-04-001.webp"
   },
   {
     "id": "pdf-04-002",
@@ -6105,7 +6105,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-002.jpg"
+    "customImageUrl": "product-photos/pdf-04-002.webp"
   },
   {
     "id": "pdf-04-003",
@@ -6131,7 +6131,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-003.jpg"
+    "customImageUrl": "product-photos/pdf-04-003.webp"
   },
   {
     "id": "pdf-04-004",
@@ -6157,7 +6157,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-004.jpg"
+    "customImageUrl": "product-photos/pdf-04-004.webp"
   },
   {
     "id": "pdf-04-005",
@@ -6183,7 +6183,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-005.jpg"
+    "customImageUrl": "product-photos/pdf-04-005.webp"
   },
   {
     "id": "pdf-04-006",
@@ -6209,7 +6209,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-006.jpg"
+    "customImageUrl": "product-photos/pdf-04-006.webp"
   },
   {
     "id": "pdf-04-007",
@@ -6235,7 +6235,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-007.jpg"
+    "customImageUrl": "product-photos/pdf-04-007.webp"
   },
   {
     "id": "pdf-04-008",
@@ -6261,7 +6261,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-008.jpg"
+    "customImageUrl": "product-photos/pdf-04-008.webp"
   },
   {
     "id": "pdf-04-009",
@@ -6287,7 +6287,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-009.jpg"
+    "customImageUrl": "product-photos/pdf-04-009.webp"
   },
   {
     "id": "pdf-04-010",
@@ -6313,7 +6313,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-010.jpg"
+    "customImageUrl": "product-photos/pdf-04-010.webp"
   },
   {
     "id": "pdf-04-011",
@@ -6339,7 +6339,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-011.jpg"
+    "customImageUrl": "product-photos/pdf-04-011.webp"
   },
   {
     "id": "pdf-04-012",
@@ -6365,7 +6365,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-012.jpg"
+    "customImageUrl": "product-photos/pdf-04-012.webp"
   },
   {
     "id": "pdf-04-013",
@@ -6391,7 +6391,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-013.jpg"
+    "customImageUrl": "product-photos/pdf-04-013.webp"
   },
   {
     "id": "pdf-04-014",
@@ -6417,7 +6417,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-014.jpg"
+    "customImageUrl": "product-photos/pdf-04-014.webp"
   },
   {
     "id": "pdf-04-015",
@@ -6443,7 +6443,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-015.jpg"
+    "customImageUrl": "product-photos/pdf-04-015.webp"
   },
   {
     "id": "pdf-04-016",
@@ -6469,7 +6469,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-016.jpg"
+    "customImageUrl": "product-photos/pdf-04-016.webp"
   },
   {
     "id": "pdf-04-017",
@@ -6495,7 +6495,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-017.jpg"
+    "customImageUrl": "product-photos/pdf-04-017.webp"
   },
   {
     "id": "pdf-04-018",
@@ -6521,7 +6521,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-018.jpg"
+    "customImageUrl": "product-photos/pdf-04-018.webp"
   },
   {
     "id": "pdf-04-019",
@@ -6547,7 +6547,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-019.jpg"
+    "customImageUrl": "product-photos/pdf-04-019.webp"
   },
   {
     "id": "pdf-04-020",
@@ -6573,7 +6573,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-020.jpg"
+    "customImageUrl": "product-photos/pdf-04-020.webp"
   },
   {
     "id": "pdf-04-021",
@@ -6599,7 +6599,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-021.jpg"
+    "customImageUrl": "product-photos/pdf-04-021.webp"
   },
   {
     "id": "pdf-04-022",
@@ -6625,7 +6625,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-022.jpg"
+    "customImageUrl": "product-photos/pdf-04-022.webp"
   },
   {
     "id": "pdf-04-023",
@@ -6651,7 +6651,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-023.jpg"
+    "customImageUrl": "product-photos/pdf-04-023.webp"
   },
   {
     "id": "pdf-04-024",
@@ -6677,7 +6677,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-024.jpg"
+    "customImageUrl": "product-photos/pdf-04-024.webp"
   },
   {
     "id": "pdf-04-025",
@@ -6703,7 +6703,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-025.jpg"
+    "customImageUrl": "product-photos/pdf-04-025.webp"
   },
   {
     "id": "pdf-04-026",
@@ -6729,7 +6729,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-026.jpg"
+    "customImageUrl": "product-photos/pdf-04-026.webp"
   },
   {
     "id": "pdf-04-027",
@@ -6755,7 +6755,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-027.jpg"
+    "customImageUrl": "product-photos/pdf-04-027.webp"
   },
   {
     "id": "pdf-04-028",
@@ -6781,7 +6781,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-028.jpg"
+    "customImageUrl": "product-photos/pdf-04-028.webp"
   },
   {
     "id": "pdf-04-029",
@@ -6807,7 +6807,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-029.jpg"
+    "customImageUrl": "product-photos/pdf-04-029.webp"
   },
   {
     "id": "pdf-04-030",
@@ -6833,7 +6833,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-030.jpg"
+    "customImageUrl": "product-photos/pdf-04-030.webp"
   },
   {
     "id": "pdf-04-031",
@@ -6859,7 +6859,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-031.jpg"
+    "customImageUrl": "product-photos/pdf-04-031.webp"
   },
   {
     "id": "pdf-04-032",
@@ -6885,7 +6885,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-032.jpg"
+    "customImageUrl": "product-photos/pdf-04-032.webp"
   },
   {
     "id": "pdf-04-033",
@@ -6911,7 +6911,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-033.jpg"
+    "customImageUrl": "product-photos/pdf-04-033.webp"
   },
   {
     "id": "pdf-04-034",
@@ -6943,7 +6943,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-034.jpg"
+    "customImageUrl": "product-photos/pdf-04-034.webp"
   },
   {
     "id": "pdf-04-035",
@@ -6969,7 +6969,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-035.jpg"
+    "customImageUrl": "product-photos/pdf-04-035.webp"
   },
   {
     "id": "pdf-04-036",
@@ -6995,7 +6995,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-036.jpg"
+    "customImageUrl": "product-photos/pdf-04-036.webp"
   },
   {
     "id": "pdf-04-037",
@@ -7021,7 +7021,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-037.jpg"
+    "customImageUrl": "product-photos/pdf-04-037.webp"
   },
   {
     "id": "pdf-04-038",
@@ -7047,7 +7047,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-038.jpg"
+    "customImageUrl": "product-photos/pdf-04-038.webp"
   },
   {
     "id": "pdf-04-039",
@@ -7073,7 +7073,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-039.jpg"
+    "customImageUrl": "product-photos/pdf-04-039.webp"
   },
   {
     "id": "pdf-04-040",
@@ -7099,7 +7099,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-040.jpg"
+    "customImageUrl": "product-photos/pdf-04-040.webp"
   },
   {
     "id": "pdf-04-041",
@@ -7125,7 +7125,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-041.jpg"
+    "customImageUrl": "product-photos/pdf-04-041.webp"
   },
   {
     "id": "pdf-04-042",
@@ -7151,7 +7151,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-042.jpg"
+    "customImageUrl": "product-photos/pdf-04-042.webp"
   },
   {
     "id": "pdf-04-043",
@@ -7177,7 +7177,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-043.jpg"
+    "customImageUrl": "product-photos/pdf-04-043.webp"
   },
   {
     "id": "pdf-04-044",
@@ -7203,7 +7203,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-044.jpg"
+    "customImageUrl": "product-photos/pdf-04-044.webp"
   },
   {
     "id": "pdf-04-045",
@@ -7229,7 +7229,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-045.jpg"
+    "customImageUrl": "product-photos/pdf-04-045.webp"
   },
   {
     "id": "pdf-04-046",
@@ -7255,7 +7255,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-046.jpg"
+    "customImageUrl": "product-photos/pdf-04-046.webp"
   },
   {
     "id": "pdf-04-047",
@@ -7281,7 +7281,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-047.jpg"
+    "customImageUrl": "product-photos/pdf-04-047.webp"
   },
   {
     "id": "pdf-04-048",
@@ -7307,7 +7307,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-04-048.jpg"
+    "customImageUrl": "product-photos/pdf-04-048.webp"
   },
   {
     "id": "pdf-05-001",
@@ -7351,7 +7351,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-001.jpg"
+    "customImageUrl": "product-photos/pdf-05-001.webp"
   },
   {
     "id": "pdf-05-002",
@@ -7401,7 +7401,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-002.jpg"
+    "customImageUrl": "product-photos/pdf-05-002.webp"
   },
   {
     "id": "pdf-05-003",
@@ -7445,7 +7445,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-003.jpg"
+    "customImageUrl": "product-photos/pdf-05-003.webp"
   },
   {
     "id": "pdf-05-004",
@@ -7495,7 +7495,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-004.jpg"
+    "customImageUrl": "product-photos/pdf-05-004.webp"
   },
   {
     "id": "pdf-05-005",
@@ -7533,7 +7533,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-005.jpg"
+    "customImageUrl": "product-photos/pdf-05-005.webp"
   },
   {
     "id": "pdf-05-006",
@@ -7559,7 +7559,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-006.jpg"
+    "customImageUrl": "product-photos/pdf-05-006.webp"
   },
   {
     "id": "pdf-05-007",
@@ -7591,7 +7591,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-007.jpg"
+    "customImageUrl": "product-photos/pdf-05-007.webp"
   },
   {
     "id": "pdf-05-008",
@@ -7623,7 +7623,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-008.jpg"
+    "customImageUrl": "product-photos/pdf-05-008.webp"
   },
   {
     "id": "pdf-05-009",
@@ -7649,7 +7649,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-009.jpg"
+    "customImageUrl": "product-photos/pdf-05-009.webp"
   },
   {
     "id": "pdf-05-010",
@@ -7675,7 +7675,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-010.jpg"
+    "customImageUrl": "product-photos/pdf-05-010.webp"
   },
   {
     "id": "pdf-05-011",
@@ -7713,7 +7713,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-05-011.jpg"
+    "customImageUrl": "product-photos/pdf-05-011.webp"
   },
   {
     "id": "pdf-06-001",
@@ -7739,7 +7739,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-001.jpg"
+    "customImageUrl": "product-photos/pdf-06-001.webp"
   },
   {
     "id": "pdf-06-002",
@@ -7765,7 +7765,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-002.jpg"
+    "customImageUrl": "product-photos/pdf-06-002.webp"
   },
   {
     "id": "pdf-06-003",
@@ -7791,7 +7791,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-003.jpg"
+    "customImageUrl": "product-photos/pdf-06-003.webp"
   },
   {
     "id": "pdf-06-004",
@@ -7817,7 +7817,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-004.jpg"
+    "customImageUrl": "product-photos/pdf-06-004.webp"
   },
   {
     "id": "pdf-06-005",
@@ -7843,7 +7843,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-005.jpg"
+    "customImageUrl": "product-photos/pdf-06-005.webp"
   },
   {
     "id": "pdf-06-006",
@@ -7869,7 +7869,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-006.jpg"
+    "customImageUrl": "product-photos/pdf-06-006.webp"
   },
   {
     "id": "pdf-06-007",
@@ -7895,7 +7895,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-007.jpg"
+    "customImageUrl": "product-photos/pdf-06-007.webp"
   },
   {
     "id": "pdf-06-008",
@@ -7933,7 +7933,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-008.jpg"
+    "customImageUrl": "product-photos/pdf-06-008.webp"
   },
   {
     "id": "pdf-06-009",
@@ -7959,7 +7959,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-009.jpg"
+    "customImageUrl": "product-photos/pdf-06-009.webp"
   },
   {
     "id": "pdf-06-010",
@@ -7985,7 +7985,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-010.jpg"
+    "customImageUrl": "product-photos/pdf-06-010.webp"
   },
   {
     "id": "pdf-06-011",
@@ -8011,7 +8011,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-011.jpg"
+    "customImageUrl": "product-photos/pdf-06-011.webp"
   },
   {
     "id": "pdf-06-012",
@@ -8037,7 +8037,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-012.jpg"
+    "customImageUrl": "product-photos/pdf-06-012.webp"
   },
   {
     "id": "pdf-06-013",
@@ -8063,7 +8063,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-013.jpg"
+    "customImageUrl": "product-photos/pdf-06-013.webp"
   },
   {
     "id": "pdf-06-014",
@@ -8089,7 +8089,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-014.jpg"
+    "customImageUrl": "product-photos/pdf-06-014.webp"
   },
   {
     "id": "pdf-06-015",
@@ -8121,7 +8121,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-015.jpg"
+    "customImageUrl": "product-photos/pdf-06-015.webp"
   },
   {
     "id": "pdf-06-016",
@@ -8153,7 +8153,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-016.jpg"
+    "customImageUrl": "product-photos/pdf-06-016.webp"
   },
   {
     "id": "pdf-06-017",
@@ -8179,7 +8179,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-017.jpg"
+    "customImageUrl": "product-photos/pdf-06-017.webp"
   },
   {
     "id": "pdf-06-018",
@@ -8205,7 +8205,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-018.jpg"
+    "customImageUrl": "product-photos/pdf-06-018.webp"
   },
   {
     "id": "pdf-06-019",
@@ -8231,7 +8231,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-019.jpg"
+    "customImageUrl": "product-photos/pdf-06-019.webp"
   },
   {
     "id": "pdf-06-020",
@@ -8257,7 +8257,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-020.jpg"
+    "customImageUrl": "product-photos/pdf-06-020.webp"
   },
   {
     "id": "pdf-06-021",
@@ -8283,7 +8283,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-021.jpg"
+    "customImageUrl": "product-photos/pdf-06-021.webp"
   },
   {
     "id": "pdf-06-022",
@@ -8309,7 +8309,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-022.jpg"
+    "customImageUrl": "product-photos/pdf-06-022.webp"
   },
   {
     "id": "pdf-06-023",
@@ -8335,7 +8335,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-023.jpg"
+    "customImageUrl": "product-photos/pdf-06-023.webp"
   },
   {
     "id": "pdf-06-024",
@@ -8361,7 +8361,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-024.jpg"
+    "customImageUrl": "product-photos/pdf-06-024.webp"
   },
   {
     "id": "pdf-06-025",
@@ -8387,7 +8387,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-025.jpg"
+    "customImageUrl": "product-photos/pdf-06-025.webp"
   },
   {
     "id": "pdf-06-026",
@@ -8413,7 +8413,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-026.jpg"
+    "customImageUrl": "product-photos/pdf-06-026.webp"
   },
   {
     "id": "pdf-06-027",
@@ -8439,7 +8439,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-027.jpg"
+    "customImageUrl": "product-photos/pdf-06-027.webp"
   },
   {
     "id": "pdf-06-028",
@@ -8465,7 +8465,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-028.jpg"
+    "customImageUrl": "product-photos/pdf-06-028.webp"
   },
   {
     "id": "pdf-06-029",
@@ -8491,7 +8491,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-029.jpg"
+    "customImageUrl": "product-photos/pdf-06-029.webp"
   },
   {
     "id": "pdf-06-030",
@@ -8517,7 +8517,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-030.jpg"
+    "customImageUrl": "product-photos/pdf-06-030.webp"
   },
   {
     "id": "pdf-06-031",
@@ -8543,7 +8543,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-031.jpg"
+    "customImageUrl": "product-photos/pdf-06-031.webp"
   },
   {
     "id": "pdf-06-032",
@@ -8569,7 +8569,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-032.jpg"
+    "customImageUrl": "product-photos/pdf-06-032.webp"
   },
   {
     "id": "pdf-06-033",
@@ -8601,7 +8601,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-033.jpg"
+    "customImageUrl": "product-photos/pdf-06-033.webp"
   },
   {
     "id": "pdf-06-034",
@@ -8639,7 +8639,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-034.jpg"
+    "customImageUrl": "product-photos/pdf-06-034.webp"
   },
   {
     "id": "pdf-06-035",
@@ -8665,7 +8665,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-035.jpg"
+    "customImageUrl": "product-photos/pdf-06-035.webp"
   },
   {
     "id": "pdf-06-036",
@@ -8691,7 +8691,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-036.jpg"
+    "customImageUrl": "product-photos/pdf-06-036.webp"
   },
   {
     "id": "pdf-06-037",
@@ -8717,7 +8717,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-037.jpg"
+    "customImageUrl": "product-photos/pdf-06-037.webp"
   },
   {
     "id": "pdf-06-038",
@@ -8743,7 +8743,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-038.jpg"
+    "customImageUrl": "product-photos/pdf-06-038.webp"
   },
   {
     "id": "pdf-06-039",
@@ -8769,7 +8769,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-06-039.jpg"
+    "customImageUrl": "product-photos/pdf-06-039.webp"
   },
   {
     "id": "pdf-07-001",
@@ -8795,7 +8795,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-001.jpg"
+    "customImageUrl": "product-photos/pdf-07-001.webp"
   },
   {
     "id": "pdf-07-002",
@@ -8821,7 +8821,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-002.jpg"
+    "customImageUrl": "product-photos/pdf-07-002.webp"
   },
   {
     "id": "pdf-07-003",
@@ -8847,7 +8847,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-003.jpg"
+    "customImageUrl": "product-photos/pdf-07-003.webp"
   },
   {
     "id": "pdf-07-004",
@@ -8873,7 +8873,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-004.jpg"
+    "customImageUrl": "product-photos/pdf-07-004.webp"
   },
   {
     "id": "pdf-07-005",
@@ -8899,7 +8899,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-005.jpg"
+    "customImageUrl": "product-photos/pdf-07-005.webp"
   },
   {
     "id": "pdf-07-006",
@@ -8925,7 +8925,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-006.jpg"
+    "customImageUrl": "product-photos/pdf-07-006.webp"
   },
   {
     "id": "pdf-07-007",
@@ -8951,7 +8951,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-007.jpg"
+    "customImageUrl": "product-photos/pdf-07-007.webp"
   },
   {
     "id": "pdf-07-008",
@@ -8977,7 +8977,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-008.jpg"
+    "customImageUrl": "product-photos/pdf-07-008.webp"
   },
   {
     "id": "pdf-07-009",
@@ -9003,7 +9003,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-009.jpg"
+    "customImageUrl": "product-photos/pdf-07-009.webp"
   },
   {
     "id": "pdf-07-010",
@@ -9029,7 +9029,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-010.jpg"
+    "customImageUrl": "product-photos/pdf-07-010.webp"
   },
   {
     "id": "pdf-07-011",
@@ -9055,7 +9055,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-011.jpg"
+    "customImageUrl": "product-photos/pdf-07-011.webp"
   },
   {
     "id": "pdf-07-012",
@@ -9081,7 +9081,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-012.jpg"
+    "customImageUrl": "product-photos/pdf-07-012.webp"
   },
   {
     "id": "pdf-07-013",
@@ -9107,7 +9107,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-013.jpg"
+    "customImageUrl": "product-photos/pdf-07-013.webp"
   },
   {
     "id": "pdf-07-014",
@@ -9133,7 +9133,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-014.jpg"
+    "customImageUrl": "product-photos/pdf-07-014.webp"
   },
   {
     "id": "pdf-07-015",
@@ -9159,7 +9159,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-015.jpg"
+    "customImageUrl": "product-photos/pdf-07-015.webp"
   },
   {
     "id": "pdf-07-016",
@@ -9185,7 +9185,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-016.jpg"
+    "customImageUrl": "product-photos/pdf-07-016.webp"
   },
   {
     "id": "pdf-07-017",
@@ -9223,7 +9223,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-017.jpg"
+    "customImageUrl": "product-photos/pdf-07-017.webp"
   },
   {
     "id": "pdf-07-018",
@@ -9249,7 +9249,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-018.jpg"
+    "customImageUrl": "product-photos/pdf-07-018.webp"
   },
   {
     "id": "pdf-07-019",
@@ -9299,7 +9299,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-019.jpg"
+    "customImageUrl": "product-photos/pdf-07-019.webp"
   },
   {
     "id": "pdf-07-020",
@@ -9349,7 +9349,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-020.jpg"
+    "customImageUrl": "product-photos/pdf-07-020.webp"
   },
   {
     "id": "pdf-07-021",
@@ -9375,7 +9375,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-021.jpg"
+    "customImageUrl": "product-photos/pdf-07-021.webp"
   },
   {
     "id": "pdf-07-022",
@@ -9401,7 +9401,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-022.jpg"
+    "customImageUrl": "product-photos/pdf-07-022.webp"
   },
   {
     "id": "pdf-07-023",
@@ -9433,7 +9433,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-023.jpg"
+    "customImageUrl": "product-photos/pdf-07-023.webp"
   },
   {
     "id": "pdf-07-024",
@@ -9459,7 +9459,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-024.jpg"
+    "customImageUrl": "product-photos/pdf-07-024.webp"
   },
   {
     "id": "pdf-07-025",
@@ -9491,7 +9491,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-025.jpg"
+    "customImageUrl": "product-photos/pdf-07-025.webp"
   },
   {
     "id": "pdf-07-026",
@@ -9517,7 +9517,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-07-026.jpg"
+    "customImageUrl": "product-photos/pdf-07-026.webp"
   },
   {
     "id": "pdf-08-001",
@@ -9543,7 +9543,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-001.jpg"
+    "customImageUrl": "product-photos/pdf-08-001.webp"
   },
   {
     "id": "pdf-08-002",
@@ -9569,7 +9569,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-002.jpg"
+    "customImageUrl": "product-photos/pdf-08-002.webp"
   },
   {
     "id": "pdf-08-003",
@@ -9595,7 +9595,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-003.jpg"
+    "customImageUrl": "product-photos/pdf-08-003.webp"
   },
   {
     "id": "pdf-08-004",
@@ -9621,7 +9621,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-004.jpg"
+    "customImageUrl": "product-photos/pdf-08-004.webp"
   },
   {
     "id": "pdf-08-005",
@@ -9647,7 +9647,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-005.jpg"
+    "customImageUrl": "product-photos/pdf-08-005.webp"
   },
   {
     "id": "pdf-08-006",
@@ -9673,7 +9673,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-006.jpg"
+    "customImageUrl": "product-photos/pdf-08-006.webp"
   },
   {
     "id": "pdf-08-007",
@@ -9699,7 +9699,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-007.jpg"
+    "customImageUrl": "product-photos/pdf-08-007.webp"
   },
   {
     "id": "pdf-08-008",
@@ -9725,7 +9725,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-008.jpg"
+    "customImageUrl": "product-photos/pdf-08-008.webp"
   },
   {
     "id": "pdf-08-009",
@@ -9751,7 +9751,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-009.jpg"
+    "customImageUrl": "product-photos/pdf-08-009.webp"
   },
   {
     "id": "pdf-08-010",
@@ -9777,7 +9777,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-010.jpg"
+    "customImageUrl": "product-photos/pdf-08-010.webp"
   },
   {
     "id": "pdf-08-011",
@@ -9809,7 +9809,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-011.jpg"
+    "customImageUrl": "product-photos/pdf-08-011.webp"
   },
   {
     "id": "pdf-08-012",
@@ -9847,7 +9847,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-08-012.jpg"
+    "customImageUrl": "product-photos/pdf-08-012.webp"
   },
   {
     "id": "pdf-09-001",
@@ -9873,7 +9873,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-001.jpg"
+    "customImageUrl": "product-photos/pdf-09-001.webp"
   },
   {
     "id": "pdf-09-002",
@@ -9899,7 +9899,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-002.jpg"
+    "customImageUrl": "product-photos/pdf-09-002.webp"
   },
   {
     "id": "pdf-09-003",
@@ -9925,7 +9925,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-003.jpg"
+    "customImageUrl": "product-photos/pdf-09-003.webp"
   },
   {
     "id": "pdf-09-004",
@@ -9951,7 +9951,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-004.jpg"
+    "customImageUrl": "product-photos/pdf-09-004.webp"
   },
   {
     "id": "pdf-09-005",
@@ -9983,7 +9983,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-005.jpg"
+    "customImageUrl": "product-photos/pdf-09-005.webp"
   },
   {
     "id": "pdf-09-006",
@@ -10009,7 +10009,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-006.jpg"
+    "customImageUrl": "product-photos/pdf-09-006.webp"
   },
   {
     "id": "pdf-09-007",
@@ -10059,7 +10059,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-007.jpg"
+    "customImageUrl": "product-photos/pdf-09-007.webp"
   },
   {
     "id": "pdf-09-008",
@@ -10085,7 +10085,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-09-008.jpg"
+    "customImageUrl": "product-photos/pdf-09-008.webp"
   },
   {
     "id": "pdf-10-001",
@@ -10117,7 +10117,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-001.jpg"
+    "customImageUrl": "product-photos/pdf-10-001.webp"
   },
   {
     "id": "pdf-10-002",
@@ -10149,7 +10149,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-002.jpg"
+    "customImageUrl": "product-photos/pdf-10-002.webp"
   },
   {
     "id": "pdf-10-003",
@@ -10175,7 +10175,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-003.jpg"
+    "customImageUrl": "product-photos/pdf-10-003.webp"
   },
   {
     "id": "pdf-10-004",
@@ -10207,7 +10207,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-004.jpg"
+    "customImageUrl": "product-photos/pdf-10-004.webp"
   },
   {
     "id": "pdf-10-005",
@@ -10233,7 +10233,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-005.jpg"
+    "customImageUrl": "product-photos/pdf-10-005.webp"
   },
   {
     "id": "pdf-10-006",
@@ -10259,7 +10259,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-006.jpg"
+    "customImageUrl": "product-photos/pdf-10-006.webp"
   },
   {
     "id": "pdf-10-007",
@@ -10285,7 +10285,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-007.jpg"
+    "customImageUrl": "product-photos/pdf-10-007.webp"
   },
   {
     "id": "pdf-10-008",
@@ -10311,7 +10311,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-008.jpg"
+    "customImageUrl": "product-photos/pdf-10-008.webp"
   },
   {
     "id": "pdf-10-009",
@@ -10337,7 +10337,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-009.jpg"
+    "customImageUrl": "product-photos/pdf-10-009.webp"
   },
   {
     "id": "pdf-10-010",
@@ -10363,7 +10363,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-010.jpg"
+    "customImageUrl": "product-photos/pdf-10-010.webp"
   },
   {
     "id": "pdf-10-011",
@@ -10389,7 +10389,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-10-011.jpg"
+    "customImageUrl": "product-photos/pdf-10-011.webp"
   },
   {
     "id": "pdf-11-001",
@@ -10631,7 +10631,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-001.jpg"
+    "customImageUrl": "product-photos/pdf-11-001.webp"
   },
   {
     "id": "pdf-11-002",
@@ -10885,7 +10885,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-002.jpg"
+    "customImageUrl": "product-photos/pdf-11-002.webp"
   },
   {
     "id": "pdf-11-003",
@@ -11001,7 +11001,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-003.jpg"
+    "customImageUrl": "product-photos/pdf-11-003.webp"
   },
   {
     "id": "pdf-11-004",
@@ -11225,7 +11225,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-004.jpg"
+    "customImageUrl": "product-photos/pdf-11-004.webp"
   },
   {
     "id": "pdf-11-005",
@@ -11341,7 +11341,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-005.jpg"
+    "customImageUrl": "product-photos/pdf-11-005.webp"
   },
   {
     "id": "pdf-11-006",
@@ -11433,7 +11433,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-006.jpg"
+    "customImageUrl": "product-photos/pdf-11-006.webp"
   },
   {
     "id": "pdf-11-007",
@@ -11465,7 +11465,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-007.jpg"
+    "customImageUrl": "product-photos/pdf-11-007.webp"
   },
   {
     "id": "pdf-11-008",
@@ -11497,7 +11497,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-008.jpg"
+    "customImageUrl": "product-photos/pdf-11-008.webp"
   },
   {
     "id": "pdf-11-009",
@@ -11523,7 +11523,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-009.jpg"
+    "customImageUrl": "product-photos/pdf-11-009.webp"
   },
   {
     "id": "pdf-11-010",
@@ -11549,7 +11549,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-010.jpg"
+    "customImageUrl": "product-photos/pdf-11-010.webp"
   },
   {
     "id": "pdf-11-011",
@@ -11581,7 +11581,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-011.jpg"
+    "customImageUrl": "product-photos/pdf-11-011.webp"
   },
   {
     "id": "pdf-11-012",
@@ -11607,7 +11607,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-012.jpg"
+    "customImageUrl": "product-photos/pdf-11-012.webp"
   },
   {
     "id": "pdf-11-013",
@@ -11639,7 +11639,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-013.jpg"
+    "customImageUrl": "product-photos/pdf-11-013.webp"
   },
   {
     "id": "pdf-11-014",
@@ -11665,7 +11665,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-014.jpg"
+    "customImageUrl": "product-photos/pdf-11-014.webp"
   },
   {
     "id": "pdf-11-015",
@@ -11691,7 +11691,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-015.jpg"
+    "customImageUrl": "product-photos/pdf-11-015.webp"
   },
   {
     "id": "pdf-11-016",
@@ -11717,7 +11717,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-016.jpg"
+    "customImageUrl": "product-photos/pdf-11-016.webp"
   },
   {
     "id": "pdf-11-017",
@@ -11743,7 +11743,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-017.jpg"
+    "customImageUrl": "product-photos/pdf-11-017.webp"
   },
   {
     "id": "pdf-11-018",
@@ -11769,7 +11769,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-018.jpg"
+    "customImageUrl": "product-photos/pdf-11-018.webp"
   },
   {
     "id": "pdf-11-019",
@@ -11795,7 +11795,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-019.jpg"
+    "customImageUrl": "product-photos/pdf-11-019.webp"
   },
   {
     "id": "pdf-11-020",
@@ -11821,7 +11821,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-020.jpg"
+    "customImageUrl": "product-photos/pdf-11-020.webp"
   },
   {
     "id": "pdf-11-021",
@@ -11847,7 +11847,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-021.jpg"
+    "customImageUrl": "product-photos/pdf-11-021.webp"
   },
   {
     "id": "pdf-11-022",
@@ -11873,7 +11873,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-022.jpg"
+    "customImageUrl": "product-photos/pdf-11-022.webp"
   },
   {
     "id": "pdf-11-023",
@@ -11899,7 +11899,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-023.jpg"
+    "customImageUrl": "product-photos/pdf-11-023.webp"
   },
   {
     "id": "pdf-11-024",
@@ -11925,7 +11925,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-11-024.jpg"
+    "customImageUrl": "product-photos/pdf-11-024.webp"
   },
   {
     "id": "pdf-12-001",
@@ -11957,7 +11957,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-001.jpg"
+    "customImageUrl": "product-photos/pdf-12-001.webp"
   },
   {
     "id": "pdf-12-002",
@@ -11989,7 +11989,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-002.jpg"
+    "customImageUrl": "product-photos/pdf-12-002.webp"
   },
   {
     "id": "pdf-12-003",
@@ -12045,7 +12045,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-003.jpg"
+    "customImageUrl": "product-photos/pdf-12-003.webp"
   },
   {
     "id": "pdf-12-004",
@@ -12125,7 +12125,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-004.jpg"
+    "customImageUrl": "product-photos/pdf-12-004.webp"
   },
   {
     "id": "pdf-12-005",
@@ -12157,7 +12157,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-005.jpg"
+    "customImageUrl": "product-photos/pdf-12-005.webp"
   },
   {
     "id": "pdf-12-006",
@@ -12183,7 +12183,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-006.jpg"
+    "customImageUrl": "product-photos/pdf-12-006.webp"
   },
   {
     "id": "pdf-12-007",
@@ -12209,7 +12209,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-007.jpg"
+    "customImageUrl": "product-photos/pdf-12-007.webp"
   },
   {
     "id": "pdf-12-008",
@@ -12235,7 +12235,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-008.jpg"
+    "customImageUrl": "product-photos/pdf-12-008.webp"
   },
   {
     "id": "pdf-12-009",
@@ -12261,7 +12261,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-009.jpg"
+    "customImageUrl": "product-photos/pdf-12-009.webp"
   },
   {
     "id": "pdf-12-010",
@@ -12287,7 +12287,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-010.jpg"
+    "customImageUrl": "product-photos/pdf-12-010.webp"
   },
   {
     "id": "pdf-12-011",
@@ -12313,7 +12313,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-011.jpg"
+    "customImageUrl": "product-photos/pdf-12-011.webp"
   },
   {
     "id": "pdf-12-012",
@@ -12339,7 +12339,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-012.jpg"
+    "customImageUrl": "product-photos/pdf-12-012.webp"
   },
   {
     "id": "pdf-12-013",
@@ -12365,7 +12365,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-013.jpg"
+    "customImageUrl": "product-photos/pdf-12-013.webp"
   },
   {
     "id": "pdf-12-014",
@@ -12391,7 +12391,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-014.jpg"
+    "customImageUrl": "product-photos/pdf-12-014.webp"
   },
   {
     "id": "pdf-12-015",
@@ -12417,7 +12417,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-015.jpg"
+    "customImageUrl": "product-photos/pdf-12-015.webp"
   },
   {
     "id": "pdf-12-016",
@@ -12443,7 +12443,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-016.jpg"
+    "customImageUrl": "product-photos/pdf-12-016.webp"
   },
   {
     "id": "pdf-12-017",
@@ -12469,7 +12469,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-12-017.jpg"
+    "customImageUrl": "product-photos/pdf-12-017.webp"
   },
   {
     "id": "pdf-13-001",
@@ -12495,7 +12495,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-001.jpg"
+    "customImageUrl": "product-photos/pdf-13-001.webp"
   },
   {
     "id": "pdf-13-002",
@@ -12521,7 +12521,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-002.jpg"
+    "customImageUrl": "product-photos/pdf-13-002.webp"
   },
   {
     "id": "pdf-13-003",
@@ -12547,7 +12547,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-003.jpg"
+    "customImageUrl": "product-photos/pdf-13-003.webp"
   },
   {
     "id": "pdf-13-004",
@@ -12573,7 +12573,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-004.jpg"
+    "customImageUrl": "product-photos/pdf-13-004.webp"
   },
   {
     "id": "pdf-13-005",
@@ -12611,7 +12611,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-005.jpg"
+    "customImageUrl": "product-photos/pdf-13-005.webp"
   },
   {
     "id": "pdf-13-006",
@@ -12637,7 +12637,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-006.jpg"
+    "customImageUrl": "product-photos/pdf-13-006.webp"
   },
   {
     "id": "pdf-13-007",
@@ -12663,7 +12663,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-007.jpg"
+    "customImageUrl": "product-photos/pdf-13-007.webp"
   },
   {
     "id": "pdf-13-008",
@@ -12701,7 +12701,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-008.jpg"
+    "customImageUrl": "product-photos/pdf-13-008.webp"
   },
   {
     "id": "pdf-13-009",
@@ -12739,7 +12739,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-009.jpg"
+    "customImageUrl": "product-photos/pdf-13-009.webp"
   },
   {
     "id": "pdf-13-010",
@@ -12765,7 +12765,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-010.jpg"
+    "customImageUrl": "product-photos/pdf-13-010.webp"
   },
   {
     "id": "pdf-13-011",
@@ -12791,7 +12791,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-011.jpg"
+    "customImageUrl": "product-photos/pdf-13-011.webp"
   },
   {
     "id": "pdf-13-012",
@@ -12817,7 +12817,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-012.jpg"
+    "customImageUrl": "product-photos/pdf-13-012.webp"
   },
   {
     "id": "pdf-13-013",
@@ -12843,7 +12843,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-013.jpg"
+    "customImageUrl": "product-photos/pdf-13-013.webp"
   },
   {
     "id": "pdf-13-014",
@@ -12869,7 +12869,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-014.jpg"
+    "customImageUrl": "product-photos/pdf-13-014.webp"
   },
   {
     "id": "pdf-13-015",
@@ -12895,7 +12895,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-015.jpg"
+    "customImageUrl": "product-photos/pdf-13-015.webp"
   },
   {
     "id": "pdf-13-016",
@@ -12921,7 +12921,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-016.jpg"
+    "customImageUrl": "product-photos/pdf-13-016.webp"
   },
   {
     "id": "pdf-13-017",
@@ -12947,7 +12947,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-017.jpg"
+    "customImageUrl": "product-photos/pdf-13-017.webp"
   },
   {
     "id": "pdf-13-018",
@@ -12973,7 +12973,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-018.jpg"
+    "customImageUrl": "product-photos/pdf-13-018.webp"
   },
   {
     "id": "pdf-13-019",
@@ -12999,7 +12999,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-019.jpg"
+    "customImageUrl": "product-photos/pdf-13-019.webp"
   },
   {
     "id": "pdf-13-020",
@@ -13025,7 +13025,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-020.jpg"
+    "customImageUrl": "product-photos/pdf-13-020.webp"
   },
   {
     "id": "pdf-13-021",
@@ -13051,7 +13051,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-021.jpg"
+    "customImageUrl": "product-photos/pdf-13-021.webp"
   },
   {
     "id": "pdf-13-022",
@@ -13077,7 +13077,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-022.jpg"
+    "customImageUrl": "product-photos/pdf-13-022.webp"
   },
   {
     "id": "pdf-13-023",
@@ -13103,7 +13103,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-023.jpg"
+    "customImageUrl": "product-photos/pdf-13-023.webp"
   },
   {
     "id": "pdf-13-024",
@@ -13129,7 +13129,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-024.jpg"
+    "customImageUrl": "product-photos/pdf-13-024.webp"
   },
   {
     "id": "pdf-13-025",
@@ -13155,7 +13155,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-025.jpg"
+    "customImageUrl": "product-photos/pdf-13-025.webp"
   },
   {
     "id": "pdf-13-026",
@@ -13181,7 +13181,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-026.jpg"
+    "customImageUrl": "product-photos/pdf-13-026.webp"
   },
   {
     "id": "pdf-13-027",
@@ -13207,7 +13207,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-027.jpg"
+    "customImageUrl": "product-photos/pdf-13-027.webp"
   },
   {
     "id": "pdf-13-028",
@@ -13233,7 +13233,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-13-028.jpg"
+    "customImageUrl": "product-photos/pdf-13-028.webp"
   },
   {
     "id": "pdf-14-001",
@@ -13259,7 +13259,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-14-001.jpg"
+    "customImageUrl": "product-photos/pdf-14-001.webp"
   },
   {
     "id": "pdf-14-002",
@@ -13327,7 +13327,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-14-002.jpg"
+    "customImageUrl": "product-photos/pdf-14-002.webp"
   },
   {
     "id": "pdf-14-003",
@@ -13353,7 +13353,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-14-003.jpg"
+    "customImageUrl": "product-photos/pdf-14-003.webp"
   },
   {
     "id": "pdf-15-001",
@@ -13451,7 +13451,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-15-001.jpg"
+    "customImageUrl": "product-photos/pdf-15-001.webp"
   },
   {
     "id": "pdf-15-002",
@@ -13483,7 +13483,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-15-002.jpg"
+    "customImageUrl": "product-photos/pdf-15-002.webp"
   },
   {
     "id": "pdf-15-003",
@@ -13509,7 +13509,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-15-003.jpg"
+    "customImageUrl": "product-photos/pdf-15-003.webp"
   },
   {
     "id": "pdf-15-004",
@@ -13535,7 +13535,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-15-004.jpg"
+    "customImageUrl": "product-photos/pdf-15-004.webp"
   },
   {
     "id": "pdf-15-005",
@@ -13561,7 +13561,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-15-005.jpg"
+    "customImageUrl": "product-photos/pdf-15-005.webp"
   },
   {
     "id": "pdf-16-001",
@@ -13593,7 +13593,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-001.jpg"
+    "customImageUrl": "product-photos/pdf-16-001.webp"
   },
   {
     "id": "pdf-16-002",
@@ -13625,7 +13625,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-002.jpg"
+    "customImageUrl": "product-photos/pdf-16-002.webp"
   },
   {
     "id": "pdf-16-003",
@@ -13693,7 +13693,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-003.jpg"
+    "customImageUrl": "product-photos/pdf-16-003.webp"
   },
   {
     "id": "pdf-16-004",
@@ -13743,7 +13743,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-004.jpg"
+    "customImageUrl": "product-photos/pdf-16-004.webp"
   },
   {
     "id": "pdf-16-005",
@@ -13775,7 +13775,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-005.jpg"
+    "customImageUrl": "product-photos/pdf-16-005.webp"
   },
   {
     "id": "pdf-16-006",
@@ -13807,7 +13807,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-006.jpg"
+    "customImageUrl": "product-photos/pdf-16-006.webp"
   },
   {
     "id": "pdf-16-007",
@@ -13857,7 +13857,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-007.jpg"
+    "customImageUrl": "product-photos/pdf-16-007.webp"
   },
   {
     "id": "pdf-16-008",
@@ -13901,7 +13901,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-008.jpg"
+    "customImageUrl": "product-photos/pdf-16-008.webp"
   },
   {
     "id": "pdf-16-009",
@@ -13927,7 +13927,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-009.jpg"
+    "customImageUrl": "product-photos/pdf-16-009.webp"
   },
   {
     "id": "pdf-16-010",
@@ -13953,7 +13953,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-010.jpg"
+    "customImageUrl": "product-photos/pdf-16-010.webp"
   },
   {
     "id": "pdf-16-011",
@@ -13979,7 +13979,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-011.jpg"
+    "customImageUrl": "product-photos/pdf-16-011.webp"
   },
   {
     "id": "pdf-16-012",
@@ -14005,7 +14005,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-012.jpg"
+    "customImageUrl": "product-photos/pdf-16-012.webp"
   },
   {
     "id": "pdf-16-013",
@@ -14031,7 +14031,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-013.jpg"
+    "customImageUrl": "product-photos/pdf-16-013.webp"
   },
   {
     "id": "pdf-16-014",
@@ -14063,7 +14063,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-014.jpg"
+    "customImageUrl": "product-photos/pdf-16-014.webp"
   },
   {
     "id": "pdf-16-015",
@@ -14089,7 +14089,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-015.jpg"
+    "customImageUrl": "product-photos/pdf-16-015.webp"
   },
   {
     "id": "pdf-16-016",
@@ -14115,7 +14115,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-016.jpg"
+    "customImageUrl": "product-photos/pdf-16-016.webp"
   },
   {
     "id": "pdf-16-017",
@@ -14141,7 +14141,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-16-017.jpg"
+    "customImageUrl": "product-photos/pdf-16-017.webp"
   },
   {
     "id": "pdf-17-001",
@@ -14173,7 +14173,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-001.jpg"
+    "customImageUrl": "product-photos/pdf-17-001.webp"
   },
   {
     "id": "pdf-17-002",
@@ -14205,7 +14205,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-002.jpg"
+    "customImageUrl": "product-photos/pdf-17-002.webp"
   },
   {
     "id": "pdf-17-003",
@@ -14237,7 +14237,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-003.jpg"
+    "customImageUrl": "product-photos/pdf-17-003.webp"
   },
   {
     "id": "pdf-17-004",
@@ -14269,7 +14269,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-004.jpg"
+    "customImageUrl": "product-photos/pdf-17-004.webp"
   },
   {
     "id": "pdf-17-005",
@@ -14301,7 +14301,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-005.jpg"
+    "customImageUrl": "product-photos/pdf-17-005.webp"
   },
   {
     "id": "pdf-17-006",
@@ -14333,7 +14333,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-006.jpg"
+    "customImageUrl": "product-photos/pdf-17-006.webp"
   },
   {
     "id": "pdf-17-007",
@@ -14365,7 +14365,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-007.jpg"
+    "customImageUrl": "product-photos/pdf-17-007.webp"
   },
   {
     "id": "pdf-17-008",
@@ -14397,7 +14397,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-17-008.jpg"
+    "customImageUrl": "product-photos/pdf-17-008.webp"
   },
   {
     "id": "pdf-18-001",
@@ -14435,7 +14435,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-001.jpg"
+    "customImageUrl": "product-photos/pdf-18-001.webp"
   },
   {
     "id": "pdf-18-002",
@@ -14467,7 +14467,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-002.jpg"
+    "customImageUrl": "product-photos/pdf-18-002.webp"
   },
   {
     "id": "pdf-18-003",
@@ -14493,7 +14493,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-003.jpg"
+    "customImageUrl": "product-photos/pdf-18-003.webp"
   },
   {
     "id": "pdf-18-004",
@@ -14531,7 +14531,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-004.jpg"
+    "customImageUrl": "product-photos/pdf-18-004.webp"
   },
   {
     "id": "pdf-18-005",
@@ -14557,7 +14557,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-005.jpg"
+    "customImageUrl": "product-photos/pdf-18-005.webp"
   },
   {
     "id": "pdf-18-006",
@@ -14583,7 +14583,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-18-006.jpg"
+    "customImageUrl": "product-photos/pdf-18-006.webp"
   },
   {
     "id": "pdf-19-001",
@@ -14601,7 +14601,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-19-001.jpg"
+    "customImageUrl": "product-photos/pdf-19-001.webp"
   },
   {
     "id": "pdf-19-002",
@@ -14619,7 +14619,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-19-002.jpg"
+    "customImageUrl": "product-photos/pdf-19-002.webp"
   },
   {
     "id": "pdf-20-001",
@@ -14657,7 +14657,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-001.jpg"
+    "customImageUrl": "product-photos/pdf-20-001.webp"
   },
   {
     "id": "pdf-20-002",
@@ -14695,7 +14695,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-002.jpg"
+    "customImageUrl": "product-photos/pdf-20-002.webp"
   },
   {
     "id": "pdf-20-003",
@@ -14733,7 +14733,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-003.jpg"
+    "customImageUrl": "product-photos/pdf-20-003.webp"
   },
   {
     "id": "pdf-20-004",
@@ -14777,7 +14777,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-004.jpg"
+    "customImageUrl": "product-photos/pdf-20-004.webp"
   },
   {
     "id": "pdf-20-005",
@@ -14821,7 +14821,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-005.jpg"
+    "customImageUrl": "product-photos/pdf-20-005.webp"
   },
   {
     "id": "pdf-20-006",
@@ -14865,7 +14865,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-006.jpg"
+    "customImageUrl": "product-photos/pdf-20-006.webp"
   },
   {
     "id": "pdf-20-007",
@@ -14903,7 +14903,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-007.jpg"
+    "customImageUrl": "product-photos/pdf-20-007.webp"
   },
   {
     "id": "pdf-20-008",
@@ -14947,7 +14947,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-008.jpg"
+    "customImageUrl": "product-photos/pdf-20-008.webp"
   },
   {
     "id": "pdf-20-009",
@@ -14985,7 +14985,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-009.jpg"
+    "customImageUrl": "product-photos/pdf-20-009.webp"
   },
   {
     "id": "pdf-20-010",
@@ -15023,7 +15023,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-010.jpg"
+    "customImageUrl": "product-photos/pdf-20-010.webp"
   },
   {
     "id": "pdf-20-011",
@@ -15073,7 +15073,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-011.jpg"
+    "customImageUrl": "product-photos/pdf-20-011.webp"
   },
   {
     "id": "pdf-20-012",
@@ -15105,7 +15105,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-012.jpg"
+    "customImageUrl": "product-photos/pdf-20-012.webp"
   },
   {
     "id": "pdf-20-013",
@@ -15131,7 +15131,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-013.jpg"
+    "customImageUrl": "product-photos/pdf-20-013.webp"
   },
   {
     "id": "pdf-20-014",
@@ -15157,7 +15157,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-014.jpg"
+    "customImageUrl": "product-photos/pdf-20-014.webp"
   },
   {
     "id": "pdf-20-015",
@@ -15183,7 +15183,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-015.jpg"
+    "customImageUrl": "product-photos/pdf-20-015.webp"
   },
   {
     "id": "pdf-20-016",
@@ -15209,7 +15209,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-016.jpg"
+    "customImageUrl": "product-photos/pdf-20-016.webp"
   },
   {
     "id": "pdf-20-017",
@@ -15235,7 +15235,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-20-017.jpg"
+    "customImageUrl": "product-photos/pdf-20-017.webp"
   },
   {
     "id": "pdf-21-001",
@@ -15267,7 +15267,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-001.jpg"
+    "customImageUrl": "product-photos/pdf-21-001.webp"
   },
   {
     "id": "pdf-21-002",
@@ -15299,7 +15299,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-002.jpg"
+    "customImageUrl": "product-photos/pdf-21-002.webp"
   },
   {
     "id": "pdf-21-003",
@@ -15325,7 +15325,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-003.jpg"
+    "customImageUrl": "product-photos/pdf-21-003.webp"
   },
   {
     "id": "pdf-21-004",
@@ -15357,7 +15357,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-004.jpg"
+    "customImageUrl": "product-photos/pdf-21-004.webp"
   },
   {
     "id": "pdf-21-005",
@@ -15389,7 +15389,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-005.jpg"
+    "customImageUrl": "product-photos/pdf-21-005.webp"
   },
   {
     "id": "pdf-21-006",
@@ -15427,7 +15427,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-006.jpg"
+    "customImageUrl": "product-photos/pdf-21-006.webp"
   },
   {
     "id": "pdf-21-007",
@@ -15465,7 +15465,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-007.jpg"
+    "customImageUrl": "product-photos/pdf-21-007.webp"
   },
   {
     "id": "pdf-21-008",
@@ -15483,7 +15483,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-008.jpg"
+    "customImageUrl": "product-photos/pdf-21-008.webp"
   },
   {
     "id": "pdf-21-009",
@@ -15509,7 +15509,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-009.jpg"
+    "customImageUrl": "product-photos/pdf-21-009.webp"
   },
   {
     "id": "pdf-21-010",
@@ -15541,7 +15541,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-010.jpg"
+    "customImageUrl": "product-photos/pdf-21-010.webp"
   },
   {
     "id": "pdf-21-011",
@@ -15573,7 +15573,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-21-011.jpg"
+    "customImageUrl": "product-photos/pdf-21-011.webp"
   },
   {
     "id": "pdf-22-001",
@@ -15599,7 +15599,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-001.jpg"
+    "customImageUrl": "product-photos/pdf-22-001.webp"
   },
   {
     "id": "pdf-22-002",
@@ -15625,7 +15625,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-002.jpg"
+    "customImageUrl": "product-photos/pdf-22-002.webp"
   },
   {
     "id": "pdf-22-003",
@@ -15651,7 +15651,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-003.jpg"
+    "customImageUrl": "product-photos/pdf-22-003.webp"
   },
   {
     "id": "pdf-22-004",
@@ -15677,7 +15677,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-004.jpg"
+    "customImageUrl": "product-photos/pdf-22-004.webp"
   },
   {
     "id": "pdf-22-005",
@@ -15703,7 +15703,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-005.jpg"
+    "customImageUrl": "product-photos/pdf-22-005.webp"
   },
   {
     "id": "pdf-22-006",
@@ -15729,7 +15729,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-006.jpg"
+    "customImageUrl": "product-photos/pdf-22-006.webp"
   },
   {
     "id": "pdf-22-007",
@@ -15755,7 +15755,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-007.jpg"
+    "customImageUrl": "product-photos/pdf-22-007.webp"
   },
   {
     "id": "pdf-22-008",
@@ -15781,7 +15781,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-008.jpg"
+    "customImageUrl": "product-photos/pdf-22-008.webp"
   },
   {
     "id": "pdf-22-009",
@@ -15813,7 +15813,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-009.jpg"
+    "customImageUrl": "product-photos/pdf-22-009.webp"
   },
   {
     "id": "pdf-22-010",
@@ -15839,7 +15839,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-010.jpg"
+    "customImageUrl": "product-photos/pdf-22-010.webp"
   },
   {
     "id": "pdf-22-011",
@@ -15857,7 +15857,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-011.jpg"
+    "customImageUrl": "product-photos/pdf-22-011.webp"
   },
   {
     "id": "pdf-22-012",
@@ -15901,7 +15901,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-012.jpg"
+    "customImageUrl": "product-photos/pdf-22-012.webp"
   },
   {
     "id": "pdf-22-013",
@@ -15919,7 +15919,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-013.jpg"
+    "customImageUrl": "product-photos/pdf-22-013.webp"
   },
   {
     "id": "pdf-22-014",
@@ -15937,7 +15937,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-014.jpg"
+    "customImageUrl": "product-photos/pdf-22-014.webp"
   },
   {
     "id": "pdf-22-015",
@@ -15955,7 +15955,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-015.jpg"
+    "customImageUrl": "product-photos/pdf-22-015.webp"
   },
   {
     "id": "pdf-22-016",
@@ -15973,7 +15973,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-016.jpg"
+    "customImageUrl": "product-photos/pdf-22-016.webp"
   },
   {
     "id": "pdf-22-017",
@@ -15991,7 +15991,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-017.jpg"
+    "customImageUrl": "product-photos/pdf-22-017.webp"
   },
   {
     "id": "pdf-22-018",
@@ -16009,7 +16009,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-018.jpg"
+    "customImageUrl": "product-photos/pdf-22-018.webp"
   },
   {
     "id": "pdf-22-019",
@@ -16027,7 +16027,7 @@ export const PDF_PRODUCTS: Product[] = [
     "specs": [],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-019.jpg"
+    "customImageUrl": "product-photos/pdf-22-019.webp"
   },
   {
     "id": "pdf-22-020",
@@ -16053,7 +16053,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-020.jpg"
+    "customImageUrl": "product-photos/pdf-22-020.webp"
   },
   {
     "id": "pdf-22-021",
@@ -16079,7 +16079,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-021.jpg"
+    "customImageUrl": "product-photos/pdf-22-021.webp"
   },
   {
     "id": "pdf-22-022",
@@ -16105,7 +16105,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-022.jpg"
+    "customImageUrl": "product-photos/pdf-22-022.webp"
   },
   {
     "id": "pdf-22-023",
@@ -16137,7 +16137,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-023.jpg"
+    "customImageUrl": "product-photos/pdf-22-023.webp"
   },
   {
     "id": "pdf-22-024",
@@ -16169,7 +16169,7 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-024.jpg"
+    "customImageUrl": "product-photos/pdf-22-024.webp"
   },
   {
     "id": "pdf-22-025",
@@ -16201,6 +16201,6 @@ export const PDF_PRODUCTS: Product[] = [
     ],
     "illustrationType": "fasteners-box",
     "featured": false,
-    "customImageUrl": "product-photos/pdf-22-025.jpg"
+    "customImageUrl": "product-photos/pdf-22-025.webp"
   }
 ];

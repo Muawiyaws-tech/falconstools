@@ -17,6 +17,7 @@ import {
   exportCatalogToCSV,
   extractDriveFileIdFromUrl,
   filterProducts,
+  pdfOrderKey,
   generateStandalonePrintableCatalogHtml,
   generateWhatsAppMessage,
   parseOneLineFallback,
@@ -65,6 +66,24 @@ test('filterProducts filters by brand, category, stock and search query', () => 
   });
   assert.ok(searchLock.some((p) => p.nameAr === 'قفل جوزة كروم'));
 });
+test('default order follows the PDF index; unavailable Drive items come after', () => {
+  const sorted = filterProducts(INITIAL_PRODUCTS, {
+    brand: 'ALL',
+    categoryId: 'ALL',
+    searchQuery: '',
+    onlyInStock: false,
+  });
+  const pdfPart = sorted.slice(0, PDF_PRODUCTS.length);
+  assert.deepEqual(
+    pdfPart.map((p) => p.id),
+    [...PDF_PRODUCTS].map((p) => p.id).sort()
+  );
+  assert.ok(pdfPart.every((p) => p.id.startsWith('pdf-')));
+  assert.ok(sorted.slice(PDF_PRODUCTS.length).every((p) => !p.id.startsWith('pdf-')));
+  assert.ok(pdfOrderKey('pdf-01-002') > pdfOrderKey('pdf-01-001'));
+  assert.ok(pdfOrderKey('pdf-02-001') > pdfOrderKey('pdf-01-999'));
+});
+
 test('calculateDiscountPercent computes accurate discount percentages', () => {
   assert.equal(calculateDiscountPercent(78, 92), 15);
   assert.equal(calculateDiscountPercent(50, 50), 0);
