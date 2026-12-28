@@ -1,7 +1,7 @@
 // Drive products that are not in the PDF catalogue. Shown as غير متوفر (unavailable).
 import type { Product } from '../types/catalog';
 
-export const UNAVAILABLE_PRODUCTS: Product[] = [
+export const UNAVAILABLE_PRODUCTS: Product[] =  [
   {
     "id": "dsr-0008-ok-iw008",
     "modelCode": "OK-IW008",
@@ -69,9 +69,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "impact-wrench",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/14D8-IeAlVY6bSSdYwoR2gBxxK2H86Qfl=w1000",
+    "customImageUrl": "product-photos/dsr-0008-ok-iw008.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/14D8-IeAlVY6bSSdYwoR2gBxxK2H86Qfl=w1000"
+      "product-photos/dsr-0008-ok-iw008.webp"
     ],
     "driveFileId": "14D8-IeAlVY6bSSdYwoR2gBxxK2H86Qfl",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -145,9 +145,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Ucn9jX3IlvwcwgI6UINzv3ja9Ih33zys=w1000",
+    "customImageUrl": "product-photos/dsr-0021-ok-dh021.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Ucn9jX3IlvwcwgI6UINzv3ja9Ih33zys=w1000"
+      "product-photos/dsr-0021-ok-dh021.webp"
     ],
     "driveFileId": "1Ucn9jX3IlvwcwgI6UINzv3ja9Ih33zys",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -221,9 +221,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1_UjVspbnh3lgVNSDlcYush8Ol5BqU_0Q=w1000",
+    "customImageUrl": "product-photos/dsr-0062-fl-dh062.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1_UjVspbnh3lgVNSDlcYush8Ol5BqU_0Q=w1000"
+      "product-photos/dsr-0062-fl-dh062.webp"
     ],
     "driveFileId": "1_UjVspbnh3lgVNSDlcYush8Ol5BqU_0Q",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -297,9 +297,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "cordless-drill",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1NxuoyGVpwrosLbT9wGsDLRNT8xaDCmS0=w1000",
+    "customImageUrl": "product-photos/dsr-0072-ok-cp072.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1NxuoyGVpwrosLbT9wGsDLRNT8xaDCmS0=w1000"
+      "product-photos/dsr-0072-ok-cp072.webp"
     ],
     "driveFileId": "1NxuoyGVpwrosLbT9wGsDLRNT8xaDCmS0",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -373,9 +373,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1dvkKoBdORMwFZ3qgWunMfJmS8qkTNj-J=w1000",
+    "customImageUrl": "product-photos/dsr-0101-fl-cm101.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1dvkKoBdORMwFZ3qgWunMfJmS8qkTNj-J=w1000"
+      "product-photos/dsr-0101-fl-cm101.webp"
     ],
     "driveFileId": "1dvkKoBdORMwFZ3qgWunMfJmS8qkTNj-J",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -449,9 +449,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1coi1N1CSw-qYYRVqdZV5TC72BxfeFR3G=w1000",
+    "customImageUrl": "product-photos/dsr-0110-fl-cm110.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1coi1N1CSw-qYYRVqdZV5TC72BxfeFR3G=w1000"
+      "product-photos/dsr-0110-fl-cm110.webp"
     ],
     "driveFileId": "1coi1N1CSw-qYYRVqdZV5TC72BxfeFR3G",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -525,9 +525,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1txDRDQRvlmTncXQVRZKopSS76-rlBZQ2=w1000",
+    "customImageUrl": "product-photos/dsr-0111-fl-cm111.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1txDRDQRvlmTncXQVRZKopSS76-rlBZQ2=w1000"
+      "product-photos/dsr-0111-fl-cm111.webp"
     ],
     "driveFileId": "1txDRDQRvlmTncXQVRZKopSS76-rlBZQ2",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -601,9 +601,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/12s2LCuU5NNbu0xzYBoK-I6BQMobQQhwZ=w1000",
+    "customImageUrl": "product-photos/dsr-0121-ok-cm121.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/12s2LCuU5NNbu0xzYBoK-I6BQMobQQhwZ=w1000"
+      "product-photos/dsr-0121-ok-cm121.webp"
     ],
     "driveFileId": "12s2LCuU5NNbu0xzYBoK-I6BQMobQQhwZ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -677,9 +677,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "fasteners-box",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1giLpEavK3QqkQaLCl6bMJLIOACsrLStp=w1000",
+    "customImageUrl": "product-photos/dsr-0123-fl-sf123.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1giLpEavK3QqkQaLCl6bMJLIOACsrLStp=w1000"
+      "product-photos/dsr-0123-fl-sf123.webp"
     ],
     "driveFileId": "1giLpEavK3QqkQaLCl6bMJLIOACsrLStp",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -753,9 +753,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "fasteners-box",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1dYnhxENblw8RTrA4beskUfPsEncFJpjk=w1000",
+    "customImageUrl": "product-photos/dsr-0124-ok-sf124.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1dYnhxENblw8RTrA4beskUfPsEncFJpjk=w1000"
+      "product-photos/dsr-0124-ok-sf124.webp"
     ],
     "driveFileId": "1dYnhxENblw8RTrA4beskUfPsEncFJpjk",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -829,9 +829,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "fasteners-box",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Zi71YDyr5Qwv5zVLibFrMXYZEQm043Tn=w1000",
+    "customImageUrl": "product-photos/dsr-0130-ok-sf130.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Zi71YDyr5Qwv5zVLibFrMXYZEQm043Tn=w1000"
+      "product-photos/dsr-0130-ok-sf130.webp"
     ],
     "driveFileId": "1Zi71YDyr5Qwv5zVLibFrMXYZEQm043Tn",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -905,9 +905,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1SRL8HWLNgLuxpo48mZFYPnwlEEhNbYBm=w1000",
+    "customImageUrl": "product-photos/dsr-0131-ok-dh131.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1SRL8HWLNgLuxpo48mZFYPnwlEEhNbYBm=w1000"
+      "product-photos/dsr-0131-ok-dh131.webp"
     ],
     "driveFileId": "1SRL8HWLNgLuxpo48mZFYPnwlEEhNbYBm",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -981,9 +981,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1a_cfckyPM3jo4xWc1YdiNdNftctEdFEB=w1000",
+    "customImageUrl": "product-photos/dsr-0132-ok-dh132.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1a_cfckyPM3jo4xWc1YdiNdNftctEdFEB=w1000"
+      "product-photos/dsr-0132-ok-dh132.webp"
     ],
     "driveFileId": "1a_cfckyPM3jo4xWc1YdiNdNftctEdFEB",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1057,9 +1057,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "cordless-drill",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1twXm_7HMph9csGZVamSdHKhIHwlEZBz0=w1000",
+    "customImageUrl": "product-photos/dsr-0133-fl-cp133.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1twXm_7HMph9csGZVamSdHKhIHwlEZBz0=w1000"
+      "product-photos/dsr-0133-fl-cp133.webp"
     ],
     "driveFileId": "1twXm_7HMph9csGZVamSdHKhIHwlEZBz0",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1133,9 +1133,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1_lxf1ed-z9J-f5yXVbB5utuYbhJYH64V=w1000",
+    "customImageUrl": "product-photos/dsr-0147-mig-250.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1_lxf1ed-z9J-f5yXVbB5utuYbhJYH64V=w1000"
+      "product-photos/dsr-0147-mig-250.webp"
     ],
     "driveFileId": "1_lxf1ed-z9J-f5yXVbB5utuYbhJYH64V",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1213,9 +1213,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1wUo00rGkFsuUdcVzF1a5v_Yvj10QdEYa=w1000",
+    "customImageUrl": "product-photos/dsr-0162-fl-ht162.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1wUo00rGkFsuUdcVzF1a5v_Yvj10QdEYa=w1000"
+      "product-photos/dsr-0162-fl-ht162.webp"
     ],
     "driveFileId": "1wUo00rGkFsuUdcVzF1a5v_Yvj10QdEYa",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1289,9 +1289,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1RkWqjlENGz4e4noZ8y7lMw1kZY8T0kVB=w1000",
+    "customImageUrl": "product-photos/dsr-0167-fl-ht167.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1RkWqjlENGz4e4noZ8y7lMw1kZY8T0kVB=w1000"
+      "product-photos/dsr-0167-fl-ht167.webp"
     ],
     "driveFileId": "1RkWqjlENGz4e4noZ8y7lMw1kZY8T0kVB",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1365,9 +1365,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Ss686BR00vrvixP1d6nywOrB0rgl-dyG=w1000",
+    "customImageUrl": "product-photos/dsr-0171-ok-ht171.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Ss686BR00vrvixP1d6nywOrB0rgl-dyG=w1000"
+      "product-photos/dsr-0171-ok-ht171.webp"
     ],
     "driveFileId": "1Ss686BR00vrvixP1d6nywOrB0rgl-dyG",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1441,9 +1441,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1MrxA0WL8n7FhB_MTP83FiEYFqYf6Fup6=w1000",
+    "customImageUrl": "product-photos/dsr-0172-fl-ht172.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1MrxA0WL8n7FhB_MTP83FiEYFqYf6Fup6=w1000"
+      "product-photos/dsr-0172-fl-ht172.webp"
     ],
     "driveFileId": "1MrxA0WL8n7FhB_MTP83FiEYFqYf6Fup6",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1517,9 +1517,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1gyAVAYjZrPpG5HDBIZa-Jb3G5w5V7o42=w1000",
+    "customImageUrl": "product-photos/dsr-0173-fl-ht173.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1gyAVAYjZrPpG5HDBIZa-Jb3G5w5V7o42=w1000"
+      "product-photos/dsr-0173-fl-ht173.webp"
     ],
     "driveFileId": "1gyAVAYjZrPpG5HDBIZa-Jb3G5w5V7o42",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1593,9 +1593,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/16gZ6muTAIBgrr8jtAsS8AUmEyxNPeKQO=w1000",
+    "customImageUrl": "product-photos/dsr-0174-fl-ht174.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/16gZ6muTAIBgrr8jtAsS8AUmEyxNPeKQO=w1000"
+      "product-photos/dsr-0174-fl-ht174.webp"
     ],
     "driveFileId": "16gZ6muTAIBgrr8jtAsS8AUmEyxNPeKQO",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1669,9 +1669,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1OWmeNgW-SSUHVAE2fhfqU8603N9zT6m_=w1000",
+    "customImageUrl": "product-photos/dsr-0175-fl-ht175.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1OWmeNgW-SSUHVAE2fhfqU8603N9zT6m_=w1000"
+      "product-photos/dsr-0175-fl-ht175.webp"
     ],
     "driveFileId": "1OWmeNgW-SSUHVAE2fhfqU8603N9zT6m_",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1745,9 +1745,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/18Luk7EGHoOJ9faLUasUb_RfKx4mGJ2N9=w1000",
+    "customImageUrl": "product-photos/dsr-0180-fl-ht180.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/18Luk7EGHoOJ9faLUasUb_RfKx4mGJ2N9=w1000"
+      "product-photos/dsr-0180-fl-ht180.webp"
     ],
     "driveFileId": "18Luk7EGHoOJ9faLUasUb_RfKx4mGJ2N9",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1821,9 +1821,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1pcWwNZ6ktX4tZglMskaiHAM2IU4TmhR0=w1000",
+    "customImageUrl": "product-photos/dsr-0190-ok-ht190.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1pcWwNZ6ktX4tZglMskaiHAM2IU4TmhR0=w1000"
+      "product-photos/dsr-0190-ok-ht190.webp"
     ],
     "driveFileId": "1pcWwNZ6ktX4tZglMskaiHAM2IU4TmhR0",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1897,9 +1897,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1WRsmRgNILWi4PcaCMfPUpECmKqPKlN-e=w1000",
+    "customImageUrl": "product-photos/dsr-0194-ok-ht194.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1WRsmRgNILWi4PcaCMfPUpECmKqPKlN-e=w1000"
+      "product-photos/dsr-0194-ok-ht194.webp"
     ],
     "driveFileId": "1WRsmRgNILWi4PcaCMfPUpECmKqPKlN-e",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -1973,9 +1973,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/15Yc9ZI_VmpGOfamgER2_PFPCj-Ytbx21=w1000",
+    "customImageUrl": "product-photos/dsr-0200-fl-ht200.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/15Yc9ZI_VmpGOfamgER2_PFPCj-Ytbx21=w1000"
+      "product-photos/dsr-0200-fl-ht200.webp"
     ],
     "driveFileId": "15Yc9ZI_VmpGOfamgER2_PFPCj-Ytbx21",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2049,9 +2049,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1u6wcEy3iD9_UNghwmDzNgQldFgsaZM5B=w1000",
+    "customImageUrl": "product-photos/dsr-0202-ok-ht202.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1u6wcEy3iD9_UNghwmDzNgQldFgsaZM5B=w1000"
+      "product-photos/dsr-0202-ok-ht202.webp"
     ],
     "driveFileId": "1u6wcEy3iD9_UNghwmDzNgQldFgsaZM5B",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2125,9 +2125,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1aiWD43-V6vjIez0Gm7v_O-t_ZmVENONT=w1000",
+    "customImageUrl": "product-photos/dsr-0203-ok-ht203.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1aiWD43-V6vjIez0Gm7v_O-t_ZmVENONT=w1000"
+      "product-photos/dsr-0203-ok-ht203.webp"
     ],
     "driveFileId": "1aiWD43-V6vjIez0Gm7v_O-t_ZmVENONT",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2201,9 +2201,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1fTYpVZjxUW5oCd3Iq6zDzGAiif0pIqxL=w1000",
+    "customImageUrl": "product-photos/dsr-0204-ok-ht204.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1fTYpVZjxUW5oCd3Iq6zDzGAiif0pIqxL=w1000"
+      "product-photos/dsr-0204-ok-ht204.webp"
     ],
     "driveFileId": "1fTYpVZjxUW5oCd3Iq6zDzGAiif0pIqxL",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2277,9 +2277,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/11103JfrpYK-TA0zYDtxt7PvW1I-s8KfB=w1000",
+    "customImageUrl": "product-photos/dsr-0206-fl-ht206.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/11103JfrpYK-TA0zYDtxt7PvW1I-s8KfB=w1000"
+      "product-photos/dsr-0206-fl-ht206.webp"
     ],
     "driveFileId": "11103JfrpYK-TA0zYDtxt7PvW1I-s8KfB",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2353,9 +2353,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "fasteners-box",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1JVwPYo3C_1huy3loAcjA-lNq0B07-yYS=w1000",
+    "customImageUrl": "product-photos/dsr-0209-fl-sf209.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1JVwPYo3C_1huy3loAcjA-lNq0B07-yYS=w1000"
+      "product-photos/dsr-0209-fl-sf209.webp"
     ],
     "driveFileId": "1JVwPYo3C_1huy3loAcjA-lNq0B07-yYS",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2429,9 +2429,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1HYiGxIqrLBsl7so3FNfjw3WzOp6YroXm=w1000",
+    "customImageUrl": "product-photos/dsr-0210-fl-ht210.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1HYiGxIqrLBsl7so3FNfjw3WzOp6YroXm=w1000"
+      "product-photos/dsr-0210-fl-ht210.webp"
     ],
     "driveFileId": "1HYiGxIqrLBsl7so3FNfjw3WzOp6YroXm",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2505,9 +2505,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1QoR01Ya82xihTBIHcyI6osHiQdjajpts=w1000",
+    "customImageUrl": "product-photos/dsr-0211-fl-ht211.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1QoR01Ya82xihTBIHcyI6osHiQdjajpts=w1000"
+      "product-photos/dsr-0211-fl-ht211.webp"
     ],
     "driveFileId": "1QoR01Ya82xihTBIHcyI6osHiQdjajpts",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2581,9 +2581,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1YlA0zW39e_qfHTZeypmz6CKsHnGbuFCO=w1000",
+    "customImageUrl": "product-photos/dsr-0219-ok-ht219.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1YlA0zW39e_qfHTZeypmz6CKsHnGbuFCO=w1000"
+      "product-photos/dsr-0219-ok-ht219.webp"
     ],
     "driveFileId": "1YlA0zW39e_qfHTZeypmz6CKsHnGbuFCO",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2657,9 +2657,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1gYcffsEskHaYRGmycsynybRPYUrL6OPi=w1000",
+    "customImageUrl": "product-photos/dsr-0226-fl-ht226.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1gYcffsEskHaYRGmycsynybRPYUrL6OPi=w1000"
+      "product-photos/dsr-0226-fl-ht226.webp"
     ],
     "driveFileId": "1gYcffsEskHaYRGmycsynybRPYUrL6OPi",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2733,9 +2733,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/19s0QyND_8BXxu3Vj-P4l4ZzXWL0cYerh=w1000",
+    "customImageUrl": "product-photos/dsr-0247-ok-ht247.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/19s0QyND_8BXxu3Vj-P4l4ZzXWL0cYerh=w1000"
+      "product-photos/dsr-0247-ok-ht247.webp"
     ],
     "driveFileId": "19s0QyND_8BXxu3Vj-P4l4ZzXWL0cYerh",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2809,9 +2809,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1rZirStGLnMn40zth3e6a7BAUILVnjnia=w1000",
+    "customImageUrl": "product-photos/dsr-0256-fl-ht256.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1rZirStGLnMn40zth3e6a7BAUILVnjnia=w1000"
+      "product-photos/dsr-0256-fl-ht256.webp"
     ],
     "driveFileId": "1rZirStGLnMn40zth3e6a7BAUILVnjnia",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2889,9 +2889,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1WCPu-s4ciE3JBXjsApmOAz1T2jiMB_JB=w1000",
+    "customImageUrl": "product-photos/dsr-0259-ok-ht259.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1WCPu-s4ciE3JBXjsApmOAz1T2jiMB_JB=w1000"
+      "product-photos/dsr-0259-ok-ht259.webp"
     ],
     "driveFileId": "1WCPu-s4ciE3JBXjsApmOAz1T2jiMB_JB",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -2965,9 +2965,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/15dE7DZJuzlIp2yP0FaLKBaz5KRzWvhoj=w1000",
+    "customImageUrl": "product-photos/dsr-0263-fl-ht263.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/15dE7DZJuzlIp2yP0FaLKBaz5KRzWvhoj=w1000"
+      "product-photos/dsr-0263-fl-ht263.webp"
     ],
     "driveFileId": "15dE7DZJuzlIp2yP0FaLKBaz5KRzWvhoj",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3041,9 +3041,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/11HKm-3Cm5n8xhno6QFJEpq7z3nbq8gaK=w1000",
+    "customImageUrl": "product-photos/dsr-0264-ok-ht264.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/11HKm-3Cm5n8xhno6QFJEpq7z3nbq8gaK=w1000"
+      "product-photos/dsr-0264-ok-ht264.webp"
     ],
     "driveFileId": "11HKm-3Cm5n8xhno6QFJEpq7z3nbq8gaK",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3117,9 +3117,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1IqnvMxAz12iiLkuFnKDCD0O0utuMN82K=w1000",
+    "customImageUrl": "product-photos/dsr-0265-ok-ht265.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1IqnvMxAz12iiLkuFnKDCD0O0utuMN82K=w1000"
+      "product-photos/dsr-0265-ok-ht265.webp"
     ],
     "driveFileId": "1IqnvMxAz12iiLkuFnKDCD0O0utuMN82K",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3193,9 +3193,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1oY6mLsqBoeJdZbgt9MvuRlN62MfHxvEJ=w1000",
+    "customImageUrl": "product-photos/dsr-0266-ok-ht266.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1oY6mLsqBoeJdZbgt9MvuRlN62MfHxvEJ=w1000"
+      "product-photos/dsr-0266-ok-ht266.webp"
     ],
     "driveFileId": "1oY6mLsqBoeJdZbgt9MvuRlN62MfHxvEJ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3269,9 +3269,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1ti9qNdbUxmb4FM8t98PzbJTARpA3HaS-=w1000",
+    "customImageUrl": "product-photos/dsr-0267-ok-ht267.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1ti9qNdbUxmb4FM8t98PzbJTARpA3HaS-=w1000"
+      "product-photos/dsr-0267-ok-ht267.webp"
     ],
     "driveFileId": "1ti9qNdbUxmb4FM8t98PzbJTARpA3HaS-",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3345,9 +3345,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1U14A_QiMhoS9VTzWDLaIIHSCtuojgo5e=w1000",
+    "customImageUrl": "product-photos/dsr-0268-ok-ht268.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1U14A_QiMhoS9VTzWDLaIIHSCtuojgo5e=w1000"
+      "product-photos/dsr-0268-ok-ht268.webp"
     ],
     "driveFileId": "1U14A_QiMhoS9VTzWDLaIIHSCtuojgo5e",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3421,9 +3421,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1x46aqplCZww3wblE7gHFf2WUQo16qjs6=w1000",
+    "customImageUrl": "product-photos/dsr-0270-fl-ht270.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1x46aqplCZww3wblE7gHFf2WUQo16qjs6=w1000"
+      "product-photos/dsr-0270-fl-ht270.webp"
     ],
     "driveFileId": "1x46aqplCZww3wblE7gHFf2WUQo16qjs6",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3497,9 +3497,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1yezpeNYT2HtZhuSoXi6qYgGMvtwBw6Oo=w1000",
+    "customImageUrl": "product-photos/dsr-0271-ok-ht271.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1yezpeNYT2HtZhuSoXi6qYgGMvtwBw6Oo=w1000"
+      "product-photos/dsr-0271-ok-ht271.webp"
     ],
     "driveFileId": "1yezpeNYT2HtZhuSoXi6qYgGMvtwBw6Oo",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3573,9 +3573,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/13WZmwOqqipv7_EhRTEEGQbzw5mtNk5k4=w1000",
+    "customImageUrl": "product-photos/dsr-0272-fl-ht272.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/13WZmwOqqipv7_EhRTEEGQbzw5mtNk5k4=w1000"
+      "product-photos/dsr-0272-fl-ht272.webp"
     ],
     "driveFileId": "13WZmwOqqipv7_EhRTEEGQbzw5mtNk5k4",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3649,9 +3649,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1SB5E7bV9HQlNRsDQIaQgAD4V2XeaqYb-=w1000",
+    "customImageUrl": "product-photos/dsr-0273-fl-ht273.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1SB5E7bV9HQlNRsDQIaQgAD4V2XeaqYb-=w1000"
+      "product-photos/dsr-0273-fl-ht273.webp"
     ],
     "driveFileId": "1SB5E7bV9HQlNRsDQIaQgAD4V2XeaqYb-",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3725,9 +3725,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/18NrTKZ0YsGBHKb3qWtIKBEo658la9Htn=w1000",
+    "customImageUrl": "product-photos/dsr-0274-fl-ht274.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/18NrTKZ0YsGBHKb3qWtIKBEo658la9Htn=w1000"
+      "product-photos/dsr-0274-fl-ht274.webp"
     ],
     "driveFileId": "18NrTKZ0YsGBHKb3qWtIKBEo658la9Htn",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3801,9 +3801,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1he_UiuRrEyxxchRfQpQIo3ufBBLvIht-=w1000",
+    "customImageUrl": "product-photos/dsr-0275-ok-ht275.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1he_UiuRrEyxxchRfQpQIo3ufBBLvIht-=w1000"
+      "product-photos/dsr-0275-ok-ht275.webp"
     ],
     "driveFileId": "1he_UiuRrEyxxchRfQpQIo3ufBBLvIht-",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3877,9 +3877,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1ZGFKSviSX07fgmYhjVIXD9PmLE-oCMrd=w1000",
+    "customImageUrl": "product-photos/dsr-0276-ok-ht276.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1ZGFKSviSX07fgmYhjVIXD9PmLE-oCMrd=w1000"
+      "product-photos/dsr-0276-ok-ht276.webp"
     ],
     "driveFileId": "1ZGFKSviSX07fgmYhjVIXD9PmLE-oCMrd",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -3953,9 +3953,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Oy8xQvFPWfQUk2m4KVEs7B0GD2pMJunD=w1000",
+    "customImageUrl": "product-photos/dsr-0277-ok-ht277.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Oy8xQvFPWfQUk2m4KVEs7B0GD2pMJunD=w1000"
+      "product-photos/dsr-0277-ok-ht277.webp"
     ],
     "driveFileId": "1Oy8xQvFPWfQUk2m4KVEs7B0GD2pMJunD",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4029,9 +4029,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1mZDyqX3KirDC4j0NvmVuNHdQPRwHDtCu=w1000",
+    "customImageUrl": "product-photos/dsr-0278-ok-ht278.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1mZDyqX3KirDC4j0NvmVuNHdQPRwHDtCu=w1000"
+      "product-photos/dsr-0278-ok-ht278.webp"
     ],
     "driveFileId": "1mZDyqX3KirDC4j0NvmVuNHdQPRwHDtCu",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4105,9 +4105,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Z1KwKjlOGrucd55VuU4AAdpQ6Rr6JvRE=w1000",
+    "customImageUrl": "product-photos/dsr-0279-fl-ht279.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Z1KwKjlOGrucd55VuU4AAdpQ6Rr6JvRE=w1000"
+      "product-photos/dsr-0279-fl-ht279.webp"
     ],
     "driveFileId": "1Z1KwKjlOGrucd55VuU4AAdpQ6Rr6JvRE",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4181,9 +4181,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1payImlIwiLA7w1citqkbGIOFKFKhvIjw=w1000",
+    "customImageUrl": "product-photos/dsr-0280-fl-ht280.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1payImlIwiLA7w1citqkbGIOFKFKhvIjw=w1000"
+      "product-photos/dsr-0280-fl-ht280.webp"
     ],
     "driveFileId": "1payImlIwiLA7w1citqkbGIOFKFKhvIjw",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4257,9 +4257,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1p9dlFLJAc44NPk-PHyXJh9dn5CqUOE8r=w1000",
+    "customImageUrl": "product-photos/dsr-0281-fl-ht281.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1p9dlFLJAc44NPk-PHyXJh9dn5CqUOE8r=w1000"
+      "product-photos/dsr-0281-fl-ht281.webp"
     ],
     "driveFileId": "1p9dlFLJAc44NPk-PHyXJh9dn5CqUOE8r",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4333,9 +4333,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1-cgcxx8lwuywyPCb2qzkjJI4Cvhgkg_Y=w1000",
+    "customImageUrl": "product-photos/dsr-0282-fl-ht282.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1-cgcxx8lwuywyPCb2qzkjJI4Cvhgkg_Y=w1000"
+      "product-photos/dsr-0282-fl-ht282.webp"
     ],
     "driveFileId": "1-cgcxx8lwuywyPCb2qzkjJI4Cvhgkg_Y",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4409,9 +4409,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1YYCxeL6EMk9Eu3JOTM0BFyRnPg5byCK_=w1000",
+    "customImageUrl": "product-photos/dsr-0283-fl-ht283.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1YYCxeL6EMk9Eu3JOTM0BFyRnPg5byCK_=w1000"
+      "product-photos/dsr-0283-fl-ht283.webp"
     ],
     "driveFileId": "1YYCxeL6EMk9Eu3JOTM0BFyRnPg5byCK_",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4485,9 +4485,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1FFFHMnn_EBIeqapvoP7PBI82R7DEElcu=w1000",
+    "customImageUrl": "product-photos/dsr-0284-fl-ht284.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1FFFHMnn_EBIeqapvoP7PBI82R7DEElcu=w1000"
+      "product-photos/dsr-0284-fl-ht284.webp"
     ],
     "driveFileId": "1FFFHMnn_EBIeqapvoP7PBI82R7DEElcu",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4561,9 +4561,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/10pXCdJt-0Qb0MhuYS0qzKdQLI3BqiaLc=w1000",
+    "customImageUrl": "product-photos/dsr-0285-fl-ht285.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/10pXCdJt-0Qb0MhuYS0qzKdQLI3BqiaLc=w1000"
+      "product-photos/dsr-0285-fl-ht285.webp"
     ],
     "driveFileId": "10pXCdJt-0Qb0MhuYS0qzKdQLI3BqiaLc",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4637,9 +4637,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/10QGCUjgDFmFpdlKud6CU2YqIP8hk0N4W=w1000",
+    "customImageUrl": "product-photos/dsr-0292-fl-ht292.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/10QGCUjgDFmFpdlKud6CU2YqIP8hk0N4W=w1000"
+      "product-photos/dsr-0292-fl-ht292.webp"
     ],
     "driveFileId": "10QGCUjgDFmFpdlKud6CU2YqIP8hk0N4W",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4713,9 +4713,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1FB8bsMPICol-d96ua_4HmV73Ei2S-XUY=w1000",
+    "customImageUrl": "product-photos/dsr-0295-ok-ht295.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1FB8bsMPICol-d96ua_4HmV73Ei2S-XUY=w1000"
+      "product-photos/dsr-0295-ok-ht295.webp"
     ],
     "driveFileId": "1FB8bsMPICol-d96ua_4HmV73Ei2S-XUY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4789,9 +4789,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Il1BVEauEwlEP6OmnMZl98RBO-ZH3GxD=w1000",
+    "customImageUrl": "product-photos/dsr-0296-ok-ht296.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Il1BVEauEwlEP6OmnMZl98RBO-ZH3GxD=w1000"
+      "product-photos/dsr-0296-ok-ht296.webp"
     ],
     "driveFileId": "1Il1BVEauEwlEP6OmnMZl98RBO-ZH3GxD",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4865,9 +4865,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/14BiYoLN-8AOTOF14l7QAjLkTLlk12GXi=w1000",
+    "customImageUrl": "product-photos/dsr-0297-ok-ht297.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/14BiYoLN-8AOTOF14l7QAjLkTLlk12GXi=w1000"
+      "product-photos/dsr-0297-ok-ht297.webp"
     ],
     "driveFileId": "14BiYoLN-8AOTOF14l7QAjLkTLlk12GXi",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -4941,9 +4941,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1sXSmPpToYVZqFFtdRp70axvQjj7ajwRY=w1000",
+    "customImageUrl": "product-photos/dsr-0298-ok-ht298.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1sXSmPpToYVZqFFtdRp70axvQjj7ajwRY=w1000"
+      "product-photos/dsr-0298-ok-ht298.webp"
     ],
     "driveFileId": "1sXSmPpToYVZqFFtdRp70axvQjj7ajwRY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5017,9 +5017,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/15ovyCZa5dCp_ilmpMCp58jOCx5taHmYu=w1000",
+    "customImageUrl": "product-photos/dsr-0299-ok-ht299.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/15ovyCZa5dCp_ilmpMCp58jOCx5taHmYu=w1000"
+      "product-photos/dsr-0299-ok-ht299.webp"
     ],
     "driveFileId": "15ovyCZa5dCp_ilmpMCp58jOCx5taHmYu",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5093,9 +5093,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1CSTl4ResPW-IaeshKnEOh7ZYsvJrQ3G9=w1000",
+    "customImageUrl": "product-photos/dsr-0300-ok-ht300.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1CSTl4ResPW-IaeshKnEOh7ZYsvJrQ3G9=w1000"
+      "product-photos/dsr-0300-ok-ht300.webp"
     ],
     "driveFileId": "1CSTl4ResPW-IaeshKnEOh7ZYsvJrQ3G9",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5169,9 +5169,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1nIVQa-Qr8hA1fpZSnFqysShUnkKsfMR2=w1000",
+    "customImageUrl": "product-photos/dsr-0301-ok-ht301.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1nIVQa-Qr8hA1fpZSnFqysShUnkKsfMR2=w1000"
+      "product-photos/dsr-0301-ok-ht301.webp"
     ],
     "driveFileId": "1nIVQa-Qr8hA1fpZSnFqysShUnkKsfMR2",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5245,9 +5245,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/14H0kd7_rQ6-8f3cv_lfU4Ocp7siXRXVu=w1000",
+    "customImageUrl": "product-photos/dsr-0302-ok-ht302.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/14H0kd7_rQ6-8f3cv_lfU4Ocp7siXRXVu=w1000"
+      "product-photos/dsr-0302-ok-ht302.webp"
     ],
     "driveFileId": "14H0kd7_rQ6-8f3cv_lfU4Ocp7siXRXVu",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5321,9 +5321,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Md7DJ66RRCjGao3ZZqilWXaLwJi7f9nv=w1000",
+    "customImageUrl": "product-photos/dsr-0303-ok-ht303.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Md7DJ66RRCjGao3ZZqilWXaLwJi7f9nv=w1000"
+      "product-photos/dsr-0303-ok-ht303.webp"
     ],
     "driveFileId": "1Md7DJ66RRCjGao3ZZqilWXaLwJi7f9nv",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5397,9 +5397,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1VteZp8BTtBSU4wcoFA0LW6sU-a6Zno78=w1000",
+    "customImageUrl": "product-photos/dsr-0304-ok-ht304.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1VteZp8BTtBSU4wcoFA0LW6sU-a6Zno78=w1000"
+      "product-photos/dsr-0304-ok-ht304.webp"
     ],
     "driveFileId": "1VteZp8BTtBSU4wcoFA0LW6sU-a6Zno78",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5473,9 +5473,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1WxdM8niofSB62hARFe-gPD20VVQIuiAV=w1000",
+    "customImageUrl": "product-photos/dsr-0305-ok-ht305.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1WxdM8niofSB62hARFe-gPD20VVQIuiAV=w1000"
+      "product-photos/dsr-0305-ok-ht305.webp"
     ],
     "driveFileId": "1WxdM8niofSB62hARFe-gPD20VVQIuiAV",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5549,9 +5549,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1nPJq_lvZjLbeqnk9dhhXzJpNOl_N9T-3=w1000",
+    "customImageUrl": "product-photos/dsr-0306-fl-ht306.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1nPJq_lvZjLbeqnk9dhhXzJpNOl_N9T-3=w1000"
+      "product-photos/dsr-0306-fl-ht306.webp"
     ],
     "driveFileId": "1nPJq_lvZjLbeqnk9dhhXzJpNOl_N9T-3",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5625,9 +5625,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/15KA4o34ZqU3h5x_D7EMIQsnAffAK8sTK=w1000",
+    "customImageUrl": "product-photos/dsr-0307-fl-ht307.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/15KA4o34ZqU3h5x_D7EMIQsnAffAK8sTK=w1000"
+      "product-photos/dsr-0307-fl-ht307.webp"
     ],
     "driveFileId": "15KA4o34ZqU3h5x_D7EMIQsnAffAK8sTK",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5701,9 +5701,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1f6xIe5msz5CupldMSV2F4xw474KCYFjm=w1000",
+    "customImageUrl": "product-photos/dsr-0308-fl-ht308.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1f6xIe5msz5CupldMSV2F4xw474KCYFjm=w1000"
+      "product-photos/dsr-0308-fl-ht308.webp"
     ],
     "driveFileId": "1f6xIe5msz5CupldMSV2F4xw474KCYFjm",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5777,9 +5777,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Be7Bv3Z6-gQwBEwdAnaOBRBs50O0E5go=w1000",
+    "customImageUrl": "product-photos/dsr-0312-ok-ht312.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Be7Bv3Z6-gQwBEwdAnaOBRBs50O0E5go=w1000"
+      "product-photos/dsr-0312-ok-ht312.webp"
     ],
     "driveFileId": "1Be7Bv3Z6-gQwBEwdAnaOBRBs50O0E5go",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5853,9 +5853,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1QD01Tkj2X9RU3kcNZRwHUPdLMdi4Rrof=w1000",
+    "customImageUrl": "product-photos/dsr-0314-ok-ht314.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1QD01Tkj2X9RU3kcNZRwHUPdLMdi4Rrof=w1000"
+      "product-photos/dsr-0314-ok-ht314.webp"
     ],
     "driveFileId": "1QD01Tkj2X9RU3kcNZRwHUPdLMdi4Rrof",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -5929,9 +5929,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1G2Glze2R47EKdNAZqGeb2NKJ5lxY9Jh4=w1000",
+    "customImageUrl": "product-photos/dsr-0316-fl-ht316.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1G2Glze2R47EKdNAZqGeb2NKJ5lxY9Jh4=w1000"
+      "product-photos/dsr-0316-fl-ht316.webp"
     ],
     "driveFileId": "1G2Glze2R47EKdNAZqGeb2NKJ5lxY9Jh4",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6005,9 +6005,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1FF1GICDBJXy8DQHW4mI85YN0AdbzDHSu=w1000",
+    "customImageUrl": "product-photos/dsr-0317-fl-ht317.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1FF1GICDBJXy8DQHW4mI85YN0AdbzDHSu=w1000"
+      "product-photos/dsr-0317-fl-ht317.webp"
     ],
     "driveFileId": "1FF1GICDBJXy8DQHW4mI85YN0AdbzDHSu",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6081,9 +6081,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1n1T9ciSfKtCwoF0lCsy7ANOvBjguht4m=w1000",
+    "customImageUrl": "product-photos/dsr-0318-fl-ht318.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1n1T9ciSfKtCwoF0lCsy7ANOvBjguht4m=w1000"
+      "product-photos/dsr-0318-fl-ht318.webp"
     ],
     "driveFileId": "1n1T9ciSfKtCwoF0lCsy7ANOvBjguht4m",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6157,9 +6157,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1LRbWzSfNtOOx4Ix0J-IPYVlCHrAm9w2y=w1000",
+    "customImageUrl": "product-photos/dsr-0319-ok-ht319.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1LRbWzSfNtOOx4Ix0J-IPYVlCHrAm9w2y=w1000"
+      "product-photos/dsr-0319-ok-ht319.webp"
     ],
     "driveFileId": "1LRbWzSfNtOOx4Ix0J-IPYVlCHrAm9w2y",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6233,9 +6233,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Ve2wN739VOWakHIgvrp3wFJYyd0FMVAU=w1000",
+    "customImageUrl": "product-photos/dsr-0320-ok-ht320.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Ve2wN739VOWakHIgvrp3wFJYyd0FMVAU=w1000"
+      "product-photos/dsr-0320-ok-ht320.webp"
     ],
     "driveFileId": "1Ve2wN739VOWakHIgvrp3wFJYyd0FMVAU",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6309,9 +6309,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Wxfy2zFQP1-yQ2ioGENGOEFoMtcZcZY0=w1000",
+    "customImageUrl": "product-photos/dsr-0321-ok-ht321.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Wxfy2zFQP1-yQ2ioGENGOEFoMtcZcZY0=w1000"
+      "product-photos/dsr-0321-ok-ht321.webp"
     ],
     "driveFileId": "1Wxfy2zFQP1-yQ2ioGENGOEFoMtcZcZY0",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6385,9 +6385,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/10OXCzwuXZgUAhK1Hi_ERBhYxm9unNVdP=w1000",
+    "customImageUrl": "product-photos/dsr-0322-ok-ht322.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/10OXCzwuXZgUAhK1Hi_ERBhYxm9unNVdP=w1000"
+      "product-photos/dsr-0322-ok-ht322.webp"
     ],
     "driveFileId": "10OXCzwuXZgUAhK1Hi_ERBhYxm9unNVdP",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6461,9 +6461,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1FLCoF4tM-PnO9RW-UA5pVnnm4fT-U3cg=w1000",
+    "customImageUrl": "product-photos/dsr-0326-fl-ht326.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1FLCoF4tM-PnO9RW-UA5pVnnm4fT-U3cg=w1000"
+      "product-photos/dsr-0326-fl-ht326.webp"
     ],
     "driveFileId": "1FLCoF4tM-PnO9RW-UA5pVnnm4fT-U3cg",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6537,9 +6537,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/11bbEfJc9f7eVWs75fH6IpJsn3Uzn5lk8=w1000",
+    "customImageUrl": "product-photos/dsr-0327-fl-ht327.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/11bbEfJc9f7eVWs75fH6IpJsn3Uzn5lk8=w1000"
+      "product-photos/dsr-0327-fl-ht327.webp"
     ],
     "driveFileId": "11bbEfJc9f7eVWs75fH6IpJsn3Uzn5lk8",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6613,9 +6613,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1CawGbENgoOx8WH1g6NWE5GDazsWGPCKA=w1000",
+    "customImageUrl": "product-photos/dsr-0329-ok-ht329.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1CawGbENgoOx8WH1g6NWE5GDazsWGPCKA=w1000"
+      "product-photos/dsr-0329-ok-ht329.webp"
     ],
     "driveFileId": "1CawGbENgoOx8WH1g6NWE5GDazsWGPCKA",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6689,9 +6689,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1ioWaSAfcP5BmWQA_FYrJANIPgsh_2OyM=w1000",
+    "customImageUrl": "product-photos/dsr-0330-ok-ht330.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1ioWaSAfcP5BmWQA_FYrJANIPgsh_2OyM=w1000"
+      "product-photos/dsr-0330-ok-ht330.webp"
     ],
     "driveFileId": "1ioWaSAfcP5BmWQA_FYrJANIPgsh_2OyM",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6765,9 +6765,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1aRUopW6Q6EdLrBNmY2nDWzN8s4KiMYHM=w1000",
+    "customImageUrl": "product-photos/dsr-0331-ok-ht331.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1aRUopW6Q6EdLrBNmY2nDWzN8s4KiMYHM=w1000"
+      "product-photos/dsr-0331-ok-ht331.webp"
     ],
     "driveFileId": "1aRUopW6Q6EdLrBNmY2nDWzN8s4KiMYHM",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6841,9 +6841,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1WV5Pw5xTnEzENr3_QT-P644Xry3Ma_VT=w1000",
+    "customImageUrl": "product-photos/dsr-0332-ok-ht332.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1WV5Pw5xTnEzENr3_QT-P644Xry3Ma_VT=w1000"
+      "product-photos/dsr-0332-ok-ht332.webp"
     ],
     "driveFileId": "1WV5Pw5xTnEzENr3_QT-P644Xry3Ma_VT",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6917,9 +6917,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/13y6jKLdzHjVwSKmVtlMOMvSfSzSlXfjv=w1000",
+    "customImageUrl": "product-photos/dsr-0333-ok-ht333.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/13y6jKLdzHjVwSKmVtlMOMvSfSzSlXfjv=w1000"
+      "product-photos/dsr-0333-ok-ht333.webp"
     ],
     "driveFileId": "13y6jKLdzHjVwSKmVtlMOMvSfSzSlXfjv",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -6993,9 +6993,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1XN7fz2qWdP463tzYnqX9zD1eMFiFkKkV=w1000",
+    "customImageUrl": "product-photos/dsr-0334-ok-ht334.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1XN7fz2qWdP463tzYnqX9zD1eMFiFkKkV=w1000"
+      "product-photos/dsr-0334-ok-ht334.webp"
     ],
     "driveFileId": "1XN7fz2qWdP463tzYnqX9zD1eMFiFkKkV",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7069,9 +7069,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/13-b42dNrFytFb_0fcxe3la9Bj-YjuB-r=w1000",
+    "customImageUrl": "product-photos/dsr-0335-ok-ht335.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/13-b42dNrFytFb_0fcxe3la9Bj-YjuB-r=w1000"
+      "product-photos/dsr-0335-ok-ht335.webp"
     ],
     "driveFileId": "13-b42dNrFytFb_0fcxe3la9Bj-YjuB-r",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7145,9 +7145,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/18hVoGtOJB5z2q7I3fz24c38unqj02829=w1000",
+    "customImageUrl": "product-photos/dsr-0336-ok-ht336.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/18hVoGtOJB5z2q7I3fz24c38unqj02829=w1000"
+      "product-photos/dsr-0336-ok-ht336.webp"
     ],
     "driveFileId": "18hVoGtOJB5z2q7I3fz24c38unqj02829",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7221,9 +7221,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1a5FqEYpohiqIi--cPlfI5jMAd_ZZkjxJ=w1000",
+    "customImageUrl": "product-photos/dsr-0337-fl-ht337.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1a5FqEYpohiqIi--cPlfI5jMAd_ZZkjxJ=w1000"
+      "product-photos/dsr-0337-fl-ht337.webp"
     ],
     "driveFileId": "1a5FqEYpohiqIi--cPlfI5jMAd_ZZkjxJ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7297,9 +7297,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1TCkhVuEjc6IToACIiHvu3GQ8U1CHtjaI=w1000",
+    "customImageUrl": "product-photos/dsr-0338-fl-ht338.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1TCkhVuEjc6IToACIiHvu3GQ8U1CHtjaI=w1000"
+      "product-photos/dsr-0338-fl-ht338.webp"
     ],
     "driveFileId": "1TCkhVuEjc6IToACIiHvu3GQ8U1CHtjaI",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7373,9 +7373,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Uau3_CGdGw4m9Gc1ySD2slq6mCa-jlS3=w1000",
+    "customImageUrl": "product-photos/dsr-0339-fl-ht339.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Uau3_CGdGw4m9Gc1ySD2slq6mCa-jlS3=w1000"
+      "product-photos/dsr-0339-fl-ht339.webp"
     ],
     "driveFileId": "1Uau3_CGdGw4m9Gc1ySD2slq6mCa-jlS3",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7449,9 +7449,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1IMj0F0VmAW6iwh-c9Gx3XjKDz1lzpJ1f=w1000",
+    "customImageUrl": "product-photos/dsr-0340-ok-ht340.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1IMj0F0VmAW6iwh-c9Gx3XjKDz1lzpJ1f=w1000"
+      "product-photos/dsr-0340-ok-ht340.webp"
     ],
     "driveFileId": "1IMj0F0VmAW6iwh-c9Gx3XjKDz1lzpJ1f",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7525,9 +7525,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1A1rjFv7r3GSJXTjv14Jm8gvI2eA6AotJ=w1000",
+    "customImageUrl": "product-photos/dsr-0342-ok-ht342.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1A1rjFv7r3GSJXTjv14Jm8gvI2eA6AotJ=w1000"
+      "product-photos/dsr-0342-ok-ht342.webp"
     ],
     "driveFileId": "1A1rjFv7r3GSJXTjv14Jm8gvI2eA6AotJ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7601,9 +7601,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1NdwtXLgN_UQV0zJwSD9tWaJmFPap6-Xv=w1000",
+    "customImageUrl": "product-photos/dsr-0343-fl-ht343.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1NdwtXLgN_UQV0zJwSD9tWaJmFPap6-Xv=w1000"
+      "product-photos/dsr-0343-fl-ht343.webp"
     ],
     "driveFileId": "1NdwtXLgN_UQV0zJwSD9tWaJmFPap6-Xv",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7677,9 +7677,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1oc9FAfAYtgiwwG2zzwjkTpIp3y5990rd=w1000",
+    "customImageUrl": "product-photos/dsr-0345-fl-ht345.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1oc9FAfAYtgiwwG2zzwjkTpIp3y5990rd=w1000"
+      "product-photos/dsr-0345-fl-ht345.webp"
     ],
     "driveFileId": "1oc9FAfAYtgiwwG2zzwjkTpIp3y5990rd",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7753,9 +7753,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/11ctA2SWTNQ2xCO548bMpQ9VxdswPszk6=w1000",
+    "customImageUrl": "product-photos/dsr-0346-fl-ht346.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/11ctA2SWTNQ2xCO548bMpQ9VxdswPszk6=w1000"
+      "product-photos/dsr-0346-fl-ht346.webp"
     ],
     "driveFileId": "11ctA2SWTNQ2xCO548bMpQ9VxdswPszk6",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7829,9 +7829,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1tr_EvCdOO9BsZ76LwbrS15l7wOZjJWeC=w1000",
+    "customImageUrl": "product-photos/dsr-0348-ok-ht348.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1tr_EvCdOO9BsZ76LwbrS15l7wOZjJWeC=w1000"
+      "product-photos/dsr-0348-ok-ht348.webp"
     ],
     "driveFileId": "1tr_EvCdOO9BsZ76LwbrS15l7wOZjJWeC",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7905,9 +7905,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1-5vjAmR2liat5T9Blj3AoH8CujLyB9Bk=w1000",
+    "customImageUrl": "product-photos/dsr-0349-fl-ht349.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1-5vjAmR2liat5T9Blj3AoH8CujLyB9Bk=w1000"
+      "product-photos/dsr-0349-fl-ht349.webp"
     ],
     "driveFileId": "1-5vjAmR2liat5T9Blj3AoH8CujLyB9Bk",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -7981,9 +7981,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Jzq8ZkRBo2iAnX5cQ4GuaUurV8OrvgaT=w1000",
+    "customImageUrl": "product-photos/dsr-0350-fl-ht350.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Jzq8ZkRBo2iAnX5cQ4GuaUurV8OrvgaT=w1000"
+      "product-photos/dsr-0350-fl-ht350.webp"
     ],
     "driveFileId": "1Jzq8ZkRBo2iAnX5cQ4GuaUurV8OrvgaT",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8057,9 +8057,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1lvFZ9xO5iDDjB-mgb2MFPkOYhi4Q3CVk=w1000",
+    "customImageUrl": "product-photos/dsr-0352-fl-ht352.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1lvFZ9xO5iDDjB-mgb2MFPkOYhi4Q3CVk=w1000"
+      "product-photos/dsr-0352-fl-ht352.webp"
     ],
     "driveFileId": "1lvFZ9xO5iDDjB-mgb2MFPkOYhi4Q3CVk",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8133,9 +8133,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1YTFth4yf1tW3xwyUD5TcKSE8tkKUdyle=w1000",
+    "customImageUrl": "product-photos/dsr-0353-fl-ht353.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1YTFth4yf1tW3xwyUD5TcKSE8tkKUdyle=w1000"
+      "product-photos/dsr-0353-fl-ht353.webp"
     ],
     "driveFileId": "1YTFth4yf1tW3xwyUD5TcKSE8tkKUdyle",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8209,9 +8209,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/12cxK9K0hZjQ7hVpHp89XIFGWA3Yi-bpb=w1000",
+    "customImageUrl": "product-photos/dsr-0354-fl-ht354.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/12cxK9K0hZjQ7hVpHp89XIFGWA3Yi-bpb=w1000"
+      "product-photos/dsr-0354-fl-ht354.webp"
     ],
     "driveFileId": "12cxK9K0hZjQ7hVpHp89XIFGWA3Yi-bpb",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8285,9 +8285,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/154MCjBDUt3NrAPpED9-ycDpTYfRsirqo=w1000",
+    "customImageUrl": "product-photos/dsr-0355-ok-ht355.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/154MCjBDUt3NrAPpED9-ycDpTYfRsirqo=w1000"
+      "product-photos/dsr-0355-ok-ht355.webp"
     ],
     "driveFileId": "154MCjBDUt3NrAPpED9-ycDpTYfRsirqo",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8361,9 +8361,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/15uMYM7QeSBE_AG2T1N0hz09VXiTXkmJq=w1000",
+    "customImageUrl": "product-photos/dsr-0356-fl-ht356.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/15uMYM7QeSBE_AG2T1N0hz09VXiTXkmJq=w1000"
+      "product-photos/dsr-0356-fl-ht356.webp"
     ],
     "driveFileId": "15uMYM7QeSBE_AG2T1N0hz09VXiTXkmJq",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8437,9 +8437,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1MGHuDtyqPck5CVHUx8oP7E2SDPgShKS8=w1000",
+    "customImageUrl": "product-photos/dsr-0357-ok-ht357.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1MGHuDtyqPck5CVHUx8oP7E2SDPgShKS8=w1000"
+      "product-photos/dsr-0357-ok-ht357.webp"
     ],
     "driveFileId": "1MGHuDtyqPck5CVHUx8oP7E2SDPgShKS8",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8513,9 +8513,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1ksumcF0pDWEL_keJF24HiLwwFzUYYA7k=w1000",
+    "customImageUrl": "product-photos/dsr-0358-ok-ht358.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1ksumcF0pDWEL_keJF24HiLwwFzUYYA7k=w1000"
+      "product-photos/dsr-0358-ok-ht358.webp"
     ],
     "driveFileId": "1ksumcF0pDWEL_keJF24HiLwwFzUYYA7k",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8589,9 +8589,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1nSn3A7VcuIt5D464u-Kgh7lAAGkqWpRg=w1000",
+    "customImageUrl": "product-photos/dsr-0359-ok-ht359.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1nSn3A7VcuIt5D464u-Kgh7lAAGkqWpRg=w1000"
+      "product-photos/dsr-0359-ok-ht359.webp"
     ],
     "driveFileId": "1nSn3A7VcuIt5D464u-Kgh7lAAGkqWpRg",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8665,9 +8665,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1erw31w7ND4h5py7OMx2q2M6aauyFwO4L=w1000",
+    "customImageUrl": "product-photos/dsr-0360-ok-ht360.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1erw31w7ND4h5py7OMx2q2M6aauyFwO4L=w1000"
+      "product-photos/dsr-0360-ok-ht360.webp"
     ],
     "driveFileId": "1erw31w7ND4h5py7OMx2q2M6aauyFwO4L",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8741,9 +8741,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1mJfeTRJt21SCzTPem4X-yYb6_bKbD7Cz=w1000",
+    "customImageUrl": "product-photos/dsr-0361-ok-ht361.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1mJfeTRJt21SCzTPem4X-yYb6_bKbD7Cz=w1000"
+      "product-photos/dsr-0361-ok-ht361.webp"
     ],
     "driveFileId": "1mJfeTRJt21SCzTPem4X-yYb6_bKbD7Cz",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8817,9 +8817,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1lPtLj0xXM34DDHn9gQrAmLqlpz6HQCg8=w1000",
+    "customImageUrl": "product-photos/dsr-0363-ok-ht363.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1lPtLj0xXM34DDHn9gQrAmLqlpz6HQCg8=w1000"
+      "product-photos/dsr-0363-ok-ht363.webp"
     ],
     "driveFileId": "1lPtLj0xXM34DDHn9gQrAmLqlpz6HQCg8",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8893,9 +8893,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1aBR_6e1qEcuwSqYEi-ayPnYbH8gFWzJY=w1000",
+    "customImageUrl": "product-photos/dsr-0364-ok-ht364.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1aBR_6e1qEcuwSqYEi-ayPnYbH8gFWzJY=w1000"
+      "product-photos/dsr-0364-ok-ht364.webp"
     ],
     "driveFileId": "1aBR_6e1qEcuwSqYEi-ayPnYbH8gFWzJY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -8969,9 +8969,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1wXe81sHBeDiclInxjkELqzMP-1uZToqH=w1000",
+    "customImageUrl": "product-photos/dsr-0381-ok-ht381.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1wXe81sHBeDiclInxjkELqzMP-1uZToqH=w1000"
+      "product-photos/dsr-0381-ok-ht381.webp"
     ],
     "driveFileId": "1wXe81sHBeDiclInxjkELqzMP-1uZToqH",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9045,9 +9045,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Mx7wx0n2dcGu1xP54SuOS9xcwezXwIwH=w1000",
+    "customImageUrl": "product-photos/dsr-0382-ok-ht382.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Mx7wx0n2dcGu1xP54SuOS9xcwezXwIwH=w1000"
+      "product-photos/dsr-0382-ok-ht382.webp"
     ],
     "driveFileId": "1Mx7wx0n2dcGu1xP54SuOS9xcwezXwIwH",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9121,9 +9121,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1aMrUV4GIH58uukqqMGrh9-6lUfloi7hY=w1000",
+    "customImageUrl": "product-photos/dsr-0383-fl-ht383.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1aMrUV4GIH58uukqqMGrh9-6lUfloi7hY=w1000"
+      "product-photos/dsr-0383-fl-ht383.webp"
     ],
     "driveFileId": "1aMrUV4GIH58uukqqMGrh9-6lUfloi7hY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9197,9 +9197,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1xJI75CQJDb-YUEyZ8ZODGy8hsSGp0XJD=w1000",
+    "customImageUrl": "product-photos/dsr-0384-fl-dh384.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1xJI75CQJDb-YUEyZ8ZODGy8hsSGp0XJD=w1000"
+      "product-photos/dsr-0384-fl-dh384.webp"
     ],
     "driveFileId": "1xJI75CQJDb-YUEyZ8ZODGy8hsSGp0XJD",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9273,9 +9273,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1_2VVSnadBssxHyj51P8J8MK6HYOTrkCJ=w1000",
+    "customImageUrl": "product-photos/dsr-0385-fl-dh385.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1_2VVSnadBssxHyj51P8J8MK6HYOTrkCJ=w1000"
+      "product-photos/dsr-0385-fl-dh385.webp"
     ],
     "driveFileId": "1_2VVSnadBssxHyj51P8J8MK6HYOTrkCJ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9349,9 +9349,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1yQ78mO7Wxv6QP-Wu6dY_57VuqXk5NKkG=w1000",
+    "customImageUrl": "product-photos/dsr-0389-fl-dh389.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1yQ78mO7Wxv6QP-Wu6dY_57VuqXk5NKkG=w1000"
+      "product-photos/dsr-0389-fl-dh389.webp"
     ],
     "driveFileId": "1yQ78mO7Wxv6QP-Wu6dY_57VuqXk5NKkG",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9425,9 +9425,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1NDeuiVx4tI7TAdcHfiWlNnU46a2lp-iQ=w1000",
+    "customImageUrl": "product-photos/dsr-0391-fl-dh391.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1NDeuiVx4tI7TAdcHfiWlNnU46a2lp-iQ=w1000"
+      "product-photos/dsr-0391-fl-dh391.webp"
     ],
     "driveFileId": "1NDeuiVx4tI7TAdcHfiWlNnU46a2lp-iQ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9501,9 +9501,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1MMLDBoCPUW7xo3oklJWfoxNyjjczsr5p=w1000",
+    "customImageUrl": "product-photos/dsr-0393-fl-dh393.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1MMLDBoCPUW7xo3oklJWfoxNyjjczsr5p=w1000"
+      "product-photos/dsr-0393-fl-dh393.webp"
     ],
     "driveFileId": "1MMLDBoCPUW7xo3oklJWfoxNyjjczsr5p",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9577,9 +9577,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1379K2BVlzm47pYwSEYbP27LE7XxKA2Qi=w1000",
+    "customImageUrl": "product-photos/dsr-0396-fl-dh396.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1379K2BVlzm47pYwSEYbP27LE7XxKA2Qi=w1000"
+      "product-photos/dsr-0396-fl-dh396.webp"
     ],
     "driveFileId": "1379K2BVlzm47pYwSEYbP27LE7XxKA2Qi",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9653,9 +9653,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1n4PvYfaRDEMSDGhI6yj8eC887QUBNuCl=w1000",
+    "customImageUrl": "product-photos/dsr-0397-fl-dh397.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1n4PvYfaRDEMSDGhI6yj8eC887QUBNuCl=w1000"
+      "product-photos/dsr-0397-fl-dh397.webp"
     ],
     "driveFileId": "1n4PvYfaRDEMSDGhI6yj8eC887QUBNuCl",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9729,9 +9729,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1MkQLdWtfMqXJChDX1Ixx4-5-sMtWBdf1=w1000",
+    "customImageUrl": "product-photos/dsr-0398-ok-dh398.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1MkQLdWtfMqXJChDX1Ixx4-5-sMtWBdf1=w1000"
+      "product-photos/dsr-0398-ok-dh398.webp"
     ],
     "driveFileId": "1MkQLdWtfMqXJChDX1Ixx4-5-sMtWBdf1",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9805,9 +9805,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1863VdLAr_ym37-5Of9No2A3r1miESZiU=w1000",
+    "customImageUrl": "product-photos/dsr-0399-fl-dh399.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1863VdLAr_ym37-5Of9No2A3r1miESZiU=w1000"
+      "product-photos/dsr-0399-fl-dh399.webp"
     ],
     "driveFileId": "1863VdLAr_ym37-5Of9No2A3r1miESZiU",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9881,9 +9881,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "fasteners-box",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1aGUC_laMiDHMzZ0jMTeMi5vHQxIqer-H=w1000",
+    "customImageUrl": "product-photos/dsr-0407-ok-sf407.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1aGUC_laMiDHMzZ0jMTeMi5vHQxIqer-H=w1000"
+      "product-photos/dsr-0407-ok-sf407.webp"
     ],
     "driveFileId": "1aGUC_laMiDHMzZ0jMTeMi5vHQxIqer-H",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -9957,9 +9957,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Ct8CGUcyuonvr3lP2jslFiIadcoDTbci=w1000",
+    "customImageUrl": "product-photos/dsr-0412-fl-dh412.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Ct8CGUcyuonvr3lP2jslFiIadcoDTbci=w1000"
+      "product-photos/dsr-0412-fl-dh412.webp"
     ],
     "driveFileId": "1Ct8CGUcyuonvr3lP2jslFiIadcoDTbci",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10033,9 +10033,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1mZVI2cL_3jxvTY94ebO1F6M6I9Cb_INs=w1000",
+    "customImageUrl": "product-photos/dsr-0413-fl-dh413.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1mZVI2cL_3jxvTY94ebO1F6M6I9Cb_INs=w1000"
+      "product-photos/dsr-0413-fl-dh413.webp"
     ],
     "driveFileId": "1mZVI2cL_3jxvTY94ebO1F6M6I9Cb_INs",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10109,9 +10109,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1AJSYsBHIjHm-tc1TzkTiep1hjjnSgOcZ=w1000",
+    "customImageUrl": "product-photos/dsr-0414-ok-dh414.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1AJSYsBHIjHm-tc1TzkTiep1hjjnSgOcZ=w1000"
+      "product-photos/dsr-0414-ok-dh414.webp"
     ],
     "driveFileId": "1AJSYsBHIjHm-tc1TzkTiep1hjjnSgOcZ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10185,9 +10185,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1A6e8Iqse33rhfg7HAzcEFh4_dr-yw06Y=w1000",
+    "customImageUrl": "product-photos/dsr-0439-ok-ht439.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1A6e8Iqse33rhfg7HAzcEFh4_dr-yw06Y=w1000"
+      "product-photos/dsr-0439-ok-ht439.webp"
     ],
     "driveFileId": "1A6e8Iqse33rhfg7HAzcEFh4_dr-yw06Y",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10261,9 +10261,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1G1vcZdYgz-fh-Hj89bFTaYoEXWzO34EO=w1000",
+    "customImageUrl": "product-photos/dsr-0444-ok-ht444.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1G1vcZdYgz-fh-Hj89bFTaYoEXWzO34EO=w1000"
+      "product-photos/dsr-0444-ok-ht444.webp"
     ],
     "driveFileId": "1G1vcZdYgz-fh-Hj89bFTaYoEXWzO34EO",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10337,9 +10337,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1BnRRnWHm6VDur_8FDUJ13JVfjTQYlqrn=w1000",
+    "customImageUrl": "product-photos/dsr-0472-fl-ht472.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1BnRRnWHm6VDur_8FDUJ13JVfjTQYlqrn=w1000"
+      "product-photos/dsr-0472-fl-ht472.webp"
     ],
     "driveFileId": "1BnRRnWHm6VDur_8FDUJ13JVfjTQYlqrn",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10413,9 +10413,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1n0l4txJNBYGBvOO2Hrl7I4w3tcsNAbRw=w1000",
+    "customImageUrl": "product-photos/dsr-0478-ok-ht478.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1n0l4txJNBYGBvOO2Hrl7I4w3tcsNAbRw=w1000"
+      "product-photos/dsr-0478-ok-ht478.webp"
     ],
     "driveFileId": "1n0l4txJNBYGBvOO2Hrl7I4w3tcsNAbRw",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10489,9 +10489,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1lxcqgmpdQBDsbVi3OKgYCA_PBJM8O7fQ=w1000",
+    "customImageUrl": "product-photos/dsr-0481-ok-ht481.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1lxcqgmpdQBDsbVi3OKgYCA_PBJM8O7fQ=w1000"
+      "product-photos/dsr-0481-ok-ht481.webp"
     ],
     "driveFileId": "1lxcqgmpdQBDsbVi3OKgYCA_PBJM8O7fQ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10565,9 +10565,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1s9opcPz_S0_2b9Wwd_BKnp4HHC_fAQmm=w1000",
+    "customImageUrl": "product-photos/dsr-0483-ok-ht483.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1s9opcPz_S0_2b9Wwd_BKnp4HHC_fAQmm=w1000"
+      "product-photos/dsr-0483-ok-ht483.webp"
     ],
     "driveFileId": "1s9opcPz_S0_2b9Wwd_BKnp4HHC_fAQmm",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10641,9 +10641,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1zi-_ucEgZI3AijOZkpQlHebcBcBFL0Rm=w1000",
+    "customImageUrl": "product-photos/dsr-0484-fl-ht484.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1zi-_ucEgZI3AijOZkpQlHebcBcBFL0Rm=w1000"
+      "product-photos/dsr-0484-fl-ht484.webp"
     ],
     "driveFileId": "1zi-_ucEgZI3AijOZkpQlHebcBcBFL0Rm",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10717,9 +10717,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1BBfwtsRl8tSLwKnGzgyQV9039TeLhgsZ=w1000",
+    "customImageUrl": "product-photos/dsr-0485-fl-ht485.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1BBfwtsRl8tSLwKnGzgyQV9039TeLhgsZ=w1000"
+      "product-photos/dsr-0485-fl-ht485.webp"
     ],
     "driveFileId": "1BBfwtsRl8tSLwKnGzgyQV9039TeLhgsZ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10793,9 +10793,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1eBDg7IlQXZGZAtK_uj6E1x30CMzlsLhL=w1000",
+    "customImageUrl": "product-photos/dsr-0493-fl-ht493.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1eBDg7IlQXZGZAtK_uj6E1x30CMzlsLhL=w1000"
+      "product-photos/dsr-0493-fl-ht493.webp"
     ],
     "driveFileId": "1eBDg7IlQXZGZAtK_uj6E1x30CMzlsLhL",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10869,9 +10869,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1ctYKC9XyA37sySwleWlgD1g1jCoUA5ew=w1000",
+    "customImageUrl": "product-photos/dsr-0502-fl-ht502.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1ctYKC9XyA37sySwleWlgD1g1jCoUA5ew=w1000"
+      "product-photos/dsr-0502-fl-ht502.webp"
     ],
     "driveFileId": "1ctYKC9XyA37sySwleWlgD1g1jCoUA5ew",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -10945,9 +10945,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1rPmLPo-7V0exP1t5dOkByNUB0_WB91T5=w1000",
+    "customImageUrl": "product-photos/dsr-0506-fl-wl506.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1rPmLPo-7V0exP1t5dOkByNUB0_WB91T5=w1000"
+      "product-photos/dsr-0506-fl-wl506.webp"
     ],
     "driveFileId": "1rPmLPo-7V0exP1t5dOkByNUB0_WB91T5",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11021,9 +11021,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/13Be5DO_pR68TPzlpS9ALr3JILE9gWVZB=w1000",
+    "customImageUrl": "product-photos/dsr-0508-ok-wl508.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/13Be5DO_pR68TPzlpS9ALr3JILE9gWVZB=w1000"
+      "product-photos/dsr-0508-ok-wl508.webp"
     ],
     "driveFileId": "13Be5DO_pR68TPzlpS9ALr3JILE9gWVZB",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11097,9 +11097,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1JwK4RlQUsqsp8djo56cC2asWF5Oa_EkT=w1000",
+    "customImageUrl": "product-photos/dsr-0509-ok-wl509.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1JwK4RlQUsqsp8djo56cC2asWF5Oa_EkT=w1000"
+      "product-photos/dsr-0509-ok-wl509.webp"
     ],
     "driveFileId": "1JwK4RlQUsqsp8djo56cC2asWF5Oa_EkT",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11173,9 +11173,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1kERkA834GC-7my0MHxJ14r0AxchkZdfN=w1000",
+    "customImageUrl": "product-photos/dsr-0510-fl-wl510.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1kERkA834GC-7my0MHxJ14r0AxchkZdfN=w1000"
+      "product-photos/dsr-0510-fl-wl510.webp"
     ],
     "driveFileId": "1kERkA834GC-7my0MHxJ14r0AxchkZdfN",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11249,9 +11249,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Dn19fGLf29h7bt5m841GG6AFQcl1CUOn=w1000",
+    "customImageUrl": "product-photos/dsr-0511-fl-wl511.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Dn19fGLf29h7bt5m841GG6AFQcl1CUOn=w1000"
+      "product-photos/dsr-0511-fl-wl511.webp"
     ],
     "driveFileId": "1Dn19fGLf29h7bt5m841GG6AFQcl1CUOn",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11325,9 +11325,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "angle-grinder",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1YZiEtuRCFoL721-1l44woNjroX0wYhTd=w1000",
+    "customImageUrl": "product-photos/dsr-0528-fl-ag528.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1YZiEtuRCFoL721-1l44woNjroX0wYhTd=w1000"
+      "product-photos/dsr-0528-fl-ag528.webp"
     ],
     "driveFileId": "1YZiEtuRCFoL721-1l44woNjroX0wYhTd",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11401,9 +11401,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1wNpha6Skjx4dsDOJaJqSh8TZb-0mbryp=w1000",
+    "customImageUrl": "product-photos/dsr-0540-fl-ht540.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1wNpha6Skjx4dsDOJaJqSh8TZb-0mbryp=w1000"
+      "product-photos/dsr-0540-fl-ht540.webp"
     ],
     "driveFileId": "1wNpha6Skjx4dsDOJaJqSh8TZb-0mbryp",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11477,9 +11477,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1AjoNgA--h4iqqXKrIxxTtmAJx6oiunqq=w1000",
+    "customImageUrl": "product-photos/dsr-0548-fl-ht548.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1AjoNgA--h4iqqXKrIxxTtmAJx6oiunqq=w1000"
+      "product-photos/dsr-0548-fl-ht548.webp"
     ],
     "driveFileId": "1AjoNgA--h4iqqXKrIxxTtmAJx6oiunqq",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11553,9 +11553,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1Ilm_hh6fh-iTWvTbcAV5uma_Jyvh88UY=w1000",
+    "customImageUrl": "product-photos/dsr-0552-fl-ht552.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1Ilm_hh6fh-iTWvTbcAV5uma_Jyvh88UY=w1000"
+      "product-photos/dsr-0552-fl-ht552.webp"
     ],
     "driveFileId": "1Ilm_hh6fh-iTWvTbcAV5uma_Jyvh88UY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11629,9 +11629,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1TeIQH8yY2QYAtGc_7CVBmBqWh3qdmVmI=w1000",
+    "customImageUrl": "product-photos/dsr-0553-fl-ht553.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1TeIQH8yY2QYAtGc_7CVBmBqWh3qdmVmI=w1000"
+      "product-photos/dsr-0553-fl-ht553.webp"
     ],
     "driveFileId": "1TeIQH8yY2QYAtGc_7CVBmBqWh3qdmVmI",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11705,9 +11705,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1MVLdXCTaBuL8qkjzYidsXxeT8XA9b-Ds=w1000",
+    "customImageUrl": "product-photos/dsr-0556-fl-ht556.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1MVLdXCTaBuL8qkjzYidsXxeT8XA9b-Ds=w1000"
+      "product-photos/dsr-0556-fl-ht556.webp"
     ],
     "driveFileId": "1MVLdXCTaBuL8qkjzYidsXxeT8XA9b-Ds",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11785,9 +11785,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1B1Jf4bMsH-O68QowIDerOIFiDMpS9ZXY=w1000",
+    "customImageUrl": "product-photos/dsr-0559-ok-ht559.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1B1Jf4bMsH-O68QowIDerOIFiDMpS9ZXY=w1000"
+      "product-photos/dsr-0559-ok-ht559.webp"
     ],
     "driveFileId": "1B1Jf4bMsH-O68QowIDerOIFiDMpS9ZXY",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11861,9 +11861,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1vldzxOHKrbHhmDGYNNZuksyDS9OTuCp7=w1000",
+    "customImageUrl": "product-photos/dsr-0564-fl-ht564.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1vldzxOHKrbHhmDGYNNZuksyDS9OTuCp7=w1000"
+      "product-photos/dsr-0564-fl-ht564.webp"
     ],
     "driveFileId": "1vldzxOHKrbHhmDGYNNZuksyDS9OTuCp7",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -11937,9 +11937,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1NB1uxiT-9yLIVFDlZ4L7pu8f4EJKQrz3=w1000",
+    "customImageUrl": "product-photos/dsr-0566-fl-ht566.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1NB1uxiT-9yLIVFDlZ4L7pu8f4EJKQrz3=w1000"
+      "product-photos/dsr-0566-fl-ht566.webp"
     ],
     "driveFileId": "1NB1uxiT-9yLIVFDlZ4L7pu8f4EJKQrz3",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -12013,9 +12013,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 24,
     "illustrationType": "tool-kit",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1pqXdV9G4ZIV8-2J-NVW1oFqKEQj2sacQ=w1000",
+    "customImageUrl": "product-photos/dsr-0576-fl-ht576.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1pqXdV9G4ZIV8-2J-NVW1oFqKEQj2sacQ=w1000"
+      "product-photos/dsr-0576-fl-ht576.webp"
     ],
     "driveFileId": "1pqXdV9G4ZIV8-2J-NVW1oFqKEQj2sacQ",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -12089,9 +12089,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/14DWsbCU2ak28eHcPf3uy3qwxNCjpDwYV=w1000",
+    "customImageUrl": "product-photos/dsr-0580-fl-cm580.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/14DWsbCU2ak28eHcPf3uy3qwxNCjpDwYV=w1000"
+      "product-photos/dsr-0580-fl-cm580.webp"
     ],
     "driveFileId": "14DWsbCU2ak28eHcPf3uy3qwxNCjpDwYV",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -12165,9 +12165,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/1HjNgwfIPdARCipp8UBcXqE94mnHR9m85=w1000",
+    "customImageUrl": "product-photos/dsr-0582-ok-cm582.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/1HjNgwfIPdARCipp8UBcXqE94mnHR9m85=w1000"
+      "product-photos/dsr-0582-ok-cm582.webp"
     ],
     "driveFileId": "1HjNgwfIPdARCipp8UBcXqE94mnHR9m85",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -12241,9 +12241,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "grinder-heavy",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/16IsncddTXCFLljyaoL4Ai6slLtj9YjIn=w1000",
+    "customImageUrl": "product-photos/dsr-0583-ok-cm583.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/16IsncddTXCFLljyaoL4Ai6slLtj9YjIn=w1000"
+      "product-photos/dsr-0583-ok-cm583.webp"
     ],
     "driveFileId": "16IsncddTXCFLljyaoL4Ai6slLtj9YjIn",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
@@ -12317,9 +12317,9 @@ export const UNAVAILABLE_PRODUCTS: Product[] = [
     ],
     "warrantyMonths": 12,
     "illustrationType": "rotary-hammer",
-    "customImageUrl": "https://lh3.googleusercontent.com/d/126tPZg8-DzmB9NxVBeKcfSTqArMUsurK=w1000",
+    "customImageUrl": "product-photos/dsr-0624-fl-dh624.webp",
     "galleryImages": [
-      "https://lh3.googleusercontent.com/d/126tPZg8-DzmB9NxVBeKcfSTqArMUsurK=w1000"
+      "product-photos/dsr-0624-fl-dh624.webp"
     ],
     "driveFileId": "126tPZg8-DzmB9NxVBeKcfSTqArMUsurK",
     "driveFolderId": "1nDI-cPcCwhhKkF5P-Pal51AZrUI20T5T",
